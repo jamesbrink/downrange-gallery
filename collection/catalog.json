@@ -1,5 +1,54 @@
 [
   {
+    "id": "sts-1",
+    "title": "Columbia",
+    "detail": "ORBITER / STS-1",
+    "group": "shuttle",
+    "year": "1981"
+  },
+  {
+    "id": "sts-6",
+    "title": "Challenger",
+    "detail": "ORBITER / STS-6",
+    "group": "shuttle",
+    "year": "1983"
+  },
+  {
+    "id": "sts-26",
+    "title": "Discovery",
+    "detail": "ORBITER / STS-26",
+    "group": "shuttle",
+    "year": "1988"
+  },
+  {
+    "id": "sts-134",
+    "title": "Endeavour",
+    "detail": "ORBITER / STS-134",
+    "group": "shuttle",
+    "year": "2011"
+  },
+  {
+    "id": "sts-135",
+    "title": "Atlantis",
+    "detail": "ORBITER / STS-135",
+    "group": "shuttle",
+    "year": "2011"
+  },
+  {
+    "id": "alt-1",
+    "title": "Enterprise",
+    "detail": "ORBITER / ALT-1",
+    "group": "shuttle",
+    "year": "1977"
+  },
+  {
+    "id": "alt-5",
+    "title": "Enterprise",
+    "detail": "ORBITER / ALT-5",
+    "group": "shuttle",
+    "year": "1977"
+  },
+  {
     "id": "lockheed-t-33a-shooting-star-90939",
     "title": "Lockheed T-33A",
     "detail": "SHOOTING STAR / 90939",
@@ -84,6 +133,83 @@
     "year": ""
   },
   {
+    "id": "nb52b",
+    "title": "Boeing NB-52B",
+    "detail": "NASA / 008",
+    "group": "aircraft",
+    "year": ""
+  },
+  {
+    "id": "x15a2",
+    "title": "North American X-15A-2",
+    "detail": "56-6671 / RESEARCH",
+    "group": "aircraft",
+    "year": ""
+  },
+  {
+    "id": "m2f2",
+    "title": "Northrop M2-F2",
+    "detail": "NASA 803 / LIFTING BODY",
+    "group": "aircraft",
+    "year": "1966"
+  },
+  {
+    "id": "hl10",
+    "title": "Northrop HL-10",
+    "detail": "NASA 804 / LIFTING BODY",
+    "group": "aircraft",
+    "year": "1966"
+  },
+  {
+    "id": "sh3d",
+    "title": "Sikorsky SH-3D Sea King",
+    "detail": "HS-4 / NT 66",
+    "group": "aircraft",
+    "year": "1969"
+  },
+  {
+    "id": "c47h",
+    "title": "Douglas C-47H",
+    "detail": "NASA / TOW AIRCRAFT",
+    "group": "aircraft",
+    "year": "1963"
+  },
+  {
+    "id": "llrv1",
+    "title": "Bell LLRV-1",
+    "detail": "LUNAR LANDING RESEARCH VEHICLE",
+    "group": "aircraft",
+    "year": "1964"
+  },
+  {
+    "id": "e1b",
+    "title": "Grumman E-1B Tracer",
+    "detail": "VAW-111 / RELAY",
+    "group": "aircraft",
+    "year": "1969"
+  },
+  {
+    "id": "sg1965",
+    "title": "Aero Spacelines Super Guppy",
+    "detail": "377SG / N1038V",
+    "group": "aircraft",
+    "year": "1965"
+  },
+  {
+    "id": "m2f1",
+    "title": "M2-F1",
+    "detail": "N86652 / LIFTING BODY",
+    "group": "aircraft",
+    "year": "1963"
+  },
+  {
+    "id": "p2v",
+    "title": "Lockheed P2V-5F Neptune",
+    "detail": "VP-5 / RECOVERY STUDY",
+    "group": "aircraft",
+    "year": "1961"
+  },
+  {
     "id": "freedom-7-mercury-mr-3",
     "title": "Freedom 7",
     "detail": "MERCURY / MR-3",
@@ -145,6 +271,41 @@
     "detail": "APOLLO 15 / LUNAR MODULE",
     "group": "spacecraft",
     "year": "1971"
+  },
+  {
+    "id": "sts-1-stack",
+    "title": "Columbia",
+    "detail": "LAUNCH STACK / STS-1",
+    "group": "spacecraft",
+    "year": "1981"
+  },
+  {
+    "id": "sts-6-stack",
+    "title": "Challenger",
+    "detail": "LAUNCH STACK / STS-6",
+    "group": "spacecraft",
+    "year": "1983"
+  },
+  {
+    "id": "sts-26-stack",
+    "title": "Discovery",
+    "detail": "LAUNCH STACK / STS-26",
+    "group": "spacecraft",
+    "year": "1988"
+  },
+  {
+    "id": "sts-134-stack",
+    "title": "Endeavour",
+    "detail": "LAUNCH STACK / STS-134",
+    "group": "spacecraft",
+    "year": "2011"
+  },
+  {
+    "id": "sts-135-stack",
+    "title": "Atlantis",
+    "detail": "LAUNCH STACK / STS-135",
+    "group": "spacecraft",
+    "year": "2011"
   },
   {
     "id": "uss-lake-champlain-cvs-39-starboard-bow",
@@ -371,6 +532,20 @@
     "year": ""
   },
   {
+    "id": "catalina",
+    "title": "Pontiac Catalina",
+    "detail": "M2-F1 / TOW CAR",
+    "group": "ground",
+    "year": "1963"
+  },
+  {
+    "id": "ksc-crawler",
+    "title": "Crawler-transporter",
+    "detail": "KENNEDY / TRACKED TRANSPORT",
+    "group": "ground",
+    "year": ""
+  },
+  {
     "id": "lc-5-mercury-launch-pad",
     "title": "LC-5",
     "detail": "MERCURY / LAUNCH PAD",
@@ -451,6 +626,181 @@
     "id": "lc-30-1961-distant-scenery",
     "title": "LC-30",
     "detail": "1961 / DISTANT SCENERY",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-39a-1981-tower",
+    "title": "LC-39A",
+    "detail": "COLUMBIA / 1981 / TOWER",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-39a-1981",
+    "title": "LC-39A",
+    "detail": "COLUMBIA / 1981",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-39b-1988-tower",
+    "title": "LC-39B",
+    "detail": "DISCOVERY / 1988 / TOWER",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-39b-1988",
+    "title": "LC-39B",
+    "detail": "DISCOVERY / 1988",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-39a-2011-tower",
+    "title": "LC-39A",
+    "detail": "ATLANTIS / 2011 / TOWER",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-39a-2011",
+    "title": "LC-39A",
+    "detail": "ATLANTIS / 2011",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-vab-1981",
+    "title": "Vehicle Assembly Building",
+    "detail": "KENNEDY / 1981",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-vab",
+    "title": "Vehicle Assembly Building",
+    "detail": "KENNEDY / SHUTTLE ERA",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-lcc",
+    "title": "Launch Control Center",
+    "detail": "KENNEDY / FIRING ROOMS",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-opf12",
+    "title": "Orbiter Processing Facility",
+    "detail": "KENNEDY / BAYS 1 & 2",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-opf3",
+    "title": "Orbiter Processing Facility",
+    "detail": "KENNEDY / BAY 3",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-mlp",
+    "title": "Mobile Launcher Platform",
+    "detail": "KENNEDY / SHUTTLE ERA",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-slf",
+    "title": "Shuttle Landing Facility",
+    "detail": "KENNEDY / RUNWAY",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-slf-1990",
+    "title": "Shuttle Landing Facility",
+    "detail": "KENNEDY / 1990",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "ksc-crawlerway",
+    "title": "Crawlerway",
+    "detail": "KENNEDY / TRANSPORT ROUTE",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "skid-tower",
+    "title": "Skid Strip",
+    "detail": "CONTROL TOWER / CRASH RESCUE",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-s",
+    "title": "Hangar S",
+    "detail": "ORIGINAL CONFIGURATION",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-s-labs",
+    "title": "Hangar S",
+    "detail": "LABORATORY ANNEXES",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-s-mercury",
+    "title": "Hangar S",
+    "detail": "MERCURY / CREW QUARTERS",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-s-mercury-labs",
+    "title": "Hangar S",
+    "detail": "MERCURY / LABORATORY ANNEXES",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-ae",
+    "title": "Hangar AE",
+    "detail": "TELEMETRY HALL",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-ae-west",
+    "title": "Hangar AE",
+    "detail": "WEST EXTENSION",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "hangar-ae-both",
+    "title": "Hangar AE",
+    "detail": "BOTH EXTENSIONS",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "engineering",
+    "title": "Engineering and Operations",
+    "detail": "BUILDING 60650 / SOUTH WING",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "mercury-control",
+    "title": "Mercury Control Center",
+    "detail": "BUILDING 1385",
     "group": "facilities",
     "year": ""
   }
