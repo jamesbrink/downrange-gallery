@@ -72,9 +72,16 @@ function toggle(item) {
   if (savedOnly) {
     const index = visible.indexOf(item);
     filter();
+    const next = visible[Math.min(index,visible.length-1)];
     if (!viewer.open) {
-      const next = visible[Math.min(index,visible.length-1)];
       (next ? get('star-'+next.id) : get('reset')).focus({preventScroll:true});
+    } else if (index >= 0 && sequence !== catalog) {
+      sequence = visible.slice();
+      if (!next) closePlate();
+      else {
+        history.replaceState(null,'','#'+next.id);
+        openPlate(next);
+      }
     }
   } else {
     get('count').textContent = saved.size;
@@ -204,7 +211,14 @@ function wire() {
   get('forward').onclick=()=>move(1);
   get('close').onclick=closePlate;
   viewer.addEventListener('cancel',e=>{e.preventDefault();closePlate();});
-  viewer.onclose=()=>{current=null;document.title='Downrange — Model gallery';};
+  viewer.onclose=()=>{
+    if (savedOnly && current && sequence !== catalog) {
+      const link = get('star-'+current.id)?.closest('article').querySelector('.card');
+      (link || get('reset')).focus();
+    }
+    current=null;
+    document.title='Downrange — Model gallery';
+  };
   window.addEventListener('hashchange',route);
   document.addEventListener('keydown', e=>{
     if (e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
