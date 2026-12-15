@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Downrange — Model gallery</title>
+<meta name="description" content="Explore the spacecraft, aircraft, ground vehicles, ships and launch facilities of Downrange, a historical spaceflight simulator.">
+<meta name="theme-color" content="#08121d">
+<meta property="og:title" content="Downrange • Model gallery">
+<meta property="og:image" content="https://jamesbrink.github.io/downrange-gallery/collection/lockheed-t-33a-shooting-star-90939.webp">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="./" aria-label="Downrange home"><img src="collection/downrange.svg" alt="Downrange"></a>
+<span class="identity mono">Model gallery</span>
+<nav><button id="favorites" aria-pressed="false"><svg><use href="#bookmark"/></svg>Saved <span id="count">0</span></button>
+<button id="about" aria-label="About"><svg><use href="#info"/></svg><span>About</span></button></nav>
+</header>
+<main>
+<section class="hero" aria-label="Featured models">
+<div class="wrap stage">
+<div class="canvas"><img id="heroImage" fetchpriority="high" alt=""></div>
+<div class="copy">
+<div class="eyebrow mono"><span class="tick"></span><span id="featureGroup">Featured</span></div>
+<div aria-live="polite"><h1 id="featureName">Downrange</h1><p id="featureDetail"></p></div>
+<button class="primary" id="open"><svg><use href="collection/objects.svg#inspect"/></svg>Inspect model <svg><use href="collection/objects.svg#next"/></svg></button>
+</div>
+<div class="carousel">
+<button id="prev" aria-label="Previous feature"><svg><use href="#left"/></svg></button>
+<div id="dots"></div>
+<button id="next" aria-label="Next feature"><svg><use href="#right"/></svg></button>
+</div>
+<span class="plate mono" id="plate"></span>
+</div>
+</section>
+<section id="collection" class="wrap">
+<div class="cataloghead"><h2 id="catalogtitle">Collection</h2><span id="total" aria-live="polite" class="mono"></span>
+<label class="search"><svg><use href="collection/objects.svg#inspect"/></svg><input id="query" type="search" aria-label="Search models" placeholder="Search models" autocomplete="off"><kbd>/</kbd></label></div>
+<div id="groups" aria-label="Filter models" role="group"></div>
+<div id="grid"></div>
+<div id="empty" hidden><p></p><button id="reset">Show all models</button></div>
+<noscript>Enable JavaScript to explore the collection.</noscript>
+</section>
+</main>
+<footer class="wrap"><span class="mono">Downrange &nbsp; / &nbsp; urandom.io Studios</span><a href="#">Back to top ↑</a></footer>
+<dialog id="viewer" aria-labelledby="model">
+<div class="toolbar"><div class="mono" id="position"></div><div class="actions">
+<button id="save" aria-label="Save model"><svg><use href="#bookmark"/></svg></button>
+<button id="share" aria-label="Copy link"><svg><use href="#link"/></svg></button>
+<button id="zoom" aria-label="Zoom image"><svg><use href="collection/objects.svg#inspect"/></svg></button>
+<button id="close" aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button>
+</div></div>
+<div id="photo"><img id="large" alt="" draggable="false"></div>
+<div class="caption"><div><h2 id="model"></h2><p id="details"></p></div>
+<div class="actions"><button id="back" aria-label="Previous render"><svg><use href="#left"/></svg></button><button id="forward" aria-label="Next render"><svg><use href="#right"/></svg></button></div></div>
+<output id="toast"></output>
+</dialog>
+<dialog id="story" aria-labelledby="storyTitle"><form method="dialog"><button aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button></form>
+<img src="collection/downrange.svg" alt="Downrange">
+<h2 id="storyTitle">From the Cape to orbit</h2>
+<p>Downrange is a historical spaceflight simulator by urandom.io Studios. Fly the Mercury missions, explore the Cape and see the equipment behind each flight.</p>
+<p>These studio renders show models from the game. Each view is framed separately, so apparent size varies. Some details are estimated, and the gallery includes work in progress.</p>
+<p>Save favorites on this device or copy a link to a specific view. Use the arrow keys to browse and Escape to close.</p></dialog>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5z"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M9 15l6-6m-6 1L6 13a4 4 0 0 0 5 6l3-3m1-2 3-3a4 4 0 0 0-5-6l-3 3"/></symbol>
+</svg></body></html>
