@@ -69,8 +69,14 @@ function toggle(item) {
   else saved.add(item.id);
   try { localStorage.setItem('downrange.saved', JSON.stringify([...saved])); } catch {}
   if (current) savedState(get('save'), current);
-  if (savedOnly) filter();
-  else {
+  if (savedOnly) {
+    const index = visible.indexOf(item);
+    filter();
+    if (!viewer.open) {
+      const next = visible[Math.min(index,visible.length-1)];
+      (next ? get('star-'+next.id) : get('reset')).focus({preventScroll:true});
+    }
+  } else {
     get('count').textContent = saved.size;
     const star = get('star-' + item.id);
     if (star) savedState(star, item);
@@ -138,6 +144,7 @@ function openPlate(item) {
   get('position').textContent = types[item.group][0] + ' / ' + fmt(sequence.indexOf(item)+1) + ' of ' + fmt(sequence.length);
   get('model').textContent = item.title;
   get('details').textContent = label(item);
+  get('photo').classList.toggle('vertical',item.group==='spacecraft');
   get('large').src = imagePath(item);
   get('large').alt = describe(item);
   get('toast').textContent = '';
@@ -202,6 +209,12 @@ function wire() {
   document.addEventListener('keydown', e=>{
     if (e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
     const step = {ArrowRight:1,ArrowLeft:-1}[e.key];
+    if (viewer.open && get('photo').classList.contains('zoomed') && e.key.startsWith('Arrow')) {
+      const vertical = {ArrowUp:-1,ArrowDown:1}[e.key];
+      e.preventDefault();
+      get('photo').scrollBy((step||0)*80,(vertical||0)*80);
+      return;
+    }
     if (step) { e.preventDefault(); if(viewer.open) move(step);else feature(slide+step); }
     if (!viewer.open && e.key==='/') {e.preventDefault();get('query').focus();}
   });
