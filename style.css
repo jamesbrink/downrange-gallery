@@ -146,13 +146,24 @@ nav{gap:15px}nav button{gap:6px;font-size:14px}#about{min-width:32px}
 @media(min-width:540px) and (max-width:760px){#groups{grid-template-columns:repeat(3,auto)}}
 @media(max-width:360px){#groups button{font-size:13px}.plate{font-size:10px}.primary{margin-top:14px}}
 button:disabled{opacity:.38;cursor:default}
-.portrait,.canvas.tall{background-size:100% 100%}
+.portrait,.canvas{background-size:100% 100%}
 .portrait img,.canvas.tall img{width:auto;height:100%;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 6% 94%,transparent)}
 @media(min-width:761px){
   .canvas:not(.tall){right:-3%;left:30%;mask-image:linear-gradient(90deg,transparent,#000 22% 96%,transparent)}
-  .canvas:not(.tall) img{object-fit:contain}
+  .canvas:not(.tall) img{object-fit:contain;width:auto;margin:auto;max-width:100%;mask-image:linear-gradient(90deg,transparent,#000 5% 95%,transparent)}
   .stage{height:clamp(382px,39vw,668px)}
 }
 article,.picture{min-width:0}.portrait img{max-width:100%}
 
 @media(min-width:761px){#viewer:has(.vertical:not(.zoomed)){width:clamp(600px,calc(73.6dvh - 141px),752px)}}
+
+/* The glint tracks the title artwork in its own coordinate space. */
+.brand{position:relative;width:214px;margin-left:-14px;flex-shrink:0}
+.brand img{aspect-ratio:526/162}
+.brand i{position:absolute;pointer-events:none;width:4px;height:4px;transform:translate(-50%,-50%);border-radius:50%;background:#fff9dd;box-shadow:0 0 5px 1px #fff0c7,0 0 14px 4px #ffa22f;opacity:0}
+.brand i::after,.brand i::before{content:"";position:absolute;inset:1.5px -9px;background:linear-gradient(90deg,transparent,#fff,transparent)}
+.brand i::after{transform:rotate(90deg) scaleX(.65)}
+.canvas,#photo:not(.zoomed){touch-action:pan-y pinch-zoom}
+@media(max-width:760px){.brand{width:min(47vw,178px);margin-left:-10px}.carousel #dots button{width:16px}}
+@media(max-width:370px){.carousel #dots button{width:12px}nav{gap:7px}}
+@media(prefers-reduced-motion:reduce){.brand i{display:none}}

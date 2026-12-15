@@ -2,7 +2,8 @@
 const get = id => document.getElementById(id);
 const types = {
   all: ['All views', 'focus'], aircraft: ['Aircraft', 'fly'], spacecraft: ['Spacecraft', 'rocket'],
-  ground: ['Ground vehicles', 'drive'], carrier: ['Carriers','wings'], facilities: ['Launch sites','tools']
+  shuttle: ['Orbiters', 'orbit'],
+  ground: ['Ground vehicles', 'drive'], carrier: ['Carriers','wings'], facilities: ['Facilities','tools']
 };
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [];
@@ -34,7 +35,7 @@ function button(text, icon, fn) {
 function backdrop(img) {
   const box = img.parentElement;
   box.style.backgroundImage = '';
-  if (!img.naturalWidth || img.naturalWidth >= img.naturalHeight) return;
+  if (!img.naturalWidth) return;
   const strip = document.createElement('canvas');
   strip.width = 1;
   strip.height = img.naturalHeight;
@@ -117,7 +118,14 @@ function card(item) {
 }
 
 function filter() {
-  const tokens = get('query').value.toLowerCase().split(/\s+/);
+  const query = get('query').value.trim();
+  const url = new URL(location.href);
+  for (const [key,value] of [['q',query],['group',group==='all'?'':group]]) {
+    if (value) url.searchParams.set(key,value);
+    else url.searchParams.delete(key);
+  }
+  if (url.href !== location.href) history.replaceState(null,'',url);
+  const tokens = query.toLowerCase().split(/\s+/);
   visible = catalog.filter(item => {
     if ((savedOnly && !saved.has(item.id)) || (group!=='all' && item.group !== group)) return false;
     const haystack = (describe(item) + ' ' + types[item.group][0]).toLowerCase().replace(/-/g,'');
@@ -181,11 +189,67 @@ function reset() {
   get('query').value='';
   filter();
 }
+// Match the title screen trajectory, timing and easing. The word stays visible
+// while the glint traces the line. The SVG itself is the still fallback.
+function animateBrand() {
+  const brand=document.querySelector('.brand');
+  const art=brand.querySelector('img');
+  const star=brand.querySelector('i');
+  const still=matchMedia('(prefers-reduced-motion: reduce)');
+  let frame;
+  function play() {
+    if (still.matches || frame) return;
+    const start=performance.now()+80;
+    function draw(now) {
+      const t=Math.min(1,Math.max(0,(now-start)/2200));
+      const f=1-(1-t)**2;
+      const lean=f**1.12;
+      const x=(40+446*f)/526*100;
+      const y=(72-184*lean*(1-lean))/162*100;
+      const edge=x+1.6*t**6;
+      art.style.clipPath='polygon(0 0,'+edge+'% 0,'+edge+'% 48%,100% 48%,100% 100%,0 100%)';
+      star.style.left=x+'%';
+      star.style.top=y+'%';
+      star.style.opacity=Math.min(1,t*22,(1-t)*8);
+      if (t<1 && !still.matches) frame=requestAnimationFrame(draw);
+      else { art.style.clipPath=''; star.style.opacity=0; frame=null; }
+    }
+    draw(start);
+  }
+  if (art.complete) play();
+  else art.addEventListener('load',play,{once:true});
+  brand.addEventListener('pointerenter',play);
+  brand.addEventListener('focus',play);
+}
+
+function swipe(target,step) {
+  let start=null;
+  target.addEventListener('touchstart',event=>{
+    start=event.touches.length===1 && !target.classList.contains('zoomed') ? event.touches[0] : null;
+  },{passive:true});
+  target.addEventListener('touchcancel',()=>{start=null;});
+  target.addEventListener('touchend',event=>{
+    if (!start || !event.changedTouches.length) return;
+    const end=event.changedTouches[0];
+    const dx=end.clientX-start.clientX;
+    const dy=end.clientY-start.clientY;
+    start=null;
+    if (Math.abs(dx)>Math.max(48,Math.abs(dy)*1.6)) {
+      if(event.cancelable) event.preventDefault();
+      step(dx<0 ? 1 : -1);
+    }
+  },{passive:false});
+}
+
+animateBrand();
+
 function wire() {
+  swipe(document.querySelector('.canvas'),step=>feature(slide+step));
+  swipe(get('photo'),move);
   for (const [key, [name,icon]] of Object.entries(types)) {
     const b = button(name,'collection/objects.svg#'+icon,()=>{group=key;filter();});
     b.dataset.group = key;
-    get('groups').append(b);
+    if (key==='all' || catalog.some(item=>item.group===key)) get('groups').append(b);
   }
   featured.forEach((item,index) => {
     const b=button('',null,()=>feature(index));
@@ -235,13 +299,18 @@ function wire() {
 }
 
 fetch('collection/catalog.json').then(response=>response.json()).then(rows=>{
-  const picks=['Northrop T-38A','Gemini III','Volkswagen Type 1','USS Randolph','LC-5','Pregnant Guppy'];
-  const first=picks.map(t=>rows.find(r=>r.title===t)).filter(Boolean);
+  const picks=['Lockheed T-33A','Columbia','LC-39A','Gemini III','Boeing NB-52B','Sikorsky SH-3D Sea King','Volkswagen Type 1','USS Randolph','Hangar S','Pregnant Guppy'];
+  const pick = name => rows.find(row => row.title===name);
+  const first=picks.map(pick).filter(Boolean);
   catalog=[...first,...rows.filter(r=>!first.includes(r))];
   saved=new Set(rows.filter(i=>saved.has(i.id)).map(i=>i.id));
-  featured=['Lockheed T-33A','Falcon','Engine 1','USS Lake Champlain','LC-34']
-    .map(title=>rows.find(r=>r.title===title)).filter(Boolean);
+  featured=['Columbia','Lockheed T-33A','Falcon','Engine 1','USS Lake Champlain','LC-39A']
+    .map(pick).filter(Boolean);
   if (!featured.length) featured=rows.slice(0,5);
+  const params = new URLSearchParams(location.search);
+  const requested = params.get('group');
+  if (catalog.some(row => row.group===requested)) group=requested;
+  get('query').value=params.get('q') || '';
   wire();
   feature(0);
   filter();
