@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="9" fill="#08121d"/><path d="M5 18Q23 3 43 18M5 40H43" fill="none" stroke="#ffc269" stroke-width="2"/><path d="M12 18H26C41 18 41 36 26 36H12ZM18 23V31H26C33 31 33 23 26 23Z" fill-rule="evenodd" fill="#fffaf1"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110 -70 220 140" role="img" aria-label="urandom.io Studios">
+  <defs>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#fffbed"/><stop offset="1" stop-color="#b6c4d1"/>
+    </linearGradient>
+    <path id="front" d="M-108 0a108 28 0 0 0 216 0" transform="rotate(-23)"/>
+    <mask id="cross">
+      <path fill="#fff" d="M-110-70h220V70h-220z"/>
+      <use href="#front" fill="none" stroke="#000" stroke-width="12"/>
+    </mask>
+  </defs>
+  <ellipse rx="108" ry="28" transform="rotate(-23)" fill="none" stroke="#ffb655" stroke-width="2.7"/>
+  <g mask="url(#cross)">
+    <path fill="url(#silver)" transform="skewX(-6)" d="M-50-55h22v68a28 28 0 0 0 56 0v-68h22v68a50 50 0 0 1-100 0Z"/>
+  </g>
+  <use href="#front" fill="none" stroke="#ffc26b" stroke-width="4"/>
+  <circle cx="93" cy="-48" r="6.4" fill="#ffe9ac"/>
+</svg>

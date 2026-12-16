@@ -8,7 +8,7 @@ const types = {
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [];
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
-let saved = new Set(), toastTimer;
+let saved = new Set(), toastTimer, focusPoint = null;
 try { saved = new Set(JSON.parse(localStorage.getItem('downrange.saved')) || []); } catch {}
 const fmt = n => String(n).padStart(2,'0');
 const imagePath = (item, small = false) => 'collection/' + (small ? 'small-' : '') + item.id + '.webp';
@@ -43,18 +43,53 @@ function backdrop(img) {
   box.style.backgroundImage = 'url(' + strip.toDataURL() + ')';
 }
 
+// Landmarks are normalized against the original renders, independent of viewport.
+const landmarks = {
+  'sts-1': [['Flight deck',32,71,-1],['Delta wing',75,64,1]],
+  'falcon-apollo-15-lunar-module': [['Antenna',48,19,-1],['Landing gear',81,72,1]],
+  'lockheed-t-33a-shooting-star-90939': [['Tip tank',21,73,-1],['Canopy',63,46,1]],
+  'engine-1-usaf-750-series-pumper': [['Ladder',29,32,-1],['Cab',83,53,1]],
+  'uss-lake-champlain-cvs-39-starboard-bow': [['Island',48,51,-1],['Flight deck',78,64,1]],
+  'lunar-roving-vehicle-apollo-lunar-surface': [['Antenna',71,25,1],['Wheel',23,71,-1]]
+};
+
+function annotate(item) {
+  const pins = get('pins');
+  pins.replaceChildren();
+  for (const [name,x,y,direction] of landmarks[item.id] || []) {
+    const pin = button('',null,()=>{
+      focusPoint = [x/100,y/100];
+      location.hash=item.id;
+    });
+    const text = document.createElement('span');
+    text.textContent = name;
+    pin.append(text);
+    pin.className = direction === 1 ? 'pin right' : 'pin left';
+    pin.style.left=x+'%';
+    pin.style.top=y+'%';
+    pin.setAttribute('aria-label','Zoom in on '+name.toLowerCase());
+    pins.append(pin);
+  }
+}
+
 function feature(index) {
   slide = (index + featured.length) % featured.length;
   const item = featured[slide];
   document.querySelector('.canvas').classList.toggle('tall',item.group==='spacecraft');
-  document.querySelector('.copy').classList.toggle('long',item.title.length>17);
-  get('heroImage').onload = event => backdrop(event.target);
+  document.querySelector('.copy').classList.toggle('long',item.title.length>12);
+  document.querySelector('.canvas').classList.toggle('wide',item.id !== 'sts-1' && item.group !== 'spacecraft');
+  const img=get('heroImage');
+  img.onload = () => {
+    img.parentElement.style.aspectRatio=img.naturalWidth+'/'+img.naturalHeight;
+    annotate(item);
+  };
   get('heroImage').src = imagePath(item);
   get('heroImage').alt = describe(item);
-  get('featureGroup').textContent = 'Featured  /  ' + types[item.group][0];
+  document.querySelector('.eyebrow use').setAttribute('href','collection/objects.svg#'+types[item.group][1]);
+  get('featureGroup').textContent = types[item.group][0];
   get('featureName').textContent = item.title;
   get('featureDetail').textContent = label(item);
-  get('plate').textContent = 'View  ' + fmt(slide+1) + ' / ' + fmt(featured.length);
+  get('plate').textContent = fmt(slide+1) + ' / ' + fmt(featured.length);
   [...get('dots').children].forEach((el,i) => el.setAttribute('aria-current', i===slide));
 }
 
@@ -131,8 +166,9 @@ function filter() {
     const haystack = (describe(item) + ' ' + types[item.group][0]).toLowerCase().replace(/-/g,'');
     return tokens.every(term=>haystack.includes(term.replace(/-/g,'')));
   });
-  get('catalogtitle').textContent = savedOnly ? 'Saved' : 'Collection';
+  get('catalogtitle').textContent = savedOnly ? 'Saved models' : 'Model gallery';
   get('favorites').setAttribute('aria-pressed',savedOnly);
+  get('unsaveFilter').hidden = !savedOnly;
   get('count').textContent = saved.size;
   get('total').textContent = visible.length + (visible.length===1 ? ' view' : ' views');
   get('grid').replaceChildren(...visible.map(card));
@@ -142,12 +178,12 @@ function filter() {
   [...get('groups').children].forEach(b => b.setAttribute('aria-pressed',b.dataset.group===group));
 }
 
-function zoom(active) {
+function zoom(active, [x,y]=[.5,.5]) {
   get('photo').classList.toggle('zoomed', active);
   get('zoom').setAttribute('aria-pressed',active);
   get('zoom').setAttribute('aria-label',active?'Fit image':'Zoom image');
   const frame = get('photo');
-  frame.scrollTo((frame.scrollWidth-frame.clientWidth)/2,(frame.scrollHeight-frame.clientHeight)/2);
+  frame.scrollTo(frame.scrollWidth*x-frame.clientWidth/2,frame.scrollHeight*y-frame.clientHeight/2);
 }
 
 function openPlate(item) {
@@ -165,6 +201,13 @@ function openPlate(item) {
   get('toast').textContent = '';
   savedState(get('save'),item);
   zoom(false);
+  if (focusPoint) {
+    const point = focusPoint;
+    focusPoint = null;
+    get('large').decode().then(() => {
+      if (viewer.open && current === item) zoom(true,point);
+    }).catch(()=>{});
+  }
   get('forward').disabled = get('back').disabled = sequence.length < 2;
   document.title = item.title + ' — Downrange';
 }
@@ -189,39 +232,6 @@ function reset() {
   get('query').value='';
   filter();
 }
-// Match the title screen trajectory, timing and easing. The word stays visible
-// while the glint traces the line. The SVG itself is the still fallback.
-function animateBrand() {
-  const brand=document.querySelector('.brand');
-  const art=brand.querySelector('img');
-  const star=brand.querySelector('i');
-  const still=matchMedia('(prefers-reduced-motion: reduce)');
-  let frame;
-  function play() {
-    if (still.matches || frame) return;
-    const start=performance.now()+80;
-    function draw(now) {
-      const t=Math.min(1,Math.max(0,(now-start)/2200));
-      const f=1-(1-t)**2;
-      const lean=f**1.12;
-      const x=(40+446*f)/526*100;
-      const y=(72-184*lean*(1-lean))/162*100;
-      const edge=x+1.6*t**6;
-      art.style.clipPath='polygon(0 0,'+edge+'% 0,'+edge+'% 48%,100% 48%,100% 100%,0 100%)';
-      star.style.left=x+'%';
-      star.style.top=y+'%';
-      star.style.opacity=Math.min(1,t*22,(1-t)*8);
-      if (t<1 && !still.matches) frame=requestAnimationFrame(draw);
-      else { art.style.clipPath=''; star.style.opacity=0; frame=null; }
-    }
-    draw(start);
-  }
-  if (art.complete) play();
-  else art.addEventListener('load',play,{once:true});
-  brand.addEventListener('pointerenter',play);
-  brand.addEventListener('focus',play);
-}
-
 function swipe(target,step) {
   let start=null;
   target.addEventListener('touchstart',event=>{
@@ -241,7 +251,7 @@ function swipe(target,step) {
   },{passive:false});
 }
 
-animateBrand();
+
 
 function wire() {
   swipe(document.querySelector('.canvas'),step=>feature(slide+step));
@@ -254,16 +264,30 @@ function wire() {
   featured.forEach((item,index) => {
     const b=button('',null,()=>feature(index));
     b.setAttribute('aria-label','Feature '+item.title);
+    const preview = new Image();
+    preview.src = imagePath(item,true);
+    preview.alt = '';
+    b.title = item.title;
+    b.append(preview);
     get('dots').append(b);
   });
   get('prev').onclick = () => feature(slide-1);
   get('next').onclick = () => feature(slide+1);
   get('open').onclick = get('heroImage').onclick = () => {location.hash=featured[slide].id;};
   get('query').oninput = filter;
+  get('browse').onclick = () => {savedOnly=false;filter();get('collection').scrollIntoView();get('query').focus({preventScroll:true});};
   get('about').onclick = () => get('story').showModal();
   get('favorites').onclick = () => {savedOnly=!savedOnly; reset();get('collection').scrollIntoView();};
+  get('unsaveFilter').onclick = () => {savedOnly=false;reset();get('query').focus();};
   get('reset').onclick = () => {savedOnly=false;reset();};
-  get('photo').onclick = get('zoom').onclick = () => zoom(!get('photo').classList.contains('zoomed'));
+  get('zoom').onclick = () => zoom(!get('photo').classList.contains('zoomed'));
+  get('photo').onclick = e => {
+    if (get('photo').classList.contains('zoomed')) return zoom(false);
+    const box=get('large').getBoundingClientRect();
+    const ratio=get('large').naturalWidth/get('large').naturalHeight;
+    const w=Math.min(box.width,box.height*ratio), h=w/ratio;
+    zoom(true,[.5+(e.clientX-box.x-box.width/2)/w,.5+(e.clientY-box.y-box.height/2)/h]);
+  };
   get('save').onclick = () => toggle(current);
   get('share').onclick = async () => {
     clearTimeout(toastTimer);
@@ -304,7 +328,7 @@ fetch('collection/catalog.json').then(response=>response.json()).then(rows=>{
   const first=picks.map(pick).filter(Boolean);
   catalog=[...first,...rows.filter(r=>!first.includes(r))];
   saved=new Set(rows.filter(i=>saved.has(i.id)).map(i=>i.id));
-  featured=['Columbia','Lockheed T-33A','Falcon','Engine 1','USS Lake Champlain','LC-39A']
+  featured=['Columbia','Falcon','Lockheed T-33A','Engine 1','USS Lake Champlain','Lunar Roving Vehicle']
     .map(pick).filter(Boolean);
   if (!featured.length) featured=rows.slice(0,5);
   const params = new URLSearchParams(location.search);
