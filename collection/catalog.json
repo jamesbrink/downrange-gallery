@@ -210,6 +210,69 @@
     "year": "1961"
   },
   {
+    "id": "tf1",
+    "title": "Grumman TF-1 Trader",
+    "detail": "RECOVERY TRANSPORT / FREEDOM 7",
+    "group": "aircraft",
+    "year": "1961"
+  },
+  {
+    "id": "sc54",
+    "title": "Douglas SC-54",
+    "detail": "AIR RESCUE / AURORA 7",
+    "group": "aircraft",
+    "year": "1962"
+  },
+  {
+    "id": "sa16",
+    "title": "Grumman SA-16 Albatross",
+    "detail": "AIR RESCUE / AURORA 7",
+    "group": "aircraft",
+    "year": "1962"
+  },
+  {
+    "id": "hss2",
+    "title": "Sikorsky HSS-2 Sea King",
+    "detail": "HS-3 / AU-61 / AURORA 7",
+    "group": "aircraft",
+    "year": "1962"
+  },
+  {
+    "id": "yr13",
+    "title": "Sikorsky UH-34D Seahorse",
+    "detail": "MARINES / YR13 / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962"
+  },
+  {
+    "id": "jc130b",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "6594TH RCG / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962"
+  },
+  {
+    "id": "bonanza",
+    "title": "Beechcraft Bonanza",
+    "detail": "GORDON COOPER / PATRICK AFB",
+    "group": "aircraft",
+    "year": "1963"
+  },
+  {
+    "id": "gt3-57",
+    "title": "Sikorsky SH-3A Sea King",
+    "detail": "HS-3 / 57 / GEMINI III",
+    "group": "aircraft",
+    "year": "1965"
+  },
+  {
+    "id": "gt3-58",
+    "title": "Sikorsky SH-3A Sea King",
+    "detail": "HS-3 / 58 / GEMINI III",
+    "group": "aircraft",
+    "year": "1965"
+  },
+  {
     "id": "freedom-7-mercury-mr-3",
     "title": "Freedom 7",
     "detail": "MERCURY / MR-3",
@@ -308,6 +371,160 @@
     "year": "2011"
   },
   {
+    "id": "crew-mercury-astronaut",
+    "title": "Mercury Astronaut",
+    "detail": "MARK IV PRESSURE SUIT",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-mercury-astronaut-f",
+    "title": "Mercury Astronaut",
+    "detail": "MARK IV PRESSURE SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-gemini-astronaut",
+    "title": "Gemini Astronaut",
+    "detail": "G3C PRESSURE SUIT",
+    "group": "crew",
+    "year": "1965"
+  },
+  {
+    "id": "crew-gemini-astronaut-f",
+    "title": "Gemini Astronaut",
+    "detail": "G3C PRESSURE SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1965"
+  },
+  {
+    "id": "crew-apollo-astronaut",
+    "title": "Apollo Astronaut",
+    "detail": "A7L PRESSURE SUIT",
+    "group": "crew",
+    "year": "1968"
+  },
+  {
+    "id": "crew-apollo-astronaut-f",
+    "title": "Apollo Astronaut",
+    "detail": "A7L PRESSURE SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1968"
+  },
+  {
+    "id": "crew-cosmonaut-sk1",
+    "title": "Vostok Cosmonaut",
+    "detail": "SK-1 PRESSURE SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-cosmonaut-sk2",
+    "title": "Vostok Cosmonaut",
+    "detail": "SK-2 PRESSURE SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1963"
+  },
+  {
+    "id": "crew-flight-controller",
+    "title": "Flight Controller",
+    "detail": "MERCURY CONTROL / HEADSET",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-control-engineer",
+    "title": "Control Room Engineer",
+    "detail": "MERCURY CONTROL / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-pad-technician",
+    "title": "White Room Technician",
+    "detail": "MERCURY / PAD CREW",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-jet-pilot",
+    "title": "USAF Jet Pilot",
+    "detail": "K-2B SUIT / P-4B HELMET",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-jet-pilot-f",
+    "title": "USAF Jet Pilot",
+    "detail": "K-2B SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-helicopter-pilot",
+    "title": "Recovery Helicopter Pilot",
+    "detail": "APH-5 HELMET / MK-2 VEST",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-helicopter-pilot-f",
+    "title": "Recovery Helicopter Pilot",
+    "detail": "APH-5 HELMET / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-pad-firefighter",
+    "title": "Pad Rescue Firefighter",
+    "detail": "ALUMINIZED PROXIMITY SUIT",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-pad-firefighter-f",
+    "title": "Pad Rescue Firefighter",
+    "detail": "ALUMINIZED SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-utility-driver",
+    "title": "Utility Vehicle Driver",
+    "detail": "CAPE GROUND CREW",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-utility-driver-f",
+    "title": "Utility Vehicle Driver",
+    "detail": "CAPE GROUND CREW / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-water-driver",
+    "title": "Water Tender Driver",
+    "detail": "FIRE SUPPORT CREW",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-water-driver-f",
+    "title": "Water Tender Driver",
+    "detail": "FIRE SUPPORT CREW / SANDBOX",
+    "group": "crew",
+    "year": "1961"
+  },
+  {
+    "id": "crew-apollo-eva",
+    "title": "Apollo Lunar EVA Suit",
+    "detail": "A7LB / PLSS & GOLD VISOR",
+    "group": "crew",
+    "year": "1971"
+  },
+  {
     "id": "uss-lake-champlain-cvs-39-starboard-bow",
     "title": "USS Lake Champlain",
     "detail": "CVS-39 / STARBOARD BOW",
@@ -334,6 +551,13 @@
     "detail": "CVS-15 / PORT QUARTER",
     "group": "carrier",
     "year": ""
+  },
+  {
+    "id": "uss-noa-dd-841",
+    "title": "USS Noa",
+    "detail": "DD-841 / FRIENDSHIP 7 RECOVERY",
+    "group": "carrier",
+    "year": "1962"
   },
   {
     "id": "ford-custom-300-1957-fordor-sedan",
@@ -521,6 +745,13 @@
     "id": "clark-cortez-apollo-7-crew-transfer",
     "title": "Clark Cortez",
     "detail": "APOLLO 7 / CREW TRANSFER",
+    "group": "ground",
+    "year": ""
+  },
+  {
+    "id": "dodge-d100-utiline-1967-cape-study",
+    "title": "Dodge D100 Utiline",
+    "detail": "1967 / CAPE STUDY",
     "group": "ground",
     "year": ""
   },

@@ -2,9 +2,10 @@
 const get = id => document.getElementById(id);
 const types = {
   all: ['All views', 'focus'], aircraft: ['Aircraft', 'fly'], spacecraft: ['Spacecraft', 'rocket'],
-  shuttle: ['Orbiters', 'orbit'],
-  ground: ['Ground vehicles', 'drive'], carrier: ['Carriers','wings'], facilities: ['Facilities','tools']
+  shuttle: ['Orbiters', 'orbit'], crew: ['Crew', 'crew'],
+  ground: ['Ground vehicles', 'drive'], carrier: ['Ships','wings'], facilities: ['Facilities','tools']
 };
+const portrait = item => item.group === 'spacecraft' || item.group === 'crew';
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [];
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
@@ -75,9 +76,9 @@ function annotate(item) {
 function feature(index) {
   slide = (index + featured.length) % featured.length;
   const item = featured[slide];
-  document.querySelector('.canvas').classList.toggle('tall',item.group==='spacecraft');
+  document.querySelector('.canvas').classList.toggle('tall',portrait(item));
   document.querySelector('.copy').classList.toggle('long',item.title.length>12);
-  document.querySelector('.canvas').classList.toggle('wide',item.id !== 'sts-1' && item.group !== 'spacecraft');
+  document.querySelector('.canvas').classList.toggle('wide',item.id !== 'sts-1' && !portrait(item));
   const img=get('heroImage');
   img.onload = () => {
     img.parentElement.style.aspectRatio=img.naturalWidth+'/'+img.naturalHeight;
@@ -132,12 +133,12 @@ function card(item) {
   link.href = '#' + item.id;
   link.className = 'card';
   const pic = document.createElement('div');
-  pic.className = 'picture' + (item.group === 'spacecraft' ? ' portrait' : '');
+  pic.className = 'picture' + (portrait(item) ? ' portrait' : '');
   const image = new Image();
   image.loading = 'lazy';
   image.decoding = 'async';
   image.alt = '';
-  if (item.group==='spacecraft') image.onload = () => backdrop(image);
+  if (portrait(item)) image.onload = () => backdrop(image);
   image.src = imagePath(item,true);
   pic.append(image);
   const h = document.createElement('h3'), info = document.createElement('p');
@@ -195,7 +196,7 @@ function openPlate(item) {
   get('position').textContent = types[item.group][0] + ' / ' + fmt(sequence.indexOf(item)+1) + ' of ' + fmt(sequence.length);
   get('model').textContent = item.title;
   get('details').textContent = label(item);
-  get('photo').classList.toggle('vertical',item.group==='spacecraft');
+  get('photo').classList.toggle('vertical',portrait(item));
   get('large').src = imagePath(item);
   get('large').alt = describe(item);
   get('toast').textContent = '';
@@ -323,7 +324,7 @@ function wire() {
 }
 
 fetch('collection/catalog.json').then(response=>response.json()).then(rows=>{
-  const picks=['Lockheed T-33A','Columbia','LC-39A','Gemini III','Boeing NB-52B','Sikorsky SH-3D Sea King','Volkswagen Type 1','USS Randolph','Hangar S','Pregnant Guppy'];
+  const picks=['Lockheed T-33A','Columbia','Mercury Astronaut','LC-39A','Gemini III','Boeing NB-52B','Sikorsky SH-3D Sea King','Apollo Astronaut','Volkswagen Type 1','USS Randolph','Hangar S','Pregnant Guppy'];
   const pick = name => rows.find(row => row.title===name);
   const first=picks.map(pick).filter(Boolean);
   catalog=[...first,...rows.filter(r=>!first.includes(r))];
