@@ -1,32 +1,55 @@
 'use strict';
 const get = id => document.getElementById(id);
 const types = {
-  all: ['All views', 'focus'], aircraft: ['Aircraft', 'fly'], spacecraft: ['Spacecraft', 'rocket'],
-  shuttle: ['Orbiters', 'orbit'], crew: ['Crew', 'crew'],
-  ground: ['Ground vehicles', 'drive'], carrier: ['Ships','wings'], facilities: ['Facilities','tools']
+  all: ['All', 'focus'],
+  aircraft: ['Aircraft', 'fly'],
+  spacecraft: ['Spacecraft', 'rocket'],
+  shuttle: ['Orbiters', 'orbit'],
+  crew: ['Crew', 'crew'],
+  ground: ['Ground vehicles', 'drive'],
+  carrier: ['Ships', 'wings'],
+  facilities: ['Facilities', 'tools']
+};
+const spotlightPicks = {
+  all: ['sts-1', 'falcon-apollo-15-lunar-module', 'lockheed-t-33a-shooting-star-90939', 'engine-1-usaf-750-series-pumper', 'uss-lake-champlain-cvs-39-starboard-bow', 'lunar-roving-vehicle-apollo-lunar-surface'],
+  aircraft: ['lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d', 'sg1965', 'grumman-s2f-1-tracker-wings-spread'],
+  spacecraft: ['falcon-apollo-15-lunar-module', 'freedom-7-mercury-mr-3', 'gemini-iii-gt-3-molly-brown', 'apollo-7-csm-101-command-service-module', 'sts-1-stack', 'friendship-7-mercury-ma-6'],
+  shuttle: ['sts-1', 'sts-26', 'sts-135', 'sts-6', 'sts-134', 'alt-1'],
+  crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
+  ground: ['engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler', 'clark-cortez-apollo-7-crew-transfer', 'volkswagen-type-1-beetle-two-door-sedan', 'nasa-tv-no-1-mercury-crew-transfer'],
+  carrier: ['uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'uss-lake-champlain-cvs-39-port-quarter', 'uss-randolph-cvs-15-port-quarter'],
+  facilities: ['ksc-39a-1981', 'ksc-vab-1981', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control', 'ksc-lcc']
 };
 const portrait = item => item.group === 'spacecraft' || item.group === 'crew';
 const viewer = get('viewer');
-let catalog = [], featured = [], visible = [];
+let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
 let saved = new Set(), toastTimer, focusPoint = null;
 try { saved = new Set(JSON.parse(localStorage.getItem('downrange.saved')) || []); } catch {}
-const fmt = n => String(n).padStart(2,'0');
+const fmt = n => String(n).padStart(2, '0');
+const plural = n => n + (n === 1 ? ' model' : ' models');
 const imagePath = (item, small = false) => 'collection/' + (small ? 'small-' : '') + item.id + '.webp';
-const label = item => item.detail.replace(' / ', '   ·   ') + (item.year ? '   ·   ' + item.year : '');
+const label = item => {
+  const base = item.detail.replaceAll(' / ', ' · ');
+  const year = item.year && !base.includes(item.year) ? ' · ' + item.year : '';
+  return base + year;
+};
 const describe = item => item.title + ' — ' + label(item);
+const groupTitle = key => key === 'all' ? 'All models' : types[key][0];
+
+function svgIcon(href) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  const use = document.createElementNS(node.namespaceURI, 'use');
+  use.setAttribute('href', href);
+  node.append(use);
+  return node;
+}
 
 function button(text, icon, fn) {
   const b = document.createElement('button');
   b.type = 'button';
-  if (icon) {
-    const node = document.createElementNS('http://www.w3.org/2000/svg','svg');
-    const use = document.createElementNS(node.namespaceURI,'use');
-    use.setAttribute('href',icon);
-    node.append(use);
-    b.append(node);
-  }
-  b.append(text);
+  if (icon) b.append(svgIcon(icon));
+  if (text) b.append(text);
   b.onclick = fn;
   return b;
 }
@@ -35,69 +58,123 @@ function button(text, icon, fn) {
 // in the inspector. A single column also preserves the height of the horizon.
 function backdrop(img) {
   const box = img.parentElement;
+  if (!box) return;
   box.style.backgroundImage = '';
   if (!img.naturalWidth) return;
   const strip = document.createElement('canvas');
   strip.width = 1;
   strip.height = img.naturalHeight;
-  strip.getContext('2d').drawImage(img,0,0,1,strip.height,0,0,1,strip.height);
+  const ctx = strip.getContext('2d');
+  if (!ctx) return;
+  ctx.drawImage(img, 0, 0, 1, strip.height, 0, 0, 1, strip.height);
   box.style.backgroundImage = 'url(' + strip.toDataURL() + ')';
 }
 
 // Landmarks are normalized against the original renders, independent of viewport.
 const landmarks = {
-  'sts-1': [['Flight deck',32,71,-1],['Delta wing',75,64,1]],
-  'falcon-apollo-15-lunar-module': [['Antenna',48,19,-1],['Landing gear',81,72,1]],
-  'lockheed-t-33a-shooting-star-90939': [['Tip tank',21,73,-1],['Canopy',63,46,1]],
-  'engine-1-usaf-750-series-pumper': [['Ladder',29,32,-1],['Cab',83,53,1]],
-  'uss-lake-champlain-cvs-39-starboard-bow': [['Island',48,51,-1],['Flight deck',78,64,1]],
-  'lunar-roving-vehicle-apollo-lunar-surface': [['Antenna',71,25,1],['Wheel',23,71,-1]]
+  'sts-1': [['Flight deck', 32, 71, -1], ['Delta wing', 75, 64, 1]],
+  'falcon-apollo-15-lunar-module': [['Antenna', 48, 19, -1], ['Landing gear', 81, 72, 1]],
+  'lockheed-t-33a-shooting-star-90939': [['Tip tank', 21, 73, -1], ['Canopy', 63, 46, 1]],
+  'engine-1-usaf-750-series-pumper': [['Ladder', 29, 32, -1], ['Cab', 83, 53, 1]],
+  'uss-lake-champlain-cvs-39-starboard-bow': [['Island', 48, 51, -1], ['Flight deck', 78, 64, 1]],
+  'lunar-roving-vehicle-apollo-lunar-surface': [['Antenna', 71, 25, 1], ['Wheel', 23, 71, -1]]
 };
 
 function annotate(item) {
   const pins = get('pins');
   pins.replaceChildren();
-  for (const [name,x,y,direction] of landmarks[item.id] || []) {
-    const pin = button('',null,()=>{
-      focusPoint = [x/100,y/100];
-      location.hash=item.id;
+  for (const [name, x, y, direction] of landmarks[item.id] || []) {
+    const pin = button('', null, () => {
+      focusPoint = [x / 100, y / 100];
+      location.hash = item.id;
     });
     const text = document.createElement('span');
     text.textContent = name;
     pin.append(text);
     pin.className = direction === 1 ? 'pin right' : 'pin left';
-    pin.style.left=x+'%';
-    pin.style.top=y+'%';
-    pin.setAttribute('aria-label','Zoom in on '+name.toLowerCase());
+    pin.style.left = x + '%';
+    pin.style.top = y + '%';
+    pin.setAttribute('aria-label', 'Zoom in on ' + name.toLowerCase());
     pins.append(pin);
   }
 }
 
+function resolveFeatured() {
+  const byId = id => catalog.find(item => item.id === id);
+  const key = savedOnly ? 'saved:' + group + ':' + saved.size : group;
+  if (key === featuredKey && featured.length) return;
+  featuredKey = key;
+
+  let pool = [];
+  if (savedOnly) {
+    pool = catalog.filter(item => saved.has(item.id) && (group === 'all' || item.group === group)).slice(0, 6);
+  }
+  if (!pool.length) {
+    const ids = spotlightPicks[group] || spotlightPicks.all;
+    pool = ids.map(byId).filter(Boolean);
+    if (!pool.length) {
+      pool = (group === 'all' ? catalog : catalog.filter(item => item.group === group)).slice(0, 6);
+    }
+  }
+  featured = pool;
+  renderDots();
+  feature(0);
+}
+
+function renderDots() {
+  const dots = get('dots');
+  dots.replaceChildren();
+  featured.forEach((item, index) => {
+    const b = button('', null, () => feature(index));
+    b.setAttribute('aria-label', 'Spotlight ' + item.title);
+    const preview = new Image();
+    preview.src = imagePath(item, true);
+    preview.alt = '';
+    b.title = item.title;
+    b.append(preview);
+    dots.append(b);
+  });
+  const multi = featured.length > 1;
+  get('prev').disabled = !multi;
+  get('next').disabled = !multi;
+}
+
 function feature(index) {
+  if (!featured.length) return;
   slide = (index + featured.length) % featured.length;
   const item = featured[slide];
-  document.querySelector('.canvas').classList.toggle('tall',portrait(item));
-  document.querySelector('.copy').classList.toggle('long',item.title.length>12);
-  document.querySelector('.canvas').classList.toggle('wide',item.id !== 'sts-1' && !portrait(item));
-  const img=get('heroImage');
+  const canvas = document.querySelector('.canvas');
+  canvas.classList.toggle('tall', portrait(item));
+  document.querySelector('.copy').classList.toggle('long', item.title.length > 14);
+  canvas.classList.toggle('wide', item.id !== 'sts-1' && !portrait(item));
+  const img = get('heroImage');
   img.onload = () => {
-    img.parentElement.style.aspectRatio=img.naturalWidth+'/'+img.naturalHeight;
+    img.parentElement.style.aspectRatio = img.naturalWidth + '/' + img.naturalHeight;
     annotate(item);
   };
-  get('heroImage').src = imagePath(item);
-  get('heroImage').alt = describe(item);
-  document.querySelector('.eyebrow use').setAttribute('href','collection/objects.svg#'+types[item.group][1]);
+  img.src = imagePath(item);
+  img.alt = describe(item);
+  if (img.complete && img.naturalWidth) {
+    img.parentElement.style.aspectRatio = img.naturalWidth + '/' + img.naturalHeight;
+    annotate(item);
+  }
+  document.querySelector('.eyebrow use').setAttribute('href', 'collection/objects.svg#' + types[item.group][1]);
+  get('spotlightLabel').textContent = savedOnly && saved.size
+    ? 'Saved spotlight'
+    : (group === 'all' ? 'Featured spotlight' : types[group][0] + ' spotlight');
   get('featureGroup').textContent = types[item.group][0];
+  get('featureGroup').hidden = group !== 'all';
+  document.querySelector('.eyebrow .sep').hidden = group !== 'all';
   get('featureName').textContent = item.title;
   get('featureDetail').textContent = label(item);
-  get('plate').textContent = fmt(slide+1) + ' / ' + fmt(featured.length);
-  [...get('dots').children].forEach((el,i) => el.setAttribute('aria-current', i===slide));
+  get('plate').textContent = fmt(slide + 1) + ' / ' + fmt(featured.length);
+  [...get('dots').children].forEach((el, i) => el.setAttribute('aria-current', i === slide));
 }
 
 function savedState(b, item) {
   const on = saved.has(item.id);
   b.setAttribute('aria-pressed', on);
-  b.setAttribute('aria-label',(on ? 'Unsave ' : 'Save ') + describe(item));
+  b.setAttribute('aria-label', (on ? 'Unsave ' : 'Save ') + describe(item));
   b.title = on ? 'Remove from saved' : 'Save on this device';
 }
 
@@ -109,14 +186,14 @@ function toggle(item) {
   if (savedOnly) {
     const index = visible.indexOf(item);
     filter();
-    const next = visible[Math.min(index,visible.length-1)];
+    const next = visible[Math.min(index, visible.length - 1)];
     if (!viewer.open) {
-      (next ? get('star-'+next.id) : get('reset')).focus({preventScroll:true});
+      (next ? get('star-' + next.id) : get('reset')).focus({ preventScroll: true });
     } else if (index >= 0 && sequence !== catalog) {
       sequence = visible.slice();
       if (!next) closePlate();
       else {
-        history.replaceState(null,'','#'+next.id);
+        history.replaceState(null, '', '#' + next.id);
         openPlate(next);
       }
     }
@@ -127,7 +204,7 @@ function toggle(item) {
   }
 }
 
-function card(item) {
+function card(item, showGroupBadge) {
   const article = document.createElement('article');
   const link = document.createElement('a');
   link.href = '#' + item.id;
@@ -137,54 +214,152 @@ function card(item) {
   const image = new Image();
   image.loading = 'lazy';
   image.decoding = 'async';
-  image.alt = '';
+  image.alt = describe(item);
   if (portrait(item)) image.onload = () => backdrop(image);
-  image.src = imagePath(item,true);
+  image.src = imagePath(item, true);
   pic.append(image);
-  const h = document.createElement('h3'), info = document.createElement('p');
+  if (showGroupBadge) {
+    const badge = document.createElement('span');
+    badge.className = 'card-badge mono';
+    badge.textContent = types[item.group][0];
+    pic.append(badge);
+  }
+  const body = document.createElement('div');
+  body.className = 'card-body';
+  const h = document.createElement('h3');
+  const info = document.createElement('p');
   h.textContent = item.title;
   info.textContent = label(item);
-  link.append(pic,h,info);
+  body.append(h, info);
+  link.append(pic, body);
   const star = button('', '#bookmark', () => toggle(item));
   star.id = 'star-' + item.id;
   star.className = 'star';
-  savedState(star,item);
-  article.append(link,star);
+  savedState(star, item);
+  article.append(link, star);
   return article;
 }
 
-function filter() {
-  const query = get('query').value.trim();
-  const url = new URL(location.href);
-  for (const [key,value] of [['q',query],['group',group==='all'?'':group]]) {
-    if (value) url.searchParams.set(key,value);
-    else url.searchParams.delete(key);
+function updateGroupCounts() {
+  const base = savedOnly ? catalog.filter(item => saved.has(item.id)) : catalog;
+  const counts = { all: base.length };
+  for (const item of base) counts[item.group] = (counts[item.group] || 0) + 1;
+  for (const b of get('groups').children) {
+    const key = b.dataset.group;
+    const n = counts[key] || 0;
+    const badge = b.querySelector('.pill-count');
+    if (badge) badge.textContent = n;
+    b.classList.toggle('empty-cat', savedOnly && key !== 'all' && n === 0);
   }
-  if (url.href !== location.href) history.replaceState(null,'',url);
-  const tokens = query.toLowerCase().split(/\s+/);
-  visible = catalog.filter(item => {
-    if ((savedOnly && !saved.has(item.id)) || (group!=='all' && item.group !== group)) return false;
-    const haystack = (describe(item) + ' ' + types[item.group][0]).toLowerCase().replace(/-/g,'');
-    return tokens.every(term=>haystack.includes(term.replace(/-/g,'')));
-  });
-  get('catalogtitle').textContent = savedOnly ? 'Saved models' : 'Model gallery';
-  get('favorites').setAttribute('aria-pressed',savedOnly);
-  get('unsaveFilter').hidden = !savedOnly;
-  get('count').textContent = saved.size;
-  get('total').textContent = visible.length + (visible.length===1 ? ' view' : ' views');
-  get('grid').replaceChildren(...visible.map(card));
-  get('empty').hidden = visible.length>0;
-  get('empty').querySelector('p').textContent = savedOnly && !saved.size ?
-    'Use the bookmark on a render to save it here.' : 'No matching views.';
-  [...get('groups').children].forEach(b => b.setAttribute('aria-pressed',b.dataset.group===group));
 }
 
-function zoom(active, [x,y]=[.5,.5]) {
+function syncScrollFades() {
+  const scroller = get('groups');
+  const shell = get('groupsShell');
+  if (!scroller || !shell) return;
+  const max = scroller.scrollWidth - scroller.clientWidth;
+  shell.classList.toggle('fade-left', scroller.scrollLeft > 6);
+  shell.classList.toggle('fade-right', max - scroller.scrollLeft > 6);
+}
+
+function scrollToCollection() {
+  const section = get('collection');
+  if (!section) return;
+  const rect = section.getBoundingClientRect();
+  const targetY = window.scrollY + rect.top;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Scroll cleanly to the top of #collection if user is above it OR scrolled deep past its header.
+  if (rect.top > 12 || rect.top < -90) {
+    window.scrollTo({ top: Math.max(0, targetY), behavior: reduce ? 'auto' : 'smooth' });
+  }
+}
+
+function matchesTokens(item, tokens) {
+  if (!tokens.length) return true;
+  const haystack = (describe(item) + ' ' + types[item.group][0]).toLowerCase().replace(/-/g, '');
+  return tokens.every(term => haystack.includes(term.replace(/-/g, '')));
+}
+
+function filter({ animate = false } = {}) {
+  const query = get('query').value.trim();
+  const url = new URL(location.href);
+  for (const [key, value] of [['q', query], ['group', group === 'all' ? '' : group]]) {
+    if (value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  if (url.href !== location.href) history.replaceState(null, '', url);
+  const tokens = query ? query.toLowerCase().split(/\s+/).filter(Boolean) : [];
+  const baseForGroup = catalog.filter(item =>
+    (!savedOnly || saved.has(item.id)) && (group === 'all' || item.group === group)
+  );
+  visible = baseForGroup.filter(item => matchesTokens(item, tokens));
+
+  const titleText = savedOnly
+    ? (group === 'all' ? 'Saved models' : 'Saved · ' + types[group][0])
+    : groupTitle(group);
+  get('catalogtitle').textContent = titleText;
+  get('favorites').setAttribute('aria-pressed', savedOnly);
+  get('count').textContent = saved.size;
+  get('clearQuery').hidden = !query;
+  get('query').placeholder = group === 'all' ? 'Search all models' : 'Search ' + types[group][0].toLowerCase();
+
+  const hasFilter = savedOnly || group !== 'all' || Boolean(query);
+  get('clearFilters').hidden = !hasFilter;
+  get('total').textContent = query
+    ? visible.length + ' of ' + plural(baseForGroup.length)
+    : plural(visible.length);
+
+  const showGroupBadge = group === 'all';
+  const grid = get('grid');
+  grid.replaceChildren(...visible.map(item => card(item, showGroupBadge)));
+  if (animate) {
+    grid.classList.remove('grid-refresh');
+    void grid.offsetWidth;
+    grid.classList.add('grid-refresh');
+  }
+
+  const isEmpty = visible.length === 0;
+  get('empty').hidden = !isEmpty;
+  if (isEmpty) {
+    const otherMatches = (group !== 'all' && query)
+      ? catalog.filter(item => (!savedOnly || saved.has(item.id)) && matchesTokens(item, tokens)).length
+      : 0;
+    const msg = get('emptyMsg');
+    const searchAllBtn = get('searchAll');
+    if (savedOnly && !saved.size) {
+      msg.textContent = 'Use the bookmark icon on any model to save it on this device.';
+      searchAllBtn.hidden = true;
+    } else if (otherMatches > 0) {
+      msg.textContent = 'No matches in ' + types[group][0] + '. Found ' + plural(otherMatches) + ' across all categories.';
+      searchAllBtn.hidden = false;
+    } else {
+      msg.textContent = 'No matching models.';
+      searchAllBtn.hidden = true;
+    }
+  }
+
+  updateGroupCounts();
+  [...get('groups').children].forEach(b => b.setAttribute('aria-pressed', b.dataset.group === group));
+  resolveFeatured();
+  syncScrollFades();
+}
+
+function selectGroup(key, triggerButton) {
+  const changed = group !== key;
+  group = key;
+  filter({ animate: changed });
+  if (triggerButton) {
+    triggerButton.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  }
+  scrollToCollection();
+}
+
+function zoom(active, [x, y] = [.5, .5]) {
   get('photo').classList.toggle('zoomed', active);
-  get('zoom').setAttribute('aria-pressed',active);
-  get('zoom').setAttribute('aria-label',active?'Fit image':'Zoom image');
+  get('zoom').setAttribute('aria-pressed', active);
+  get('zoom').setAttribute('aria-label', active ? 'Fit image' : 'Zoom image');
   const frame = get('photo');
-  frame.scrollTo(frame.scrollWidth*x-frame.clientWidth/2,frame.scrollHeight*y-frame.clientHeight/2);
+  frame.scrollTo(frame.scrollWidth * x - frame.clientWidth / 2, frame.scrollHeight * y - frame.clientHeight / 2);
 }
 
 function openPlate(item) {
@@ -193,154 +368,202 @@ function openPlate(item) {
     viewer.showModal();
   }
   current = item;
-  get('position').textContent = types[item.group][0] + ' / ' + fmt(sequence.indexOf(item)+1) + ' of ' + fmt(sequence.length);
+  const scopeLabel = group === 'all' ? types[item.group][0] : types[group][0];
+  get('position').textContent = scopeLabel + ' · ' + fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length);
+  get('viewerGroup').textContent = types[item.group][0];
   get('model').textContent = item.title;
   get('details').textContent = label(item);
-  get('photo').classList.toggle('vertical',portrait(item));
+  get('photo').classList.toggle('vertical', portrait(item));
   get('large').src = imagePath(item);
   get('large').alt = describe(item);
   get('toast').textContent = '';
-  savedState(get('save'),item);
+  savedState(get('save'), item);
   zoom(false);
   if (focusPoint) {
     const point = focusPoint;
     focusPoint = null;
     get('large').decode().then(() => {
-      if (viewer.open && current === item) zoom(true,point);
-    }).catch(()=>{});
+      if (viewer.open && current === item) zoom(true, point);
+    }).catch(() => {});
   }
   get('forward').disabled = get('back').disabled = sequence.length < 2;
   document.title = item.title + ' — Downrange';
 }
 
 function route() {
-  const item = catalog.find(v => v.id===location.hash.slice(1));
+  const item = catalog.find(v => v.id === location.hash.slice(1));
   if (item) openPlate(item);
   else if (viewer.open) viewer.close();
 }
 
 function move(step) {
-  const next = sequence[(sequence.indexOf(current)+step+sequence.length)%sequence.length];
-  history.replaceState(null,'','#'+next.id);
+  if (!sequence.length || !current) return;
+  const next = sequence[(sequence.indexOf(current) + step + sequence.length) % sequence.length];
+  history.replaceState(null, '', '#' + next.id);
   openPlate(next);
 }
+
 function closePlate() {
-  history.replaceState(null,'', location.pathname + location.search);
+  history.replaceState(null, '', location.pathname + location.search);
   viewer.close();
 }
+
 function reset() {
-  group='all';
-  get('query').value='';
-  filter();
+  group = 'all';
+  get('query').value = '';
+  filter({ animate: true });
 }
-function swipe(target,step) {
-  let start=null;
-  target.addEventListener('touchstart',event=>{
-    start=event.touches.length===1 && !target.classList.contains('zoomed') ? event.touches[0] : null;
-  },{passive:true});
-  target.addEventListener('touchcancel',()=>{start=null;});
-  target.addEventListener('touchend',event=>{
+
+function swipe(target, step) {
+  let start = null;
+  target.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 && !target.classList.contains('zoomed') ? event.touches[0] : null;
+  }, { passive: true });
+  target.addEventListener('touchcancel', () => { start = null; });
+  target.addEventListener('touchend', event => {
     if (!start || !event.changedTouches.length) return;
-    const end=event.changedTouches[0];
-    const dx=end.clientX-start.clientX;
-    const dy=end.clientY-start.clientY;
-    start=null;
-    if (Math.abs(dx)>Math.max(48,Math.abs(dy)*1.6)) {
-      if(event.cancelable) event.preventDefault();
-      step(dx<0 ? 1 : -1);
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > Math.max(48, Math.abs(dy) * 1.6)) {
+      if (event.cancelable) event.preventDefault();
+      step(dx < 0 ? 1 : -1);
     }
-  },{passive:false});
+  }, { passive: false });
 }
-
-
 
 function wire() {
-  swipe(document.querySelector('.canvas'),step=>feature(slide+step));
-  swipe(get('photo'),move);
-  for (const [key, [name,icon]] of Object.entries(types)) {
-    const b = button(name,'collection/objects.svg#'+icon,()=>{group=key;filter();});
+  swipe(document.querySelector('.canvas'), step => feature(slide + step));
+  swipe(get('photo'), move);
+
+  for (const [key, [name, icon]] of Object.entries(types)) {
+    if (key !== 'all' && !catalog.some(item => item.group === key)) continue;
+    const b = document.createElement('button');
+    b.type = 'button';
     b.dataset.group = key;
-    if (key==='all' || catalog.some(item=>item.group===key)) get('groups').append(b);
+    b.append(svgIcon('collection/objects.svg#' + icon));
+    const text = document.createElement('span');
+    text.className = 'pill-label';
+    text.textContent = name;
+    const count = document.createElement('span');
+    count.className = 'pill-count mono';
+    b.append(text, count);
+    b.onclick = () => selectGroup(key, b);
+    get('groups').append(b);
   }
-  featured.forEach((item,index) => {
-    const b=button('',null,()=>feature(index));
-    b.setAttribute('aria-label','Feature '+item.title);
-    const preview = new Image();
-    preview.src = imagePath(item,true);
-    preview.alt = '';
-    b.title = item.title;
-    b.append(preview);
-    get('dots').append(b);
-  });
-  get('prev').onclick = () => feature(slide-1);
-  get('next').onclick = () => feature(slide+1);
-  get('open').onclick = get('heroImage').onclick = () => {location.hash=featured[slide].id;};
-  get('query').oninput = filter;
-  get('browse').onclick = () => {savedOnly=false;filter();get('collection').scrollIntoView();get('query').focus({preventScroll:true});};
+
+  get('groups').addEventListener('scroll', syncScrollFades, { passive: true });
+  window.addEventListener('resize', syncScrollFades, { passive: true });
+
+  const dock = get('filterDock');
+  const updateStuck = () => {
+    if (!dock) return;
+    dock.classList.toggle('is-stuck', dock.getBoundingClientRect().top <= 1);
+  };
+  window.addEventListener('scroll', updateStuck, { passive: true });
+  updateStuck();
+
+  get('prev').onclick = () => feature(slide - 1);
+  get('next').onclick = () => feature(slide + 1);
+  get('open').onclick = get('heroImage').onclick = () => {
+    if (featured[slide]) location.hash = featured[slide].id;
+  };
+  get('query').oninput = () => filter();
+  get('clearQuery').onclick = () => {
+    get('query').value = '';
+    filter();
+    get('query').focus();
+  };
+  get('browse').onclick = () => {
+    savedOnly = false;
+    filter();
+    scrollToCollection();
+  };
   get('about').onclick = () => get('story').showModal();
-  get('favorites').onclick = () => {savedOnly=!savedOnly; reset();get('collection').scrollIntoView();};
-  get('unsaveFilter').onclick = () => {savedOnly=false;reset();get('query').focus();};
-  get('reset').onclick = () => {savedOnly=false;reset();};
+  get('favorites').onclick = () => {
+    savedOnly = !savedOnly;
+    reset();
+    scrollToCollection();
+  };
+  get('clearFilters').onclick = () => {
+    savedOnly = false;
+    reset();
+  };
+  get('searchAll').onclick = () => {
+    group = 'all';
+    filter({ animate: true });
+  };
+  get('reset').onclick = () => {
+    savedOnly = false;
+    reset();
+  };
   get('zoom').onclick = () => zoom(!get('photo').classList.contains('zoomed'));
   get('photo').onclick = e => {
     if (get('photo').classList.contains('zoomed')) return zoom(false);
-    const box=get('large').getBoundingClientRect();
-    const ratio=get('large').naturalWidth/get('large').naturalHeight;
-    const w=Math.min(box.width,box.height*ratio), h=w/ratio;
-    zoom(true,[.5+(e.clientX-box.x-box.width/2)/w,.5+(e.clientY-box.y-box.height/2)/h]);
+    const box = get('large').getBoundingClientRect();
+    const ratio = get('large').naturalWidth / get('large').naturalHeight;
+    const w = Math.min(box.width, box.height * ratio), h = w / ratio;
+    zoom(true, [.5 + (e.clientX - box.x - box.width / 2) / w, .5 + (e.clientY - box.y - box.height / 2) / h]);
   };
   get('save').onclick = () => toggle(current);
   get('share').onclick = async () => {
     clearTimeout(toastTimer);
-    try {await navigator.clipboard.writeText(location.href); get('toast').textContent='Link copied';}
-    catch {get('toast').textContent=location.href;}
-    toastTimer=setTimeout(()=>get('toast').textContent='',3300);
+    try { await navigator.clipboard.writeText(location.href); get('toast').textContent = 'Link copied'; }
+    catch { get('toast').textContent = location.href; }
+    toastTimer = setTimeout(() => { get('toast').textContent = ''; }, 3300);
   };
-  get('back').onclick=()=>move(-1);
-  get('forward').onclick=()=>move(1);
-  get('close').onclick=closePlate;
-  viewer.addEventListener('cancel',e=>{e.preventDefault();closePlate();});
-  viewer.onclose=()=>{
+  get('back').onclick = () => move(-1);
+  get('forward').onclick = () => move(1);
+  get('close').onclick = closePlate;
+  viewer.addEventListener('click', e => { if (e.target === viewer) closePlate(); });
+  get('story').addEventListener('click', e => { if (e.target === get('story')) get('story').close(); });
+  viewer.addEventListener('cancel', e => { e.preventDefault(); closePlate(); });
+  viewer.onclose = () => {
     if (savedOnly && current && sequence !== catalog) {
-      const link = get('star-'+current.id)?.closest('article').querySelector('.card');
+      const link = get('star-' + current.id)?.closest('article')?.querySelector('.card');
       (link || get('reset')).focus();
     }
-    current=null;
-    document.title='Downrange — Model gallery';
+    current = null;
+    document.title = 'Downrange — Model gallery';
   };
-  window.addEventListener('hashchange',route);
-  document.addEventListener('keydown', e=>{
+  window.addEventListener('hashchange', route);
+  document.addEventListener('keydown', e => {
     if (e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
-    const step = {ArrowRight:1,ArrowLeft:-1}[e.key];
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (viewer.open && get('photo').classList.contains('zoomed') && e.key.startsWith('Arrow')) {
-      const vertical = {ArrowUp:-1,ArrowDown:1}[e.key];
+      const vertical = { ArrowUp: -1, ArrowDown: 1 }[e.key];
       e.preventDefault();
-      get('photo').scrollBy((step||0)*80,(vertical||0)*80);
+      get('photo').scrollBy((step || 0) * 80, (vertical || 0) * 80);
       return;
     }
-    if (step) { e.preventDefault(); if(viewer.open) move(step);else feature(slide+step); }
-    if (!viewer.open && e.key==='/') {e.preventDefault();get('query').focus();}
+    if (step) { e.preventDefault(); if (viewer.open) move(step); else feature(slide + step); }
+    if (!viewer.open && e.key === '/') { e.preventDefault(); get('query').focus(); }
   });
 }
 
-fetch('collection/catalog.json').then(response=>response.json()).then(rows=>{
-  const picks=['Lockheed T-33A','Columbia','Mercury Astronaut','LC-39A','Gemini III','Boeing NB-52B','Sikorsky SH-3D Sea King','Apollo Astronaut','Volkswagen Type 1','USS Randolph','Hangar S','Pregnant Guppy'];
-  const pick = name => rows.find(row => row.title===name);
-  const first=picks.map(pick).filter(Boolean);
-  catalog=[...first,...rows.filter(r=>!first.includes(r))];
-  saved=new Set(rows.filter(i=>saved.has(i.id)).map(i=>i.id));
-  featured=['Columbia','Falcon','Lockheed T-33A','Engine 1','USS Lake Champlain','Lunar Roving Vehicle']
-    .map(pick).filter(Boolean);
-  if (!featured.length) featured=rows.slice(0,5);
+fetch('collection/catalog.json').then(response => response.json()).then(rows => {
+  const picks = [
+    'Lockheed T-33A', 'Columbia', 'Mercury Astronaut', 'LC-39A', 'Gemini III',
+    'Boeing NB-52B', 'Sikorsky SH-3D Sea King', 'Apollo Astronaut',
+    'Volkswagen Type 1', 'USS Randolph', 'Hangar S', 'Pregnant Guppy'
+  ];
+  const pick = name => rows.find(row => row.title === name);
+  const first = picks.map(pick).filter(Boolean);
+  catalog = [...first, ...rows.filter(r => !first.includes(r))];
+  saved = new Set(rows.filter(i => saved.has(i.id)).map(i => i.id));
   const params = new URLSearchParams(location.search);
   const requested = params.get('group');
-  if (catalog.some(row => row.group===requested)) group=requested;
-  get('query').value=params.get('q') || '';
+  if (catalog.some(row => row.group === requested)) group = requested;
+  get('query').value = params.get('q') || '';
   wire();
-  feature(0);
   filter();
   route();
-}).catch(err=>{
-  get('featureDetail').textContent='Gallery unavailable. Please reload the page.';
+  const activeBtn = get('groups').querySelector(`[data-group="${group}"]`);
+  if (activeBtn && group !== 'all') {
+    activeBtn.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
+  }
+}).catch(err => {
+  get('featureDetail').textContent = 'Gallery unavailable. Please reload the page.';
   console.error(err);
 });

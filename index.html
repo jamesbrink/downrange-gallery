@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Downrange — Model gallery</title>
 <meta name="description" content="Explore the spacecraft, orbiters, aircraft, crew, ground vehicles, ships and facilities of Downrange, a spaceflight sandbox.">
 <meta name="theme-color" content="#08121d">
@@ -11,8 +11,8 @@
 <meta property="og:description" content="Explore the flight line, launch sites and recovery fleet of Downrange in a collection of Blender studio renders.">
 <meta property="og:image" content="https://jamesbrink.online/downrange-gallery/collection/sts-1.webp">
 <link rel="icon" href="mark.svg?v=3">
-<link rel="stylesheet" href="style.css?v=3">
-<script src="gallery.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script src="gallery.js?v=5" defer></script>
 </head>
 <body>
 <header>
@@ -21,49 +21,73 @@
 <img class="emblem" src="mark.svg?v=3" alt=""><span class="type"><img src="collection/downrange.svg" alt="Downrange"></span>
 </a>
 <nav>
-<button id="browse">Collection <svg><use href="#down"/></svg></button>
-<button id="favorites" aria-pressed="false"><svg><use href="#bookmark"/></svg>Saved <span id="count">0</span></button>
-<button id="about" aria-label="About"><svg><use href="#info"/></svg><span>About</span></button>
+<button type="button" id="browse">Collection <svg><use href="#down"/></svg></button>
+<button type="button" id="favorites" aria-pressed="false"><svg><use href="#bookmark"/></svg><span>Saved</span> <span id="count">0</span></button>
+<button type="button" id="about" aria-label="About"><svg><use href="#info"/></svg><span>About</span></button>
 </nav></div>
 </header>
 <main>
-<section class="hero" aria-label="Featured models">
+<section class="hero" aria-label="Featured spotlight">
 <div class="stage wrap">
 <div class="canvas"><div class="art"><img id="heroImage" src="collection/sts-1.webp" fetchpriority="high" alt="Columbia"><div id="pins"></div></div></div>
-<div class="carousel">
-<button id="prev" aria-label="Previous feature"><svg><use href="#left"/></svg></button>
-<span class="plate mono" id="plate"></span>
-<button id="next" aria-label="Next feature"><svg><use href="#right"/></svg></button>
-</div>
 <div class="copy">
-<div class="eyebrow mono"><svg><use href="collection/objects.svg#orbit"/></svg><span id="featureGroup">Orbiters</span></div>
-<div aria-live="polite"><h1 id="featureName">Columbia</h1><p id="featureDetail"></p></div>
-<button class="primary" id="open" aria-label="Inspect model"><svg><use href="#expand"/></svg>Inspect model</button>
+<div class="eyebrow mono"><svg><use href="collection/objects.svg#orbit"/></svg><span id="spotlightLabel">Featured spotlight</span><span class="sep" aria-hidden="true">·</span><span id="featureGroup">Orbiters</span></div>
+<div class="headline" aria-live="polite"><h1 id="featureName">Columbia</h1><p id="featureDetail"></p></div>
+<button type="button" class="primary" id="open" aria-label="Inspect model"><svg><use href="#expand"/></svg><span>Inspect model</span></button>
 </div>
-<div id="dots" role="group" aria-label="Featured models"></div>
+<div class="carousel">
+<button type="button" id="prev" aria-label="Previous spotlight model"><svg><use href="#left"/></svg></button>
+<span class="plate mono" id="plate"></span>
+<button type="button" id="next" aria-label="Next spotlight model"><svg><use href="#right"/></svg></button>
+</div>
+<div id="dots" role="group" aria-label="Spotlight models"></div>
 </div>
 </section>
-<section id="collection" class="wrap">
-<div class="cataloghead"><h2 id="catalogtitle">Collection</h2><span id="total" aria-live="polite" class="mono"></span>
-<button id="unsaveFilter" hidden>Show all</button>
-<label class="search"><svg><use href="collection/objects.svg#inspect"/></svg><input id="query" type="search" aria-label="Search models" placeholder="Search models" autocomplete="off"><kbd>/</kbd></label></div>
-<div id="groups" aria-label="Filter models" role="group"></div>
+<section id="collection" aria-labelledby="catalogtitle">
+<div class="filter-dock" id="filterDock">
+<div class="wrap dock-inner">
+<div class="groups-shell" id="groupsShell">
+<div id="groups" aria-label="Filter models by category" role="group"></div>
+</div>
+</div>
+</div>
+<div class="wrap catalog-body">
+<div class="cataloghead">
+<div class="catalog-title-row">
+<h2 id="catalogtitle">All models</h2>
+<span id="total" aria-live="polite" class="count-pill mono"></span>
+<button type="button" id="clearFilters" class="reset-chip" hidden>Show all</button>
+</div>
+<label class="search">
+<svg><use href="collection/objects.svg#inspect"/></svg>
+<input id="query" type="search" aria-label="Search models" placeholder="Search all models" autocomplete="off">
+<button type="button" id="clearQuery" class="clear-query" aria-label="Clear search" hidden><svg><use href="collection/objects.svg#close"/></svg></button>
+<kbd>/</kbd>
+</label>
+</div>
 <div id="grid"></div>
-<div id="empty" hidden><p></p><button id="reset">Show all models</button></div>
+<div id="empty" hidden>
+<p id="emptyMsg"></p>
+<div class="empty-actions">
+<button type="button" id="searchAll" class="empty-btn primary-light" hidden>Search all models</button>
+<button type="button" id="reset" class="empty-btn">Show all models</button>
+</div>
+</div>
 <noscript>Enable JavaScript to explore the collection.</noscript>
+</div>
 </section>
 </main>
 <footer class="wrap"><span class="maker"><img src="mark.svg?v=3" alt="">urandom.io Studios</span><a href="#">Back to top ↑</a></footer>
 <dialog id="viewer" aria-labelledby="model">
 <div class="toolbar"><div class="mono" id="position"></div><div class="actions">
-<button id="save" aria-label="Save model"><svg><use href="#bookmark"/></svg></button>
-<button id="share" aria-label="Copy link"><svg><use href="#link"/></svg></button>
-<button id="zoom" aria-label="Zoom image"><svg><use href="collection/objects.svg#inspect"/></svg></button>
-<button id="close" aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button>
+<button type="button" id="save" aria-label="Save model"><svg><use href="#bookmark"/></svg></button>
+<button type="button" id="share" aria-label="Copy link"><svg><use href="#link"/></svg></button>
+<button type="button" id="zoom" aria-label="Zoom image"><svg><use href="collection/objects.svg#inspect"/></svg></button>
+<button type="button" id="close" aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button>
 </div></div>
 <div id="photo"><img id="large" alt="" draggable="false"></div>
-<div class="caption"><div><h2 id="model"></h2><p id="details"></p></div>
-<div class="actions"><button id="back" aria-label="Previous render"><svg><use href="#left"/></svg></button><button id="forward" aria-label="Next render"><svg><use href="#right"/></svg></button></div></div>
+<div class="caption"><div class="caption-meta"><span id="viewerGroup" class="viewer-badge mono"></span><h2 id="model"></h2><p id="details"></p></div>
+<div class="actions"><button type="button" id="back" aria-label="Previous model"><svg><use href="#left"/></svg></button><button type="button" id="forward" aria-label="Next model"><svg><use href="#right"/></svg></button></div></div>
 <output id="toast"></output>
 </dialog>
 <dialog id="story" aria-labelledby="storyTitle"><form method="dialog"><button aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button></form>
@@ -71,7 +95,7 @@
 <h2 id="storyTitle">From the Cape to orbit</h2>
 <p>Downrange is a spaceflight sandbox by urandom.io Studios. The collection follows the hardware of the space program from the Cape to orbit and back, including the aircraft, crews’ vehicles and recovery ships that made each flight possible.</p>
 <p>These studio renders show models from the game. Each view is framed separately, so apparent size varies. Some details are estimated, and the gallery includes work in progress.</p>
-<p>Select a labeled detail to look closer. Save favorites on this device or copy a link to a specific view. Swipe or use the arrow keys to browse. Press Escape to close.</p></dialog>
+<p>Select any category to filter the flight line, or tap a model to inspect it up close. Save favorites on this device or copy a link to a specific render. Swipe or use the arrow keys to browse. Press Escape to close.</p></dialog>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
 <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
