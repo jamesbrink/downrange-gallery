@@ -11,14 +11,14 @@ const types = {
   facilities: ['Facilities', 'tools']
 };
 const spotlightPicks = {
-  all: ['sts-1', 'falcon-apollo-15-lunar-module', 'lockheed-t-33a-shooting-star-90939', 'engine-1-usaf-750-series-pumper', 'uss-lake-champlain-cvs-39-starboard-bow', 'lunar-roving-vehicle-apollo-lunar-surface'],
-  aircraft: ['lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d', 'sg1965', 'grumman-s2f-1-tracker-wings-spread'],
-  spacecraft: ['falcon-apollo-15-lunar-module', 'freedom-7-mercury-mr-3', 'gemini-iii-gt-3-molly-brown', 'apollo-7-csm-101-command-service-module', 'sts-1-stack', 'friendship-7-mercury-ma-6'],
+  all: ['sca905-alt1', 'sts-1', 'ksc-tug', 'edwards-crash-truck', 'falcon-apollo-15-lunar-module', 'pegasus-barge'],
+  aircraft: ['sca905-alt1', 'sca905', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d'],
+  spacecraft: ['falcon-apollo-15-lunar-module', 'agena-gatv-5003', 'gemini-viii', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
   shuttle: ['sts-1', 'sts-26', 'sts-135', 'sts-6', 'sts-134', 'alt-1'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
-  ground: ['engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler', 'clark-cortez-apollo-7-crew-transfer', 'volkswagen-type-1-beetle-two-door-sedan', 'nasa-tv-no-1-mercury-crew-transfer'],
-  carrier: ['uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'uss-lake-champlain-cvs-39-port-quarter', 'uss-randolph-cvs-15-port-quarter'],
-  facilities: ['ksc-39a-1981', 'ksc-vab-1981', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control', 'ksc-lcc']
+  ground: ['edwards-crash-truck', 'edwards-purge-truck', 'edwards-tow-tractor', 'engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
+  carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
+  facilities: ['ksc-39a-1981', 'ksc-vab-1981', 'skid-hangar', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
 };
 const portrait = item => item.group === 'spacecraft' || item.group === 'crew';
 const viewer = get('viewer');
@@ -544,9 +544,9 @@ function wire() {
 
 fetch('collection/catalog.json').then(response => response.json()).then(rows => {
   const picks = [
-    'Lockheed T-33A', 'Columbia', 'Mercury Astronaut', 'LC-39A', 'Gemini III',
-    'Boeing NB-52B', 'Sikorsky SH-3D Sea King', 'Apollo Astronaut',
-    'Volkswagen Type 1', 'USS Randolph', 'Hangar S', 'Pregnant Guppy'
+    'NASA 905 & Enterprise', 'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
+    'Agena Target Vehicle', 'NASA Barge Pegasus', 'Boeing 747-100 SCA',
+    'Mercury Astronaut', 'LC-39A', 'Gemini VIII', 'Lockheed T-33A', 'Orbiter Purge Truck'
   ];
   const pick = name => rows.find(row => row.title === name);
   const first = picks.map(pick).filter(Boolean);

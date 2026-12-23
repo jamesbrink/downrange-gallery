@@ -273,6 +273,27 @@
     "year": "1965"
   },
   {
+    "id": "sca905",
+    "title": "Boeing 747-100 SCA",
+    "detail": "NASA 905 / SHUTTLE CARRIER",
+    "group": "aircraft",
+    "year": "1977"
+  },
+  {
+    "id": "sca905-aft",
+    "title": "Boeing 747-100 SCA",
+    "detail": "AFT QUARTER / NASA 905",
+    "group": "aircraft",
+    "year": "1977"
+  },
+  {
+    "id": "sca905-alt1",
+    "title": "NASA 905 & Enterprise",
+    "detail": "SHUTTLE CARRIER / ALT-1 MATED",
+    "group": "aircraft",
+    "year": "1977"
+  },
+  {
     "id": "freedom-7-mercury-mr-3",
     "title": "Freedom 7",
     "detail": "MERCURY / MR-3",
@@ -369,6 +390,20 @@
     "detail": "LAUNCH STACK / STS-135",
     "group": "spacecraft",
     "year": "2011"
+  },
+  {
+    "id": "gemini-viii",
+    "title": "Gemini VIII",
+    "detail": "GT-8 / FIRST ORBITAL DOCKING",
+    "group": "spacecraft",
+    "year": "1966"
+  },
+  {
+    "id": "agena-gatv-5003",
+    "title": "Agena Target Vehicle",
+    "detail": "GATV-5003 / GEMINI VIII",
+    "group": "spacecraft",
+    "year": "1966"
   },
   {
     "id": "crew-mercury-astronaut",
@@ -558,6 +593,20 @@
     "detail": "DD-841 / FRIENDSHIP 7 RECOVERY",
     "group": "carrier",
     "year": "1962"
+  },
+  {
+    "id": "ksc-tug",
+    "title": "KSC Harbor Tug",
+    "detail": "CANAVERAL / TURNING BASIN",
+    "group": "carrier",
+    "year": "1981"
+  },
+  {
+    "id": "pegasus-barge",
+    "title": "NASA Barge Pegasus",
+    "detail": "EXTERNAL TANK BARGE / 266 FT",
+    "group": "carrier",
+    "year": "1999"
   },
   {
     "id": "ford-custom-300-1957-fordor-sedan",
@@ -770,6 +819,62 @@
     "year": "1963"
   },
   {
+    "id": "edwards-tow-tractor",
+    "title": "Paymover Tow Tractor",
+    "detail": "STS-1 RECOVERY / EDWARDS AFB",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-crash-truck",
+    "title": "Oshkosh P-4 Crash Truck",
+    "detail": "USAF FIRE RESCUE / EDWARDS AFB",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-stair-truck",
+    "title": "Crew Access Stair Truck",
+    "detail": "FORD F-350 / NA-4184 / EDWARDS",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-purge-truck",
+    "title": "Orbiter Purge Truck",
+    "detail": "MACK / STS-1 CONVOY / EDWARDS",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-coolant-truck",
+    "title": "Orbiter Coolant Truck",
+    "detail": "MACK / STS-1 CONVOY / EDWARDS",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-crew-van",
+    "title": "NASA Crew Van",
+    "detail": "FORD CLUB WAGON / EDWARDS AFB",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-support-van",
+    "title": "Convoy Support Van",
+    "detail": "FORD ECONOLINE / EDWARDS AFB",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
+    "id": "edwards-pickup",
+    "title": "Convoy Pickup Truck",
+    "detail": "FORD F-SERIES / EDWARDS AFB",
+    "group": "ground",
+    "year": "1981"
+  },
+  {
     "id": "ksc-crawler",
     "title": "Crawler-transporter",
     "detail": "KENNEDY / TRACKED TRANSPORT",
@@ -969,6 +1074,27 @@
     "id": "skid-tower",
     "title": "Skid Strip",
     "detail": "CONTROL TOWER / CRASH RESCUE",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "skid-hangar",
+    "title": "Skid Strip Hangar",
+    "detail": "CAPE CANAVERAL / MAINTENANCE",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "skid-ops",
+    "title": "Skid Strip Operations",
+    "detail": "CAPE CANAVERAL / BASE OPS",
+    "group": "facilities",
+    "year": ""
+  },
+  {
+    "id": "skid-fuel",
+    "title": "Skid Strip Fuel Farm",
+    "detail": "CAPE CANAVERAL / AVGAS & JP-4",
     "group": "facilities",
     "year": ""
   },
