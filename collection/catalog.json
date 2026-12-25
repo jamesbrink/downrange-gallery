@@ -4,1161 +4,1439 @@
     "title": "Columbia",
     "detail": "ORBITER / STS-1",
     "group": "shuttle",
-    "year": "1981"
+    "year": "1981",
+    "revision": "9557c0c731bc8e14"
   },
   {
     "id": "sts-6",
     "title": "Challenger",
     "detail": "ORBITER / STS-6",
     "group": "shuttle",
-    "year": "1983"
+    "year": "1983",
+    "revision": "2656bddf2f985c42"
   },
   {
     "id": "sts-26",
     "title": "Discovery",
     "detail": "ORBITER / STS-26",
     "group": "shuttle",
-    "year": "1988"
+    "year": "1988",
+    "revision": "fe2c052f36cdb125"
   },
   {
     "id": "sts-134",
     "title": "Endeavour",
     "detail": "ORBITER / STS-134",
     "group": "shuttle",
-    "year": "2011"
+    "year": "2011",
+    "revision": "393601d6b5cf5fa5"
   },
   {
     "id": "sts-135",
     "title": "Atlantis",
     "detail": "ORBITER / STS-135",
     "group": "shuttle",
-    "year": "2011"
+    "year": "2011",
+    "revision": "78e6a63ea785c35b"
   },
   {
     "id": "alt-1",
     "title": "Enterprise",
     "detail": "ORBITER / ALT-1",
     "group": "shuttle",
-    "year": "1977"
+    "year": "1977",
+    "revision": "1392a85312f541a8"
   },
   {
     "id": "alt-5",
     "title": "Enterprise",
     "detail": "ORBITER / ALT-5",
     "group": "shuttle",
-    "year": "1977"
+    "year": "1977",
+    "revision": "9d621fbd8963632b"
   },
   {
     "id": "lockheed-t-33a-shooting-star-90939",
     "title": "Lockheed T-33A",
     "detail": "SHOOTING STAR / 90939",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "70e85bdca17ad45a"
   },
   {
     "id": "convair-f-102a-delta-dagger-53372",
     "title": "Convair F-102A",
     "detail": "DELTA DAGGER / 53372",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "4d77645d405ec91b"
   },
   {
     "id": "northrop-t-38a-talon-nasa-915",
     "title": "Northrop T-38A",
     "detail": "TALON / NASA 915",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "150b19a64d5da8ba"
   },
   {
     "id": "sikorsky-hus-1-recovery-et-44",
     "title": "Sikorsky HUS-1",
     "detail": "RECOVERY / ET-44",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "5e0771c7b8815b54"
   },
   {
     "id": "lockheed-f-104n-research-nasa-011",
     "title": "Lockheed F-104N",
     "detail": "RESEARCH / NASA 011",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "f2903a97d1dd13d3"
   },
   {
     "id": "lockheed-f-104n-aft-quarter-nasa-011",
     "title": "Lockheed F-104N",
     "detail": "AFT QUARTER / NASA 011",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "dae602b4c9c9b75c"
   },
   {
     "id": "convair-c-131b-samaritan-53-7790",
     "title": "Convair C-131B",
     "detail": "SAMARITAN / 53-7790",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "5c2ab3caeccf9fb5"
   },
   {
     "id": "convair-c-131b-aft-quarter-53-7790",
     "title": "Convair C-131B",
     "detail": "AFT QUARTER / 53-7790",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "d6bfb6f3e4ed0dbe"
   },
   {
     "id": "pregnant-guppy-377pg-n1024v",
     "title": "Pregnant Guppy",
     "detail": "377PG / N1024V",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "f6fe8161b9b32cf7"
   },
   {
     "id": "pregnant-guppy-aft-quarter-n1024v",
     "title": "Pregnant Guppy",
     "detail": "AFT QUARTER / N1024V",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "d96316a6c3134d40"
   },
   {
     "id": "grumman-s2f-1-tracker-wings-spread",
     "title": "Grumman S2F-1",
     "detail": "TRACKER / WINGS SPREAD",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "f112f57d5b202397"
   },
   {
     "id": "grumman-s2f-1-tracker-deck-fold",
     "title": "Grumman S2F-1",
     "detail": "TRACKER / DECK FOLD",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "e91801e5e7b0cd13"
+  },
+  {
+    "id": "p38",
+    "title": "Lockheed P-38L Lightning",
+    "detail": "USAAF / 44-25419",
+    "group": "aircraft",
+    "year": "1944",
+    "revision": "2c627f88104a8e1a"
+  },
+  {
+    "id": "p61",
+    "title": "Northrop P-61B Black Widow",
+    "detail": "USAAF / 42-39728",
+    "group": "aircraft",
+    "year": "1945",
+    "revision": "c7d40243b4a0d710"
+  },
+  {
+    "id": "sr71",
+    "title": "Lockheed SR-71A Blackbird",
+    "detail": "NASA 844 / DRYDEN",
+    "group": "aircraft",
+    "year": "1997",
+    "revision": "255482d1f878d798"
+  },
+  {
+    "id": "sr71-aft",
+    "title": "Lockheed SR-71A Blackbird",
+    "detail": "AFT QUARTER / NASA 844",
+    "group": "aircraft",
+    "year": "1997",
+    "revision": "aff577759538d40e"
+  },
+  {
+    "id": "c5m",
+    "title": "Lockheed C-5M Super Galaxy",
+    "detail": "DOVER / 85-0003",
+    "group": "aircraft",
+    "year": "2014",
+    "revision": "f2e10cd2574f56ce"
+  },
+  {
+    "id": "c5m-aft",
+    "title": "Lockheed C-5M Super Galaxy",
+    "detail": "AFT QUARTER / 85-0003",
+    "group": "aircraft",
+    "year": "2014",
+    "revision": "90514ed28ec8234e"
   },
   {
     "id": "nb52b",
     "title": "Boeing NB-52B",
     "detail": "NASA / 008",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "9118e6bd6e607e72"
   },
   {
     "id": "x15a2",
     "title": "North American X-15A-2",
     "detail": "56-6671 / RESEARCH",
     "group": "aircraft",
-    "year": ""
+    "year": "",
+    "revision": "b8ce8022933e49bd"
   },
   {
     "id": "m2f2",
     "title": "Northrop M2-F2",
     "detail": "NASA 803 / LIFTING BODY",
     "group": "aircraft",
-    "year": "1966"
+    "year": "1966",
+    "revision": "6581725095002117"
   },
   {
     "id": "hl10",
     "title": "Northrop HL-10",
     "detail": "NASA 804 / LIFTING BODY",
     "group": "aircraft",
-    "year": "1966"
+    "year": "1966",
+    "revision": "3c1ea3231edd5098"
   },
   {
     "id": "sh3d",
     "title": "Sikorsky SH-3D Sea King",
     "detail": "HS-4 / NT 66",
     "group": "aircraft",
-    "year": "1969"
+    "year": "1969",
+    "revision": "04ea2196c18a7581"
   },
   {
     "id": "c47h",
     "title": "Douglas C-47H",
     "detail": "NASA / TOW AIRCRAFT",
     "group": "aircraft",
-    "year": "1963"
+    "year": "1963",
+    "revision": "977d20f756f14dae"
   },
   {
     "id": "llrv1",
     "title": "Bell LLRV-1",
     "detail": "LUNAR LANDING RESEARCH VEHICLE",
     "group": "aircraft",
-    "year": "1964"
+    "year": "1964",
+    "revision": "2dcaae216d30180a"
   },
   {
     "id": "e1b",
     "title": "Grumman E-1B Tracer",
     "detail": "VAW-111 / RELAY",
     "group": "aircraft",
-    "year": "1969"
+    "year": "1969",
+    "revision": "b86144bcb17be923"
   },
   {
     "id": "sg1965",
     "title": "Aero Spacelines Super Guppy",
     "detail": "377SG / N1038V",
     "group": "aircraft",
-    "year": "1965"
+    "year": "1965",
+    "revision": "3529cad1063c031f"
   },
   {
     "id": "m2f1",
     "title": "M2-F1",
     "detail": "N86652 / LIFTING BODY",
     "group": "aircraft",
-    "year": "1963"
+    "year": "1963",
+    "revision": "4c0f02303ea4d15e"
   },
   {
     "id": "p2v",
     "title": "Lockheed P2V-5F Neptune",
     "detail": "VP-5 / RECOVERY STUDY",
     "group": "aircraft",
-    "year": "1961"
+    "year": "1961",
+    "revision": "a3485d72ad0d7358"
   },
   {
     "id": "tf1",
     "title": "Grumman TF-1 Trader",
     "detail": "RECOVERY TRANSPORT / FREEDOM 7",
     "group": "aircraft",
-    "year": "1961"
+    "year": "1961",
+    "revision": "d654d6aa2d3692a4"
   },
   {
     "id": "sc54",
     "title": "Douglas SC-54",
     "detail": "AIR RESCUE / AURORA 7",
     "group": "aircraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "69fa06b6af8c4b9a"
   },
   {
     "id": "sa16",
     "title": "Grumman SA-16 Albatross",
     "detail": "AIR RESCUE / AURORA 7",
     "group": "aircraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "d5a3b640797c8de4"
   },
   {
     "id": "hss2",
     "title": "Sikorsky HSS-2 Sea King",
     "detail": "HS-3 / AU-61 / AURORA 7",
     "group": "aircraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "eaa0bbe97d514b45"
   },
   {
     "id": "yr13",
     "title": "Sikorsky UH-34D Seahorse",
     "detail": "MARINES / YR13 / SIGMA 7",
     "group": "aircraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "3a856701f28b41e4"
   },
   {
     "id": "jc130b",
     "title": "Lockheed JC-130B Hercules",
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "41c5c8ed071d3473"
   },
   {
     "id": "bonanza",
     "title": "Beechcraft Bonanza",
     "detail": "GORDON COOPER / PATRICK AFB",
     "group": "aircraft",
-    "year": "1963"
+    "year": "1963",
+    "revision": "c53fc37a765298ea"
   },
   {
     "id": "gt3-57",
     "title": "Sikorsky SH-3A Sea King",
     "detail": "HS-3 / 57 / GEMINI III",
     "group": "aircraft",
-    "year": "1965"
+    "year": "1965",
+    "revision": "b0e3d93d9c0d03c3"
   },
   {
     "id": "gt3-58",
     "title": "Sikorsky SH-3A Sea King",
     "detail": "HS-3 / 58 / GEMINI III",
     "group": "aircraft",
-    "year": "1965"
+    "year": "1965",
+    "revision": "35dd950b01545b92"
   },
   {
     "id": "sca905",
     "title": "Boeing 747-100 SCA",
     "detail": "NASA 905 / SHUTTLE CARRIER",
     "group": "aircraft",
-    "year": "1977"
+    "year": "1977",
+    "revision": "3ba5181f91412836"
   },
   {
     "id": "sca905-aft",
     "title": "Boeing 747-100 SCA",
     "detail": "AFT QUARTER / NASA 905",
     "group": "aircraft",
-    "year": "1977"
+    "year": "1977",
+    "revision": "862bbc4bed5ad491"
   },
   {
     "id": "sca905-alt1",
     "title": "NASA 905 & Enterprise",
     "detail": "SHUTTLE CARRIER / ALT-1 MATED",
     "group": "aircraft",
-    "year": "1977"
+    "year": "1977",
+    "revision": "3db1d89a66cefc8b"
   },
   {
     "id": "freedom-7-mercury-mr-3",
     "title": "Freedom 7",
     "detail": "MERCURY / MR-3",
     "group": "spacecraft",
-    "year": "1961"
+    "year": "1961",
+    "revision": "fb0b39cc2f65531f"
   },
   {
     "id": "liberty-bell-7-mercury-mr-4",
     "title": "Liberty Bell 7",
     "detail": "MERCURY / MR-4",
     "group": "spacecraft",
-    "year": "1961"
+    "year": "1961",
+    "revision": "155657d02d79aa1b"
   },
   {
     "id": "friendship-7-mercury-ma-6",
     "title": "Friendship 7",
     "detail": "MERCURY / MA-6",
     "group": "spacecraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "fd9e12d938ce9a7d"
   },
   {
     "id": "aurora-7-mercury-ma-7",
     "title": "Aurora 7",
     "detail": "MERCURY / MA-7",
     "group": "spacecraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "cb1f2d7598ced32d"
   },
   {
     "id": "sigma-7-mercury-ma-8",
     "title": "Sigma 7",
     "detail": "MERCURY / MA-8",
     "group": "spacecraft",
-    "year": "1962"
+    "year": "1962",
+    "revision": "6ddda12105ba3ba8"
   },
   {
     "id": "faith-7-mercury-ma-9",
     "title": "Faith 7",
     "detail": "MERCURY / MA-9",
     "group": "spacecraft",
-    "year": "1963"
+    "year": "1963",
+    "revision": "968f81ce468b586f"
   },
   {
     "id": "gemini-iii-gt-3-molly-brown",
     "title": "Gemini III",
     "detail": "GT-3 / MOLLY BROWN",
     "group": "spacecraft",
-    "year": "1965"
+    "year": "1965",
+    "revision": "8b66baf9ef5379bb"
   },
   {
     "id": "apollo-7-csm-101-command-service-module",
     "title": "Apollo 7",
     "detail": "CSM-101 / COMMAND & SERVICE MODULE",
     "group": "spacecraft",
-    "year": "1968"
+    "year": "1968",
+    "revision": "2a735ce3a1f4024f"
   },
   {
     "id": "falcon-apollo-15-lunar-module",
     "title": "Falcon",
     "detail": "APOLLO 15 / LUNAR MODULE",
     "group": "spacecraft",
-    "year": "1971"
+    "year": "1971",
+    "revision": "b59a8e2687350bc3"
   },
   {
     "id": "sts-1-stack",
     "title": "Columbia",
     "detail": "LAUNCH STACK / STS-1",
     "group": "spacecraft",
-    "year": "1981"
+    "year": "1981",
+    "revision": "731e28ef83dbbae3"
   },
   {
     "id": "sts-6-stack",
     "title": "Challenger",
     "detail": "LAUNCH STACK / STS-6",
     "group": "spacecraft",
-    "year": "1983"
+    "year": "1983",
+    "revision": "f11082d8bf55a031"
   },
   {
     "id": "sts-26-stack",
     "title": "Discovery",
     "detail": "LAUNCH STACK / STS-26",
     "group": "spacecraft",
-    "year": "1988"
+    "year": "1988",
+    "revision": "a96ea14613830aa1"
   },
   {
     "id": "sts-134-stack",
     "title": "Endeavour",
     "detail": "LAUNCH STACK / STS-134",
     "group": "spacecraft",
-    "year": "2011"
+    "year": "2011",
+    "revision": "2f46948ee655d8d2"
   },
   {
     "id": "sts-135-stack",
     "title": "Atlantis",
     "detail": "LAUNCH STACK / STS-135",
     "group": "spacecraft",
-    "year": "2011"
+    "year": "2011",
+    "revision": "ebd481f0417fe47e"
   },
   {
     "id": "gemini-viii",
     "title": "Gemini VIII",
     "detail": "GT-8 / FIRST ORBITAL DOCKING",
     "group": "spacecraft",
-    "year": "1966"
+    "year": "1966",
+    "revision": "9e1620970cd2a58d"
   },
   {
     "id": "agena-gatv-5003",
     "title": "Agena Target Vehicle",
     "detail": "GATV-5003 / GEMINI VIII",
     "group": "spacecraft",
-    "year": "1966"
+    "year": "1966",
+    "revision": "fd8e62ab7c0d11c2"
+  },
+  {
+    "id": "apollo-11",
+    "title": "Saturn V",
+    "detail": "AS-506 / APOLLO 11",
+    "group": "spacecraft",
+    "year": "1969",
+    "revision": "1d26715713c0e010"
+  },
+  {
+    "id": "apollo-11-columbia",
+    "title": "Columbia",
+    "detail": "APOLLO 11 / CSM-107",
+    "group": "spacecraft",
+    "year": "1969",
+    "revision": "fe11edf3125800e3"
+  },
+  {
+    "id": "apollo-11-eagle",
+    "title": "Eagle",
+    "detail": "APOLLO 11 / LM-5",
+    "group": "spacecraft",
+    "year": "1969",
+    "revision": "ba2f9ee06973eaf3"
   },
   {
     "id": "crew-mercury-astronaut",
     "title": "Mercury Astronaut",
     "detail": "MARK IV PRESSURE SUIT",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "5340d6a1191aabe5"
   },
   {
     "id": "crew-mercury-astronaut-f",
     "title": "Mercury Astronaut",
     "detail": "MARK IV PRESSURE SUIT / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "1ef14a7084364e51"
   },
   {
     "id": "crew-gemini-astronaut",
     "title": "Gemini Astronaut",
     "detail": "G3C PRESSURE SUIT",
     "group": "crew",
-    "year": "1965"
+    "year": "1965",
+    "revision": "c4cf763c0ca7fc5c"
   },
   {
     "id": "crew-gemini-astronaut-f",
     "title": "Gemini Astronaut",
     "detail": "G3C PRESSURE SUIT / SANDBOX",
     "group": "crew",
-    "year": "1965"
+    "year": "1965",
+    "revision": "acc932f2d14f19cd"
   },
   {
     "id": "crew-apollo-astronaut",
     "title": "Apollo Astronaut",
     "detail": "A7L PRESSURE SUIT",
     "group": "crew",
-    "year": "1968"
+    "year": "1968",
+    "revision": "a55223d654e2fb9e"
   },
   {
     "id": "crew-apollo-astronaut-f",
     "title": "Apollo Astronaut",
     "detail": "A7L PRESSURE SUIT / SANDBOX",
     "group": "crew",
-    "year": "1968"
+    "year": "1968",
+    "revision": "71e30c2e8496c867"
   },
   {
     "id": "crew-cosmonaut-sk1",
     "title": "Vostok Cosmonaut",
     "detail": "SK-1 PRESSURE SUIT / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "f5f3d68f6dbc1460"
   },
   {
     "id": "crew-cosmonaut-sk2",
     "title": "Vostok Cosmonaut",
     "detail": "SK-2 PRESSURE SUIT / SANDBOX",
     "group": "crew",
-    "year": "1963"
+    "year": "1963",
+    "revision": "2fbb91f836fdb32a"
   },
   {
     "id": "crew-flight-controller",
     "title": "Flight Controller",
     "detail": "MERCURY CONTROL / HEADSET",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "b9ace8f34843c20a"
   },
   {
     "id": "crew-control-engineer",
     "title": "Control Room Engineer",
     "detail": "MERCURY CONTROL / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "be1ef8f00a53b63b"
   },
   {
     "id": "crew-pad-technician",
     "title": "White Room Technician",
     "detail": "MERCURY / PAD CREW",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "5b76e11b496650e5"
   },
   {
     "id": "crew-jet-pilot",
     "title": "USAF Jet Pilot",
     "detail": "K-2B SUIT / P-4B HELMET",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "3c4319349135cf4f"
   },
   {
     "id": "crew-jet-pilot-f",
     "title": "USAF Jet Pilot",
     "detail": "K-2B SUIT / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "4b43e6bc2f1e7c5f"
   },
   {
     "id": "crew-helicopter-pilot",
     "title": "Recovery Helicopter Pilot",
     "detail": "APH-5 HELMET / MK-2 VEST",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "56d286e6933d9095"
   },
   {
     "id": "crew-helicopter-pilot-f",
     "title": "Recovery Helicopter Pilot",
     "detail": "APH-5 HELMET / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "fcd2449b26ffc255"
   },
   {
     "id": "crew-pad-firefighter",
     "title": "Pad Rescue Firefighter",
     "detail": "ALUMINIZED PROXIMITY SUIT",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "504abf2c0d017be8"
   },
   {
     "id": "crew-pad-firefighter-f",
     "title": "Pad Rescue Firefighter",
     "detail": "ALUMINIZED SUIT / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "10fe167b70df7e30"
   },
   {
     "id": "crew-utility-driver",
     "title": "Utility Vehicle Driver",
     "detail": "CAPE GROUND CREW",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "4d3a04903ec37a39"
   },
   {
     "id": "crew-utility-driver-f",
     "title": "Utility Vehicle Driver",
     "detail": "CAPE GROUND CREW / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "be2a8555cb12edfc"
   },
   {
     "id": "crew-water-driver",
     "title": "Water Tender Driver",
     "detail": "FIRE SUPPORT CREW",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "e352a5fe33274c72"
   },
   {
     "id": "crew-water-driver-f",
     "title": "Water Tender Driver",
     "detail": "FIRE SUPPORT CREW / SANDBOX",
     "group": "crew",
-    "year": "1961"
+    "year": "1961",
+    "revision": "58aa339770e8db2f"
   },
   {
     "id": "crew-apollo-eva",
     "title": "Apollo Lunar EVA Suit",
     "detail": "A7LB / PLSS & GOLD VISOR",
     "group": "crew",
-    "year": "1971"
+    "year": "1971",
+    "revision": "fe395c6c5e2c9c88"
   },
   {
     "id": "uss-lake-champlain-cvs-39-starboard-bow",
     "title": "USS Lake Champlain",
     "detail": "CVS-39 / STARBOARD BOW",
     "group": "carrier",
-    "year": ""
+    "year": "",
+    "revision": "74e30bf473745688"
   },
   {
     "id": "uss-lake-champlain-cvs-39-port-quarter",
     "title": "USS Lake Champlain",
     "detail": "CVS-39 / PORT QUARTER",
     "group": "carrier",
-    "year": ""
+    "year": "",
+    "revision": "551380e65d903267"
   },
   {
     "id": "uss-randolph-cvs-15-starboard-bow",
     "title": "USS Randolph",
     "detail": "CVS-15 / STARBOARD BOW",
     "group": "carrier",
-    "year": ""
+    "year": "",
+    "revision": "47a29eeff52b55c8"
   },
   {
     "id": "uss-randolph-cvs-15-port-quarter",
     "title": "USS Randolph",
     "detail": "CVS-15 / PORT QUARTER",
     "group": "carrier",
-    "year": ""
+    "year": "",
+    "revision": "4a0ea55101e8abcf"
+  },
+  {
+    "id": "uss-hornet-cvs-12",
+    "title": "USS Hornet",
+    "detail": "CVS-12 / APOLLO 11 RECOVERY",
+    "group": "carrier",
+    "year": "1969",
+    "revision": "a5a3648aa7e56969"
   },
   {
     "id": "uss-noa-dd-841",
     "title": "USS Noa",
     "detail": "DD-841 / FRIENDSHIP 7 RECOVERY",
     "group": "carrier",
-    "year": "1962"
+    "year": "1962",
+    "revision": "9175b662633245ea"
   },
   {
     "id": "ksc-tug",
     "title": "KSC Harbor Tug",
     "detail": "CANAVERAL / TURNING BASIN",
     "group": "carrier",
-    "year": "1981"
+    "year": "1981",
+    "revision": "3fa565fbc40a11e2"
   },
   {
     "id": "pegasus-barge",
     "title": "NASA Barge Pegasus",
     "detail": "EXTERNAL TANK BARGE / 266 FT",
     "group": "carrier",
-    "year": "1999"
+    "year": "1999",
+    "revision": "ba975b4128d0c9d7"
   },
   {
     "id": "ford-custom-300-1957-fordor-sedan",
     "title": "Ford Custom 300",
     "detail": "1957 / FORDOR SEDAN",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "1bd784949f58a0d6"
   },
   {
     "id": "volkswagen-type-1-beetle-two-door-sedan",
     "title": "Volkswagen Type 1",
     "detail": "BEETLE / TWO-DOOR SEDAN",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "3b540cf4ca3c0f0e"
   },
   {
     "id": "rambler-american-1958-60-two-tone-sedan",
     "title": "Rambler American",
     "detail": "1958–60 / TWO-TONE SEDAN",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "76351b32fc78d723"
   },
   {
     "id": "chevrolet-corvair-700-1960-rear-engine-sedan",
     "title": "Chevrolet Corvair 700",
     "detail": "1960 / REAR-ENGINE SEDAN",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "ff478f06a77a8411"
   },
   {
     "id": "ford-fairlane-1956-town-sedan",
     "title": "Ford Fairlane",
     "detail": "1956 / TOWN SEDAN",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "8b8afb4f88c69bc8"
   },
   {
     "id": "ford-sedan-1956-green-finish",
     "title": "Ford Sedan",
     "detail": "1956 / GREEN FINISH",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "5d2404558daba3e0"
   },
   {
     "id": "chevrolet-biscayne-1959-blue-finish",
     "title": "Chevrolet Biscayne",
     "detail": "1959 / BLUE FINISH",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "14748a0610953404"
   },
   {
     "id": "chevrolet-biscayne-1959-white-finish",
     "title": "Chevrolet Biscayne",
     "detail": "1959 / WHITE FINISH",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "cc1e56e54412b2b4"
   },
   {
     "id": "ford-country-sedan-1957-station-wagon",
     "title": "Ford Country Sedan",
     "detail": "1957 / STATION WAGON",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "81ff11dce7d5cf20"
   },
   {
     "id": "chevrolet-suburban-1960-carryall",
     "title": "Chevrolet Suburban",
     "detail": "1960 / CARRYALL",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "a7fc626ecd25719b"
   },
   {
     "id": "ford-f-100-utility-1957-60-enclosed-body",
     "title": "Ford F-100 Utility",
     "detail": "1957–60 / ENCLOSED BODY",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "1ac8b5c4b5e9140c"
   },
   {
     "id": "ford-f-100-flareside-1957-60-tow-pickup-1",
     "title": "Ford F-100 Flareside",
     "detail": "1957–60 / TOW PICKUP 1",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "64bec343b6a0b129"
   },
   {
     "id": "ford-f-100-flareside-1957-60-tow-pickup-2",
     "title": "Ford F-100 Flareside",
     "detail": "1957–60 / TOW PICKUP 2",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "150a7e02ea94521a"
   },
   {
     "id": "m275-tractor-6-6-olive-finish",
     "title": "M275 Tractor",
     "detail": "6 × 6 / OLIVE FINISH",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "b640337e869153a2"
   },
   {
     "id": "cherry-picker-lc-5-mobile-aerial-tower",
     "title": "Cherry Picker",
     "detail": "LC-5 / MOBILE AERIAL TOWER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "dfbaec56c6b7d2af"
   },
   {
     "id": "engine-1-usaf-750-series-pumper",
     "title": "Engine 1",
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "d764bddc9498ace3"
   },
   {
     "id": "engine-2-usaf-750-series-pumper",
     "title": "Engine 2",
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "0be34e3b2cfdba2e"
   },
   {
     "id": "water-tender-fire-support-tanker-2",
     "title": "Water Tender",
     "detail": "FIRE SUPPORT / TANKER 2",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "33fac36cc9d7ffe2"
   },
   {
     "id": "lox-topping-trailer-lc-5-liquid-oxygen",
     "title": "LOX Topping Trailer",
     "detail": "LC-5 / LIQUID OXYGEN",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "cbb15eb02019ecb6"
   },
   {
     "id": "mobile-searchlight-lc-5-60-inch-carbon-arc",
     "title": "Mobile Searchlight",
     "detail": "LC-5 / 60-INCH CARBON ARC",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "9facaf4370c6dae6"
   },
   {
     "id": "emergency-shower-lc-5-mobile-stall",
     "title": "Emergency Shower",
     "detail": "LC-5 / MOBILE STALL",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "17026624260952e3"
   },
   {
     "id": "tank-cart-lc-5-single-axle",
     "title": "Tank Cart",
     "detail": "LC-5 / SINGLE AXLE",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "1998e56ae130a7fe"
   },
   {
     "id": "nasa-sp-no-1-mercury-m275-trailer",
     "title": "NASA SP-No 1",
     "detail": "MERCURY / M275 & TRAILER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "3601edef76015b78"
   },
   {
     "id": "m275-tractor-6-6-nasa-transfer",
     "title": "M275 Tractor",
     "detail": "6 × 6 / NASA TRANSFER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "6126ab5bcc16c41d"
   },
   {
     "id": "nasa-tv-no-1-mercury-crew-transfer",
     "title": "NASA TV No 1",
     "detail": "MERCURY / CREW TRANSFER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "7d1003ccd976d395"
   },
   {
     "id": "gemini-transfer-van-gemini-iii-crew-transfer",
     "title": "Gemini Transfer Van",
     "detail": "GEMINI III / CREW TRANSFER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "edfd641eb3477d86"
   },
   {
     "id": "clark-cortez-apollo-7-crew-transfer",
     "title": "Clark Cortez",
     "detail": "APOLLO 7 / CREW TRANSFER",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "552953f7d4b57d9f"
   },
   {
     "id": "dodge-d100-utiline-1967-cape-study",
     "title": "Dodge D100 Utiline",
     "detail": "1967 / CAPE STUDY",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "dc6203e5a95ee87f"
   },
   {
     "id": "lunar-roving-vehicle-apollo-lunar-surface",
     "title": "Lunar Roving Vehicle",
     "detail": "APOLLO / LUNAR SURFACE",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "16445315a2d70a69"
   },
   {
     "id": "catalina",
     "title": "Pontiac Catalina",
     "detail": "M2-F1 / TOW CAR",
     "group": "ground",
-    "year": "1963"
+    "year": "1963",
+    "revision": "f7343ab233ecaa75"
+  },
+  {
+    "id": "gemini-stake-body",
+    "title": "Observation Truck Bed",
+    "detail": "GEMINI VI / STAKE BODY",
+    "group": "ground",
+    "year": "1965",
+    "revision": "9eeeeac8c013e699"
+  },
+  {
+    "id": "kloader-25k",
+    "title": "25K K-Loader",
+    "detail": "USAF / CARGO TRANSFER",
+    "group": "ground",
+    "year": "",
+    "revision": "55ac748383ed483c"
+  },
+  {
+    "id": "r5-refueler",
+    "title": "R-5 Refueler",
+    "detail": "USAF / FLIGHT LINE",
+    "group": "ground",
+    "year": "",
+    "revision": "b3495424b0241909"
   },
   {
     "id": "edwards-tow-tractor",
     "title": "Paymover Tow Tractor",
     "detail": "STS-1 RECOVERY / EDWARDS AFB",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "96af8f79ed1090f3"
   },
   {
     "id": "edwards-crash-truck",
     "title": "Oshkosh P-4 Crash Truck",
     "detail": "USAF FIRE RESCUE / EDWARDS AFB",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "3ef5b8ce6fe9a7ba"
   },
   {
     "id": "edwards-stair-truck",
     "title": "Crew Access Stair Truck",
     "detail": "FORD F-350 / NA-4184 / EDWARDS",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "a8e0999f31415168"
   },
   {
     "id": "edwards-purge-truck",
     "title": "Orbiter Purge Truck",
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "5b10eadbde419410"
   },
   {
     "id": "edwards-coolant-truck",
     "title": "Orbiter Coolant Truck",
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "3ad6b2a9d72cf3ab"
   },
   {
     "id": "edwards-crew-van",
     "title": "NASA Crew Van",
     "detail": "FORD CLUB WAGON / EDWARDS AFB",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "4433e949eb4bc5fb"
   },
   {
     "id": "edwards-support-van",
     "title": "Convoy Support Van",
     "detail": "FORD ECONOLINE / EDWARDS AFB",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "eeb6229e883dd361"
   },
   {
     "id": "edwards-pickup",
     "title": "Convoy Pickup Truck",
     "detail": "FORD F-SERIES / EDWARDS AFB",
     "group": "ground",
-    "year": "1981"
+    "year": "1981",
+    "revision": "ed0e5042d11d509b"
   },
   {
     "id": "ksc-crawler",
     "title": "Crawler-transporter",
     "detail": "KENNEDY / TRACKED TRANSPORT",
     "group": "ground",
-    "year": ""
+    "year": "",
+    "revision": "7a6a09fb8073cbd6"
   },
   {
     "id": "lc-5-mercury-launch-pad",
     "title": "LC-5",
     "detail": "MERCURY / LAUNCH PAD",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "4ece7b6205aa7462"
   },
   {
     "id": "lc-6-gantry-launcher",
     "title": "LC-6",
     "detail": "GANTRY / LAUNCHER",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "3f5ed99fa8733e89"
   },
   {
     "id": "lc-5-6-shared-blockhouse",
     "title": "LC-5 / 6",
     "detail": "SHARED BLOCKHOUSE",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "b3922e0592c78add"
   },
   {
     "id": "lc-14-mercury-pad-hardware",
     "title": "LC-14",
     "detail": "MERCURY / PAD HARDWARE",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "9878de37edbca389"
   },
   {
     "id": "lc-19-gemini-erector-stand",
     "title": "LC-19",
     "detail": "GEMINI / ERECTOR & STAND",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "dd4cdcbb412ee3f0"
   },
   {
     "id": "lc-34-apollo-umbilical-tower",
     "title": "LC-34",
     "detail": "APOLLO / UMBILICAL TOWER",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "6a40b682d76394ec"
   },
   {
     "id": "lc-34-service-structure",
     "title": "LC-34",
     "detail": "SERVICE STRUCTURE",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "4c2ce3d146cbbffb"
   },
   {
     "id": "lc-17-1961-distant-scenery",
     "title": "LC-17",
     "detail": "1961 / DISTANT SCENERY",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "559bb82a32209b94"
   },
   {
     "id": "lc-25-1961-distant-scenery",
     "title": "LC-25",
     "detail": "1961 / DISTANT SCENERY",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "191ac451d4091bc0"
   },
   {
     "id": "lc-26-1961-distant-scenery",
     "title": "LC-26",
     "detail": "1961 / DISTANT SCENERY",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "324a18e15487c6fd"
   },
   {
     "id": "lc-29-1961-distant-scenery",
     "title": "LC-29",
     "detail": "1961 / DISTANT SCENERY",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "754cbdd11b453358"
   },
   {
     "id": "lc-30-1961-distant-scenery",
     "title": "LC-30",
     "detail": "1961 / DISTANT SCENERY",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "d27eb31cbbd87e53"
+  },
+  {
+    "id": "ksc-39a-1969",
+    "title": "LC-39A",
+    "detail": "KENNEDY / APOLLO 11",
+    "group": "facilities",
+    "year": "1969",
+    "revision": "de2a369ba944a813"
   },
   {
     "id": "ksc-39a-1981-tower",
     "title": "LC-39A",
     "detail": "COLUMBIA / 1981 / TOWER",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "05dc888c5081c5f3"
   },
   {
     "id": "ksc-39a-1981",
     "title": "LC-39A",
     "detail": "COLUMBIA / 1981",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "60edaad7abcd3806"
   },
   {
     "id": "ksc-39b-1988-tower",
     "title": "LC-39B",
     "detail": "DISCOVERY / 1988 / TOWER",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "353c0351ad51719c"
   },
   {
     "id": "ksc-39b-1988",
     "title": "LC-39B",
     "detail": "DISCOVERY / 1988",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "5359119f288022f6"
   },
   {
     "id": "ksc-39a-2011-tower",
     "title": "LC-39A",
     "detail": "ATLANTIS / 2011 / TOWER",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "4c9b400128308085"
   },
   {
     "id": "ksc-39a-2011",
     "title": "LC-39A",
     "detail": "ATLANTIS / 2011",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "2ee6e30a0a9ba481"
   },
   {
     "id": "ksc-vab-1981",
     "title": "Vehicle Assembly Building",
     "detail": "KENNEDY / 1981",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "afc43fd03a689837"
   },
   {
     "id": "ksc-vab",
     "title": "Vehicle Assembly Building",
     "detail": "KENNEDY / SHUTTLE ERA",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "ee267a1fe99b2bb5"
   },
   {
     "id": "ksc-lcc",
     "title": "Launch Control Center",
     "detail": "KENNEDY / FIRING ROOMS",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "7cc19abacde18319"
   },
   {
     "id": "ksc-opf12",
     "title": "Orbiter Processing Facility",
     "detail": "KENNEDY / BAYS 1 & 2",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "3d504a2d9bd716fb"
   },
   {
     "id": "ksc-opf3",
     "title": "Orbiter Processing Facility",
     "detail": "KENNEDY / BAY 3",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "a694ad8e596c79aa"
   },
   {
     "id": "ksc-mlp",
     "title": "Mobile Launcher Platform",
     "detail": "KENNEDY / SHUTTLE ERA",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "376a59895582daae"
   },
   {
     "id": "ksc-slf",
     "title": "Shuttle Landing Facility",
     "detail": "KENNEDY / RUNWAY",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "75649102033c93d7"
   },
   {
     "id": "ksc-slf-1990",
     "title": "Shuttle Landing Facility",
     "detail": "KENNEDY / 1990",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "f6ce97704a60e064"
   },
   {
     "id": "ksc-crawlerway",
     "title": "Crawlerway",
     "detail": "KENNEDY / TRANSPORT ROUTE",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "694c3922f5edad79"
   },
   {
     "id": "skid-tower",
     "title": "Skid Strip",
     "detail": "CONTROL TOWER / CRASH RESCUE",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "17d332af89de4794"
   },
   {
     "id": "skid-hangar",
     "title": "Skid Strip Hangar",
     "detail": "CAPE CANAVERAL / MAINTENANCE",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "748b859d716d2683"
   },
   {
     "id": "skid-ops",
     "title": "Skid Strip Operations",
     "detail": "CAPE CANAVERAL / BASE OPS",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "dc9dec51ea74ad94"
   },
   {
     "id": "skid-fuel",
     "title": "Skid Strip Fuel Farm",
     "detail": "CAPE CANAVERAL / AVGAS & JP-4",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "e43e317d33d84838"
   },
   {
     "id": "hangar-s",
     "title": "Hangar S",
     "detail": "ORIGINAL CONFIGURATION",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "c85f5ab3047885e3"
   },
   {
     "id": "hangar-s-labs",
     "title": "Hangar S",
     "detail": "LABORATORY ANNEXES",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "835e976b6c2b07ed"
   },
   {
     "id": "hangar-s-mercury",
     "title": "Hangar S",
     "detail": "MERCURY / CREW QUARTERS",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "1c97de57d30ae8ea"
   },
   {
     "id": "hangar-s-mercury-labs",
     "title": "Hangar S",
     "detail": "MERCURY / LABORATORY ANNEXES",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "f29c3e5116a7e007"
   },
   {
     "id": "hangar-ae",
     "title": "Hangar AE",
     "detail": "TELEMETRY HALL",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "11559827eca3443d"
   },
   {
     "id": "hangar-ae-west",
     "title": "Hangar AE",
     "detail": "WEST EXTENSION",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "647bb0fb31f12a67"
   },
   {
     "id": "hangar-ae-both",
     "title": "Hangar AE",
     "detail": "BOTH EXTENSIONS",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "cb48daa80a452a2f"
   },
   {
     "id": "engineering",
     "title": "Engineering and Operations",
     "detail": "BUILDING 60650 / SOUTH WING",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "4333f600bce724b0"
   },
   {
     "id": "mercury-control",
     "title": "Mercury Control Center",
     "detail": "BUILDING 1385",
     "group": "facilities",
-    "year": ""
+    "year": "",
+    "revision": "73fbd992096e2eca"
   }
 ]
