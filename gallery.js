@@ -28,7 +28,10 @@ let saved = new Set(), toastTimer, focusPoint = null;
 try { saved = new Set(JSON.parse(localStorage.getItem('downrange.saved')) || []); } catch {}
 const fmt = n => String(n).padStart(2, '0');
 const plural = n => n + (n === 1 ? ' model' : ' models');
-const imagePath = (item, small = false) => 'collection/' + (small ? 'small-' : '') + item.id + '.webp';
+function imagePath(item, small = false) {
+  const file = 'collection/' + (small ? 'small-' : '') + item.id + '.webp';
+  return item.revision ? file + '?v=' + encodeURIComponent(item.revision) : file;
+}
 const label = item => {
   const base = item.detail.replaceAll(' / ', ' · ');
   const year = item.year && !base.includes(item.year) ? ' · ' + item.year : '';
@@ -542,7 +545,7 @@ function wire() {
   });
 }
 
-fetch('collection/catalog.json').then(response => response.json()).then(rows => {
+fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => response.json()).then(rows => {
   const picks = [
     'NASA 905 & Enterprise', 'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
     'Agena Target Vehicle', 'NASA Barge Pegasus', 'Boeing 747-100 SCA',
