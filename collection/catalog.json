@@ -2261,7 +2261,7 @@
     "detail": "COLUMBIA / 1981 / TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "05dc888c5081c5f3",
+    "revision": "793e4143ee8bcf58",
     "blurb": "Columbia’s crew crossed the access arm into the white room. On the opposite side of the tower, baskets offered a fast way back to ground level in an emergency.",
     "specs": [
       "STS-1",
@@ -2275,7 +2275,7 @@
     "detail": "COLUMBIA / 1981",
     "group": "facilities",
     "year": "",
-    "revision": "60edaad7abcd3806",
+    "revision": "2e9aaa5406cd0ae2",
     "blurb": "Kennedy reused the Apollo hardstand for the first Shuttle flight. A rotating structure brought an enclosed payload room up to Columbia’s open cargo bay.",
     "specs": [
       "12 April 1981",
@@ -2289,7 +2289,7 @@
     "detail": "DISCOVERY / 1988 / TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "353c0351ad51719c",
+    "revision": "f8b27cf681afe2dc",
     "blurb": "Discovery’s service structure carried extra weather protection for the return to flight. The crew escape system had grown to seven baskets.",
     "specs": [
       "STS-26",
@@ -2303,7 +2303,7 @@
     "detail": "DISCOVERY / 1988",
     "group": "facilities",
     "year": "",
-    "revision": "5359119f288022f6",
+    "revision": "c49ee4d870a5f82e",
     "blurb": "Discovery lifted off from the higher of Kennedy’s two Shuttle pads. The separate oxygen and hydrogen storage spheres flank the launch area.",
     "specs": [
       "29 September 1988",
@@ -2958,6 +2958,60 @@
       "STS-1 landing",
       "14 April 1981",
       "300 ft wide"
+    ]
+  },
+  {
+    "id": "edwards-muroc-gate",
+    "title": "Muroc gate",
+    "detail": "Edwards AFB / 1943-11-08",
+    "group": "facilities",
+    "year": "",
+    "revision": "d6bff5dac199ed82",
+    "blurb": "The name on the wooden booth places this entrance in the Army airfield years. The layout is an interpretation of a 1947 checkpoint.",
+    "specs": [
+      "Muroc Army Air Field",
+      "Illustrative guard station"
+    ]
+  },
+  {
+    "id": "slf-lacb",
+    "title": "Landing Aids Control Building",
+    "detail": "Cape Canaveral / 1981-04-12",
+    "group": "facilities",
+    "year": "",
+    "revision": "046c4bd4c8e7adeb",
+    "blurb": "The operations and planning rooms share a service counter. The cable room has its own entrance outside on the south wall.",
+    "specs": [
+      "Building J6-2313",
+      "80 × 58 ft foundation",
+      "April 2010 survey"
+    ]
+  },
+  {
+    "id": "slf-tower",
+    "title": "Shuttle Landing Facility control tower",
+    "detail": "Cape Canaveral / 2004-12-31",
+    "group": "facilities",
+    "year": "",
+    "revision": "b21c9a206d443a6d",
+    "blurb": "The newer Kennedy tower rose east of midfield. During construction in 2003, the old lattice tower still stood beside its replacement.",
+    "specs": [
+      "Shuttle Landing Facility",
+      "2003–04 replacement",
+      "Raked cab windows"
+    ]
+  },
+  {
+    "id": "apron",
+    "title": "Skid Strip aircraft apron",
+    "detail": "Cape Canaveral / 1969-07-16",
+    "group": "facilities",
+    "year": "",
+    "revision": "ef7ac0fd39450872",
+    "blurb": "A short taxiway connects the Skid Strip to the parking apron. The reconstruction uses a later aerial photograph to place the apron beside the runway.",
+    "specs": [
+      "Estimated 180 × 110 m apron",
+      "Estimated 28 m taxiway width"
     ]
   }
 ]
