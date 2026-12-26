@@ -321,7 +321,31 @@ body:has(dialog[open]){overflow:hidden}
 .toolbar,.caption{justify-content:space-between;padding:12px 20px;gap:14px}
 #position{color:var(--amber);font-size:12px}
 .caption{padding-block:16px;border-top:1px solid #1d2f40}
-.caption-meta{min-width:0}
+.caption-meta{min-width:0;overflow-wrap:anywhere}
+#viewer[open]{display:flex;flex-direction:column;max-height:96dvh}
+#viewer .toolbar,#viewer .caption{flex:none}
+#viewer #photo{min-height:0}
+.caption:has(#notes:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:24px}
+#notes{overflow:auto;max-height:20dvh;overscroll-behavior:contain;overflow-wrap:anywhere}
+#notes p{font:15px/1.45 Human,system-ui,sans-serif;letter-spacing:normal;color:var(--paper);margin:0;max-width:76ch}
+#specs{display:flex;flex-wrap:wrap;gap:5px 18px;list-style:none;margin:0;padding:0;color:var(--dim);font:12px/1.5 Mono,monospace}
+#blurb:not(:empty) + #specs:not(:empty){margin-top:8px}
+#specs li::before{content:"";display:inline-block;width:5px;height:5px;margin:0 8px 2px 0;background:var(--amber);border-radius:50%}
+@media(min-height:501px){
+  #viewer:has(.vertical:not(.zoomed)) .caption:has(#notes:not([hidden])){grid-template-columns:1fr auto;gap:12px}
+  #viewer:has(.vertical:not(.zoomed)) #notes{grid-area:2/1/3/3}
+}
+@media(max-width:860px) and (min-height:501px),(max-width:600px){
+  .caption:has(#notes:not([hidden])){grid-template-columns:1fr auto;gap:12px}
+  #notes{grid-area:2/1/3/3;max-height:25dvh}
+  #notes p{font-size:14px}
+}
+@media(max-height:500px){
+  #viewer .caption{padding-block:8px;gap:8px}
+  #viewer .caption h2{font-size:19px}
+  #viewer #notes{max-height:22dvh}
+  #notes p{font-size:14px}
+}
 .viewer-badge{display:inline-block;color:var(--amber);font-size:10px;margin-bottom:4px;letter-spacing:.11em}
 .caption h2{font-size:29px;margin-bottom:4px}
 #photo{height:min(58vw,calc(92dvh - 184px),920px);display:grid;background:#0c1824;cursor:zoom-in;overflow:auto;overscroll-behavior:contain}
@@ -438,7 +462,7 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .card p{font-size:10px;line-height:1.35}
 
   /* Full-screen Mobile Inspection Modal */
-  #viewer{width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0;display:flex;flex-direction:column}
+  #viewer[open]{width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0}
   #viewer:not([open]){display:none}
   .toolbar{padding:max(10px,env(safe-area-inset-top)) 14px 10px}
   .caption{padding:12px 14px max(14px,env(safe-area-inset-bottom))}

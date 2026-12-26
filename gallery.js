@@ -24,8 +24,9 @@ const portrait = item => item.group === 'spacecraft' || item.group === 'crew';
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
+const canonical = id => id === 'ksc-slf-1990' ? 'ksc-slf' : id;
 let saved = new Set(), toastTimer, focusPoint = null;
-try { saved = new Set(JSON.parse(localStorage.getItem('downrange.saved')) || []); } catch {}
+try { saved = new Set((JSON.parse(localStorage.getItem('downrange.saved')) || []).map(canonical)); } catch {}
 const fmt = n => String(n).padStart(2, '0');
 const plural = n => n + (n === 1 ? ' model' : ' models');
 function imagePath(item, small = false) {
@@ -376,6 +377,15 @@ function openPlate(item) {
   get('viewerGroup').textContent = types[item.group][0];
   get('model').textContent = item.title;
   get('details').textContent = label(item);
+  const notes = get('notes');
+  get('blurb').textContent = item.blurb || '';
+  get('specs').replaceChildren(...(item.specs || []).map(text => {
+    const li = document.createElement('li');
+    li.textContent = text;
+    return li;
+  }));
+  notes.hidden = !item.blurb && !item.specs?.length;
+  notes.scrollTop = 0;
   get('photo').classList.toggle('vertical', portrait(item));
   get('large').src = imagePath(item);
   get('large').alt = describe(item);
@@ -394,7 +404,9 @@ function openPlate(item) {
 }
 
 function route() {
-  const item = catalog.find(v => v.id === location.hash.slice(1));
+  const id = canonical(location.hash.slice(1));
+  const item = catalog.find(v => v.id === id);
+  if (item && id !== location.hash.slice(1)) history.replaceState(null, '', '#' + id);
   if (item) openPlate(item);
   else if (viewer.open) viewer.close();
 }

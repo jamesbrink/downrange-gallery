@@ -5,7 +5,13 @@
     "detail": "ORBITER / STS-1",
     "group": "shuttle",
     "year": "1981",
-    "revision": "9557c0c731bc8e14"
+    "revision": "9557c0c731bc8e14",
+    "blurb": "John Young and Bob Crippen took Columbia on the first orbital Shuttle flight. Three tape recorders in the payload bay captured engineering data.",
+    "specs": [
+      "OV-102",
+      "2 crew",
+      "36 orbits"
+    ]
   },
   {
     "id": "sts-6",
@@ -13,7 +19,13 @@
     "detail": "ORBITER / STS-6",
     "group": "shuttle",
     "year": "1983",
-    "revision": "2656bddf2f985c42"
+    "revision": "2656bddf2f985c42",
+    "blurb": "Challenger’s debut included the first Shuttle spacewalk. Story Musgrave and Don Peterson tested their suits and tools in the open payload bay.",
+    "specs": [
+      "OV-099",
+      "4 crew",
+      "4 April 1983"
+    ]
   },
   {
     "id": "sts-26",
@@ -21,7 +33,13 @@
     "detail": "ORBITER / STS-26",
     "group": "shuttle",
     "year": "1988",
-    "revision": "fe2c052f36cdb125"
+    "revision": "fe2c052f36cdb125",
+    "blurb": "Discovery returned the Shuttle fleet to flight after the loss of Challenger. Its crew deployed a satellite to relay signals between orbiting spacecraft and Earth.",
+    "specs": [
+      "OV-103",
+      "5 crew",
+      "29 September 1988"
+    ]
   },
   {
     "id": "sts-134",
@@ -29,7 +47,13 @@
     "detail": "ORBITER / STS-134",
     "group": "shuttle",
     "year": "2011",
-    "revision": "393601d6b5cf5fa5"
+    "revision": "393601d6b5cf5fa5",
+    "blurb": "Endeavour delivered a particle detector to the International Space Station on its last trip to orbit. The Alpha Magnetic Spectrometer measures cosmic rays.",
+    "specs": [
+      "OV-105",
+      "6 crew",
+      "16 May 2011"
+    ]
   },
   {
     "id": "sts-135",
@@ -37,7 +61,13 @@
     "detail": "ORBITER / STS-135",
     "group": "shuttle",
     "year": "2011",
-    "revision": "78e6a63ea785c35b"
+    "revision": "78e6a63ea785c35b",
+    "blurb": "Atlantis carried supplies to the International Space Station on the final Shuttle mission. The crew packed the emptied Raffaello module with cargo for the return trip.",
+    "specs": [
+      "OV-104",
+      "4 crew",
+      "8 July 2011"
+    ]
   },
   {
     "id": "alt-1",
@@ -45,7 +75,13 @@
     "detail": "ORBITER / ALT-1",
     "group": "shuttle",
     "year": "1977",
-    "revision": "1392a85312f541a8"
+    "revision": "1392a85312f541a8",
+    "blurb": "Enterprise separated from its 747 carrier for the first free flight over Edwards. A streamlined tail cone reduced drag on the glide to Rogers Dry Lake.",
+    "specs": [
+      "OV-101",
+      "2 crew",
+      "12 August 1977"
+    ]
   },
   {
     "id": "alt-5",
@@ -53,7 +89,13 @@
     "detail": "ORBITER / ALT-5",
     "group": "shuttle",
     "year": "1977",
-    "revision": "9d621fbd8963632b"
+    "revision": "9d621fbd8963632b",
+    "blurb": "The fifth free flight exposed Enterprise’s simulated engine bells to the airflow. Fred Haise and Gordon Fullerton landed on the concrete runway at Edwards.",
+    "specs": [
+      "OV-101",
+      "2 crew",
+      "26 October 1977"
+    ]
   },
   {
     "id": "lockheed-t-33a-shooting-star-90939",
@@ -61,7 +103,13 @@
     "detail": "SHOOTING STAR / 90939",
     "group": "aircraft",
     "year": "",
-    "revision": "70e85bdca17ad45a"
+    "revision": "70e85bdca17ad45a",
+    "blurb": "The five digits on the fin trace this trainer to California’s High-Speed Flight Station. NASA photographed it there in June 1961.",
+    "specs": [
+      "USAF 49-0939",
+      "Tandem seats",
+      "Wingtip tanks"
+    ]
   },
   {
     "id": "convair-f-102a-delta-dagger-53372",
@@ -69,7 +117,13 @@
     "detail": "DELTA DAGGER / 53372",
     "group": "aircraft",
     "year": "",
-    "revision": "4d77645d405ec91b"
+    "revision": "4d77645d405ec91b",
+    "blurb": "The Delta Dagger’s broad triangular wing runs almost to the exhaust. A single vertical fin stands above it, with no separate horizontal tail.",
+    "specs": [
+      "USAF 55-3372",
+      "Single seat",
+      "Unarmed configuration"
+    ]
   },
   {
     "id": "northrop-t-38a-talon-nasa-915",
@@ -77,7 +131,13 @@
     "detail": "TALON / NASA 915",
     "group": "aircraft",
     "year": "",
-    "revision": "150b19a64d5da8ba"
+    "revision": "150b19a64d5da8ba",
+    "blurb": "Photographs taken at Patrick Air Force Base in 1969 guided the paint scheme on this astronaut trainer. The two pilots sit in line under separate canopies.",
+    "specs": [
+      "NASA 915",
+      "Twin jets",
+      "Tandem seats"
+    ]
   },
   {
     "id": "sikorsky-hus-1-recovery-et-44",
@@ -85,7 +145,13 @@
     "detail": "RECOVERY / ET-44",
     "group": "aircraft",
     "year": "",
-    "revision": "5e0771c7b8815b54"
+    "revision": "5e0771c7b8815b54",
+    "blurb": "Marine helicopter ET-44 hovered over Freedom 7 during Alan Shepard’s recovery. The hoist sits just above the wide cabin door on the right.",
+    "specs": [
+      "5 May 1961",
+      "Single radial engine",
+      "Four-blade main rotor"
+    ]
   },
   {
     "id": "lockheed-f-104n-research-nasa-011",
@@ -93,7 +159,13 @@
     "detail": "RESEARCH / NASA 011",
     "group": "aircraft",
     "year": "",
-    "revision": "f2903a97d1dd13d3"
+    "revision": "f2903a97d1dd13d3",
+    "blurb": "NASA acquired three single-seat Starfighters in 1963 for research and chase flights. The nearest aircraft in an Edwards lineup that October wore 011, later changed to 811.",
+    "specs": [
+      "N-011NA",
+      "Single seat",
+      "Edwards, California"
+    ]
   },
   {
     "id": "lockheed-f-104n-aft-quarter-nasa-011",
@@ -101,7 +173,13 @@
     "detail": "AFT QUARTER / NASA 011",
     "group": "aircraft",
     "year": "",
-    "revision": "dae602b4c9c9b75c"
+    "revision": "dae602b4c9c9b75c",
+    "blurb": "From behind, the tailplane sits high above the single exhaust. The Starfighter’s short wings end well forward of the tail.",
+    "specs": [
+      "NASA 011",
+      "T-tail",
+      "Single jet"
+    ]
   },
   {
     "id": "convair-c-131b-samaritan-53-7790",
@@ -109,7 +187,13 @@
     "detail": "SAMARITAN / 53-7790",
     "group": "aircraft",
     "year": "",
-    "revision": "5c2ab3caeccf9fb5"
+    "revision": "5c2ab3caeccf9fb5",
+    "blurb": "A period photograph of 53-7790 shows a white crown over bright metal sides. The opposite side’s markings are a reconstruction.",
+    "specs": [
+      "USAF transport",
+      "Fin number 37790",
+      "Twin piston engines"
+    ]
   },
   {
     "id": "convair-c-131b-aft-quarter-53-7790",
@@ -117,7 +201,13 @@
     "detail": "AFT QUARTER / 53-7790",
     "group": "aircraft",
     "year": "",
-    "revision": "d6bfb6f3e4ed0dbe"
+    "revision": "d6bfb6f3e4ed0dbe",
+    "blurb": "The row of rectangular cabin windows ends ahead of the large insignia on the rear fuselage. Look higher for the shortened serial on the fin.",
+    "specs": [
+      "Convair C-131B",
+      "Low wing",
+      "Early unstriped finish"
+    ]
   },
   {
     "id": "pregnant-guppy-377pg-n1024v",
@@ -125,7 +215,13 @@
     "detail": "377PG / N1024V",
     "group": "aircraft",
     "year": "",
-    "revision": "f6fe8161b9b32cf7"
+    "revision": "f6fe8161b9b32cf7",
+    "blurb": "Aero Spacelines built the Pregnant Guppy to carry unusually bulky loads. A 1965 photograph shows a Saturn I S-IV stage going aboard at Redstone Airfield.",
+    "specs": [
+      "377PG",
+      "Four piston engines",
+      "N1024V"
+    ]
   },
   {
     "id": "pregnant-guppy-aft-quarter-n1024v",
@@ -133,7 +229,13 @@
     "detail": "AFT QUARTER / N1024V",
     "group": "aircraft",
     "year": "",
-    "revision": "d96316a6c3134d40"
+    "revision": "d96316a6c3134d40",
+    "blurb": "Loading a rocket stage meant detaching the entire aft fuselage. With the tail back in place, the oversized hold tapers into a much narrower tail section.",
+    "specs": [
+      "Rear loading",
+      "Removable tail section",
+      "Four propellers"
+    ]
   },
   {
     "id": "grumman-s2f-1-tracker-wings-spread",
@@ -141,7 +243,13 @@
     "detail": "TRACKER / WINGS SPREAD",
     "group": "aircraft",
     "year": "",
-    "revision": "f112f57d5b202397"
+    "revision": "f112f57d5b202397",
+    "blurb": "The Tracker packed a crew of four and two radial engines into a short carrier aircraft. With the wings spread, its span exceeds its length by more than eight metres.",
+    "specs": [
+      "21.23 m span",
+      "12.88 m length",
+      "Estimated VS-22 markings"
+    ]
   },
   {
     "id": "grumman-s2f-1-tracker-deck-fold",
@@ -149,7 +257,41 @@
     "detail": "TRACKER / DECK FOLD",
     "group": "aircraft",
     "year": "",
-    "revision": "e91801e5e7b0cd13"
+    "revision": "e91801e5e7b0cd13",
+    "blurb": "The outer wings fold above the fuselage when parked. Folding them cuts the Tracker’s width by more than half on a crowded flight deck.",
+    "specs": [
+      "8.24 m folded model width",
+      "21.23 m spread span",
+      "Four seats"
+    ]
+  },
+  {
+    "id": "f14a",
+    "title": "Grumman F-14A Tomcat",
+    "detail": "VF-84 / AJ-201",
+    "group": "aircraft",
+    "year": "",
+    "revision": "8138d5f39fc1c559",
+    "blurb": "The Tomcat sweeps its wings back to 68° in flight. On a crowded carrier deck, another seven degrees of sweep bring the span down to just over ten metres.",
+    "specs": [
+      "VF-84 AJ-201 composite",
+      "Two TF30 engines",
+      "19.55 m span at 20°"
+    ]
+  },
+  {
+    "id": "f15a",
+    "title": "McDonnell Douglas F-15A Eagle",
+    "detail": "71ST TFS / LANGLEY",
+    "group": "aircraft",
+    "year": "",
+    "revision": "ace9fee392d6ee54",
+    "blurb": "A single broad speed brake rises from the Eagle’s spine just behind the cockpit. This single-seat aircraft wears a reconstruction of the 71st Tactical Fighter Squadron’s Langley markings.",
+    "specs": [
+      "FF 76-0071, estimated markings",
+      "Two F100 engines",
+      "13.05 m model span"
+    ]
   },
   {
     "id": "p38",
@@ -157,7 +299,13 @@
     "detail": "USAAF / 44-25419",
     "group": "aircraft",
     "year": "1944",
-    "revision": "2c627f88104a8e1a"
+    "revision": "2c627f88104a8e1a",
+    "blurb": "The pilot sits in a short central pod between two engine booms. Olive drab panels break up the bare metal ahead of the windshield, as seen in a 1944 colour photograph.",
+    "specs": [
+      "P-38L-5-LO",
+      "52 ft wingspan",
+      "USAAF 44-25419"
+    ]
   },
   {
     "id": "p61",
@@ -165,7 +313,13 @@
     "detail": "USAAF / 42-39728",
     "group": "aircraft",
     "year": "1945",
-    "revision": "c7d40243b4a0d710"
+    "revision": "c7d40243b4a0d710",
+    "blurb": "The Black Widow carried its search radar in the nose. A dorsal turret rises above the gloss-black crew nacelle between the twin booms.",
+    "specs": [
+      "P-61B-15-NO",
+      "SCR-720 radar",
+      "USAAF 42-39728"
+    ]
   },
   {
     "id": "sr71",
@@ -173,7 +327,13 @@
     "detail": "NASA 844 / DRYDEN",
     "group": "aircraft",
     "year": "1997",
-    "revision": "255482d1f878d798"
+    "revision": "255482d1f878d798",
+    "blurb": "Air Force 61-7980 became NASA 844 at Dryden. This 1997 configuration leaves the spine clear of the experimental LASRE pod.",
+    "specs": [
+      "SR-71A",
+      "Two seats",
+      "Two J58 engines"
+    ]
   },
   {
     "id": "sr71-aft",
@@ -181,7 +341,13 @@
     "detail": "AFT QUARTER / NASA 844",
     "group": "aircraft",
     "year": "1997",
-    "revision": "aff577759538d40e"
+    "revision": "aff577759538d40e",
+    "blurb": "The Blackbird’s two fins lean inward from the tops of the engine nacelles. The centreline tail extends between the two exhausts.",
+    "specs": [
+      "NASA 844",
+      "Twin afterburners",
+      "Clean research configuration"
+    ]
   },
   {
     "id": "c5m",
@@ -189,7 +355,13 @@
     "detail": "DOVER / 85-0003",
     "group": "aircraft",
     "year": "2014",
-    "revision": "f2e10cd2574f56ce"
+    "revision": "f2e10cd2574f56ce",
+    "blurb": "The Super Galaxy can shorten its landing gear struts to bring the freight deck closer to the apron. Its nose lifts clear of the forward loading ramp.",
+    "specs": [
+      "Dover AFB",
+      "85-0003",
+      "Four turbofans"
+    ]
   },
   {
     "id": "c5m-aft",
@@ -197,7 +369,13 @@
     "detail": "AFT QUARTER / 85-0003",
     "group": "aircraft",
     "year": "2014",
-    "revision": "90514ed28ec8234e"
+    "revision": "90514ed28ec8234e",
+    "blurb": "A high tail leaves room for the rear cargo doors and ramp. With the nose open too, vehicles can drive straight through the hold.",
+    "specs": [
+      "T-tail",
+      "Front and rear ramps",
+      "Kneeling gear"
+    ]
   },
   {
     "id": "nb52b",
@@ -205,7 +383,13 @@
     "detail": "NASA / 008",
     "group": "aircraft",
     "year": "",
-    "revision": "9118e6bd6e607e72"
+    "revision": "9118e6bd6e607e72",
+    "blurb": "NASA 008 carried research aircraft aloft under its right wing. The pylon sits between the fuselage and the first pair of engines.",
+    "specs": [
+      "Eight jets",
+      "Four twin-engine pods",
+      "Starboard launch pylon"
+    ]
   },
   {
     "id": "x15a2",
@@ -213,7 +397,13 @@
     "detail": "56-6671 / RESEARCH",
     "group": "aircraft",
     "year": "",
-    "revision": "b8ce8022933e49bd"
+    "revision": "b8ce8022933e49bd",
+    "blurb": "Pete Knight flew this white X-15A-2 on 3 October 1967. The two external tanks and dummy ramjet shown here were gone by landing.",
+    "specs": [
+      "56-6671",
+      "Rocket propulsion",
+      "Flight 2-53-97"
+    ]
   },
   {
     "id": "m2f2",
@@ -221,7 +411,13 @@
     "detail": "NASA 803 / LIFTING BODY",
     "group": "aircraft",
     "year": "1966",
-    "revision": "6581725095002117"
+    "revision": "6581725095002117",
+    "blurb": "Milt Thompson took NASA 803 on its first glide on 12 July 1966. The broad, flat upper surface ends in a pair of fins that distinguish this shape from the later three-fin rebuild.",
+    "specs": [
+      "45,000 ft release",
+      "Unpowered glide",
+      "Single lower flap"
+    ]
   },
   {
     "id": "hl10",
@@ -229,7 +425,13 @@
     "detail": "NASA 804 / LIFTING BODY",
     "group": "aircraft",
     "year": "1966",
-    "revision": "3c1ea3231edd5098"
+    "revision": "3c1ea3231edd5098",
+    "blurb": "An electrical fault the day before Bruce Peterson’s first HL-10 glide left its tip flaps disconnected. This early configuration keeps the original wingtip contours.",
+    "specs": [
+      "22 December 1966",
+      "NASA 804",
+      "Central rudder"
+    ]
   },
   {
     "id": "sh3d",
@@ -237,7 +439,13 @@
     "detail": "HS-4 / NT 66",
     "group": "aircraft",
     "year": "1969",
-    "revision": "04ea2196c18a7581"
+    "revision": "04ea2196c18a7581",
+    "blurb": "Helicopter 66 lifted the Apollo 11 astronauts from the Pacific in a rescue net and returned them to USS Hornet. The pickup crew included a flight surgeon and a decontamination swimmer.",
+    "specs": [
+      "24 July 1969",
+      "HS-4",
+      "BuNo 152711"
+    ]
   },
   {
     "id": "c47h",
@@ -245,7 +453,13 @@
     "detail": "NASA / TOW AIRCRAFT",
     "group": "aircraft",
     "year": "1963",
-    "revision": "977d20f756f14dae"
+    "revision": "977d20f756f14dae",
+    "blurb": "A Douglas Skytrain towed the M2-F1 into the air at Edwards. The model follows a photograph taken two weeks later, so the identity of the first tow plane remains uncertain.",
+    "specs": [
+      "Former R4D-5",
+      "Tail marking 017",
+      "Twin piston engines"
+    ]
   },
   {
     "id": "llrv1",
@@ -253,7 +467,13 @@
     "detail": "LUNAR LANDING RESEARCH VEHICLE",
     "group": "aircraft",
     "year": "1964",
-    "revision": "2dcaae216d30180a"
+    "revision": "2dcaae216d30180a",
+    "blurb": "Joe Walker flew the first lunar landing research vehicle at Edwards in October 1964. A gimballed jet supported most of its weight so the pilot could practise flying in simulated lunar gravity.",
+    "specs": [
+      "Open cockpit",
+      "Four landing legs",
+      "30 October 1964"
+    ]
   },
   {
     "id": "e1b",
@@ -261,7 +481,13 @@
     "detail": "VAW-111 / RELAY",
     "group": "aircraft",
     "year": "1969",
-    "revision": "b86144bcb17be923"
+    "revision": "b86144bcb17be923",
+    "blurb": "Three Tracers supported Apollo 11 recovery. Two helped direct air operations and a third relayed communications, the assignment shown here.",
+    "specs": [
+      "VAW-111",
+      "Twin fins",
+      "Dorsal radome"
+    ]
   },
   {
     "id": "sg1965",
@@ -269,7 +495,13 @@
     "detail": "377SG / N1038V",
     "group": "aircraft",
     "year": "1965",
-    "revision": "3529cad1063c031f"
+    "revision": "3529cad1063c031f",
+    "blurb": "The original Super Guppy first flew on 31 August 1965. The enlarged fin and three-bladed propellers match photographs taken at Lancaster soon afterwards.",
+    "specs": [
+      "377SG",
+      "Four T34 turboprops",
+      "N1038V"
+    ]
   },
   {
     "id": "m2f1",
@@ -277,7 +509,13 @@
     "detail": "N86652 / LIFTING BODY",
     "group": "aircraft",
     "year": "1963",
-    "revision": "4c0f02303ea4d15e"
+    "revision": "4c0f02303ea4d15e",
+    "blurb": "On 16 August 1963 a C-47 towed Milt Thompson aloft in this wingless glider. The curved body itself generated the lift.",
+    "specs": [
+      "N86652",
+      "Single seat",
+      "Edwards, California"
+    ]
   },
   {
     "id": "p2v",
@@ -285,7 +523,13 @@
     "detail": "VP-5 / RECOVERY STUDY",
     "group": "aircraft",
     "year": "1961",
-    "revision": "a3485d72ad0d7358"
+    "revision": "a3485d72ad0d7358",
+    "blurb": "Patrol Squadron 5 supported both crewed Mercury-Redstone recoveries. This study assumes the mixed-power version and estimates the markings from a photograph of LA-8.",
+    "specs": [
+      "P2V-5F assumed",
+      "Two radial engines",
+      "Two J34 jets"
+    ]
   },
   {
     "id": "tf1",
@@ -293,7 +537,13 @@
     "detail": "RECOVERY TRANSPORT / FREEDOM 7",
     "group": "aircraft",
     "year": "1961",
-    "revision": "d654d6aa2d3692a4"
+    "revision": "d654d6aa2d3692a4",
+    "blurb": "After Freedom 7, a Trader carried Alan Shepard from USS Lake Champlain to Grand Bahama. Pilot Ted Wilbur described the trip in his own account.",
+    "specs": [
+      "5 May 1961",
+      "Carrier transport",
+      "Twin radial engines"
+    ]
   },
   {
     "id": "sc54",
@@ -301,7 +551,13 @@
     "detail": "AIR RESCUE / AURORA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "69fa06b6af8c4b9a"
+    "revision": "69fa06b6af8c4b9a",
+    "blurb": "An Air Rescue SC-54 flew from Roosevelt Roads with a pararescue team during Scott Carpenter’s recovery. The mission record leaves the precise variant open.",
+    "specs": [
+      "SC-54D assumed",
+      "Four piston engines",
+      "24 May 1962"
+    ]
   },
   {
     "id": "sa16",
@@ -309,7 +565,13 @@
     "detail": "AIR RESCUE / AURORA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "d5a3b640797c8de4"
+    "revision": "d5a3b640797c8de4",
+    "blurb": "Roosevelt Roads also sent an amphibious Albatross to help recover Aurora 7. The available record gives no indication that it landed on the water.",
+    "specs": [
+      "Short-wing SA-16A assumed",
+      "Twin radial engines",
+      "Wing floats"
+    ]
   },
   {
     "id": "hss2",
@@ -317,7 +579,13 @@
     "detail": "HS-3 / AU-61 / AURORA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "eaa0bbe97d514b45"
+    "revision": "eaa0bbe97d514b45",
+    "blurb": "Sea King AU-61 flew from USS Intrepid to pick up Scott Carpenter after Aurora 7 splashed down. It wore the Navy’s early HSS-2 designation.",
+    "specs": [
+      "HS-3",
+      "24 May 1962",
+      "Twin turboshafts"
+    ]
   },
   {
     "id": "yr13",
@@ -325,7 +593,13 @@
     "detail": "MARINES / YR13 / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "3a856701f28b41e4"
+    "revision": "3a856701f28b41e4",
+    "blurb": "Photographs show Marine helicopter YR13 near USS Kearsarge during Sigma 7 recovery. Wally Schirra stayed inside the capsule as the ship hoisted it aboard.",
+    "specs": [
+      "3 October 1962",
+      "Single radial engine",
+      "Side rescue door"
+    ]
   },
   {
     "id": "jc130b",
@@ -333,7 +607,13 @@
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "41c5c8ed071d3473"
+    "revision": "41c5c8ed071d3473",
+    "blurb": "Four JC-130Bs flew search duties from Hickam for Sigma 7. This study leaves the serial blank because the recovery report identifies the group without naming individual aircraft.",
+    "specs": [
+      "6594th Recovery Control Group",
+      "Four turboprops",
+      "Estimated finish"
+    ]
   },
   {
     "id": "bonanza",
@@ -341,7 +621,13 @@
     "detail": "GORDON COOPER / PATRICK AFB",
     "group": "aircraft",
     "year": "1963",
-    "revision": "c53fc37a765298ea"
+    "revision": "c53fc37a765298ea",
+    "blurb": "A 1963 photograph shows Gordon Cooper’s own Bonanza at Patrick Air Force Base. It gives a clear view of the open right door but leaves the exact model uncertain.",
+    "specs": [
+      "P35 assumed",
+      "V-tail",
+      "Two-blade propeller"
+    ]
   },
   {
     "id": "gt3-57",
@@ -349,7 +635,13 @@
     "detail": "HS-3 / 57 / GEMINI III",
     "group": "aircraft",
     "year": "1965",
-    "revision": "b0e3d93d9c0d03c3"
+    "revision": "b0e3d93d9c0d03c3",
+    "blurb": "A NASA photograph catches two Sea Kings together during Gemini III recovery. Number 57 leads the pair in the game’s recovery sequence.",
+    "specs": [
+      "USS Intrepid",
+      "HS-3",
+      "23 March 1965"
+    ]
   },
   {
     "id": "gt3-58",
@@ -357,7 +649,13 @@
     "detail": "HS-3 / 58 / GEMINI III",
     "group": "aircraft",
     "year": "1965",
-    "revision": "35dd950b01545b92"
+    "revision": "35dd950b01545b92",
+    "blurb": "A separate colour photograph of 58 helps distinguish the second helicopter in the Gemini III recovery pair. Both Sea Kings flew with the same squadron aboard Intrepid.",
+    "specs": [
+      "SH-3A",
+      "HS-3",
+      "Twin turboshafts"
+    ]
   },
   {
     "id": "sca905",
@@ -365,7 +663,13 @@
     "detail": "NASA 905 / SHUTTLE CARRIER",
     "group": "aircraft",
     "year": "1977",
-    "revision": "3ba5181f91412836"
+    "revision": "3ba5181f91412836",
+    "blurb": "NASA converted a Boeing 747 into a flying launch platform for Enterprise. The exposed metal crown and rows of cabin windows reflect its early appearance during the approach and landing tests.",
+    "specs": [
+      "747-123",
+      "N905NA",
+      "70.65 m model length"
+    ]
   },
   {
     "id": "sca905-aft",
@@ -373,7 +677,13 @@
     "detail": "AFT QUARTER / NASA 905",
     "group": "aircraft",
     "year": "1977",
-    "revision": "862bbc4bed5ad491"
+    "revision": "862bbc4bed5ad491",
+    "blurb": "Two extra fins stand at the ends of the 747’s horizontal tail. From this angle the orbiter attachment fittings stand out against the bare metal spine.",
+    "specs": [
+      "NASA 905",
+      "Four turbofans",
+      "Three orbiter mounts"
+    ]
   },
   {
     "id": "sca905-alt1",
@@ -381,7 +691,13 @@
     "detail": "SHUTTLE CARRIER / ALT-1 MATED",
     "group": "aircraft",
     "year": "1977",
-    "revision": "3db1d89a66cefc8b"
+    "revision": "3db1d89a66cefc8b",
+    "blurb": "Enterprise rode on NASA 905’s back before separating for its first free flight. Fred Haise and Gordon Fullerton then glided the orbiter to a landing at Edwards.",
+    "specs": [
+      "12 August 1977",
+      "Enterprise OV-101",
+      "Tail cone fitted"
+    ]
   },
   {
     "id": "freedom-7-mercury-mr-3",
@@ -389,7 +705,13 @@
     "detail": "MERCURY / MR-3",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "fb0b39cc2f65531f"
+    "revision": "fb0b39cc2f65531f",
+    "blurb": "Alan Shepard became the first American in space aboard Freedom 7. The capsule’s two small portholes gave him a narrower view than later Mercury pilots enjoyed.",
+    "specs": [
+      "5 May 1961",
+      "Redstone booster",
+      "Suborbital"
+    ]
   },
   {
     "id": "liberty-bell-7-mercury-mr-4",
@@ -397,7 +719,13 @@
     "detail": "MERCURY / MR-4",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "155657d02d79aa1b"
+    "revision": "155657d02d79aa1b",
+    "blurb": "Gus Grissom had a new trapezoidal window directly in front of him. After splashdown the explosive hatch opened and Liberty Bell 7 sank.",
+    "specs": [
+      "21 July 1961",
+      "Redstone booster",
+      "Suborbital"
+    ]
   },
   {
     "id": "friendship-7-mercury-ma-6",
@@ -405,7 +733,13 @@
     "detail": "MERCURY / MA-6",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "fd9e12d938ce9a7d"
+    "revision": "fd9e12d938ce9a7d",
+    "blurb": "A warning suggested that John Glenn’s heat shield might be loose. He kept the retrorocket pack strapped across it during reentry as a precaution.",
+    "specs": [
+      "20 February 1962",
+      "Atlas booster",
+      "3 orbits"
+    ]
   },
   {
     "id": "aurora-7-mercury-ma-7",
@@ -413,7 +747,13 @@
     "detail": "MERCURY / MA-7",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "cb1f2d7598ced32d"
+    "revision": "cb1f2d7598ced32d",
+    "blurb": "Scott Carpenter landed well beyond the planned recovery area. He climbed into a life raft to wait for the rescue helicopter.",
+    "specs": [
+      "24 May 1962",
+      "Atlas booster",
+      "3 orbits"
+    ]
   },
   {
     "id": "sigma-7-mercury-ma-8",
@@ -421,7 +761,13 @@
     "detail": "MERCURY / MA-8",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "6ddda12105ba3ba8"
+    "revision": "6ddda12105ba3ba8",
+    "blurb": "Wally Schirra conserved fuel by letting Sigma 7 drift with its thrusters off for long stretches. His flight doubled Mercury’s previous orbit count for a single mission.",
+    "specs": [
+      "3 October 1962",
+      "Atlas booster",
+      "6 orbits"
+    ]
   },
   {
     "id": "faith-7-mercury-ma-9",
@@ -429,7 +775,13 @@
     "detail": "MERCURY / MA-9",
     "group": "spacecraft",
     "year": "1963",
-    "revision": "968f81ce468b586f"
+    "revision": "968f81ce468b586f",
+    "blurb": "Gordon Cooper spent more than a day in the last crewed Mercury capsule. Electrical failures near the end of the flight forced him to control reentry manually.",
+    "specs": [
+      "15 May 1963",
+      "Atlas booster",
+      "22 orbits"
+    ]
   },
   {
     "id": "gemini-iii-gt-3-molly-brown",
@@ -437,7 +789,13 @@
     "detail": "GT-3 / MOLLY BROWN",
     "group": "spacecraft",
     "year": "1965",
-    "revision": "8b66baf9ef5379bb"
+    "revision": "8b66baf9ef5379bb",
+    "blurb": "Gus Grissom and John Young fired Molly Brown’s thrusters to change its orbit. It was the first time a crew had maneuvered a spacecraft into a different orbit.",
+    "specs": [
+      "23 March 1965",
+      "2 crew",
+      "3 orbits"
+    ]
   },
   {
     "id": "apollo-7-csm-101-command-service-module",
@@ -445,7 +803,13 @@
     "detail": "CSM-101 / COMMAND & SERVICE MODULE",
     "group": "spacecraft",
     "year": "1968",
-    "revision": "2a735ce3a1f4024f"
+    "revision": "2a735ce3a1f4024f",
+    "blurb": "Apollo 7 tested the Block II command and service modules in Earth orbit. Its crew broadcast live television from the cabin on the first crewed Apollo mission.",
+    "specs": [
+      "11 October 1968",
+      "3 crew",
+      "Saturn IB"
+    ]
   },
   {
     "id": "falcon-apollo-15-lunar-module",
@@ -453,7 +817,13 @@
     "detail": "APOLLO 15 / LUNAR MODULE",
     "group": "spacecraft",
     "year": "1971",
-    "revision": "b59a8e2687350bc3"
+    "revision": "b59a8e2687350bc3",
+    "blurb": "Dave Scott and Jim Irwin landed Falcon near Hadley Rille. They unfolded the first Lunar Roving Vehicle from a bay in the descent stage.",
+    "specs": [
+      "30 July 1971 landing",
+      "LM-10",
+      "2 lunar crew"
+    ]
   },
   {
     "id": "sts-1-stack",
@@ -461,7 +831,13 @@
     "detail": "LAUNCH STACK / STS-1",
     "group": "spacecraft",
     "year": "1981",
-    "revision": "731e28ef83dbbae3"
+    "revision": "731e28ef83dbbae3",
+    "blurb": "Columbia rose from Pad 39A with a white external tank. NASA painted the tanks on the first two flights and then left the insulating foam exposed to save weight.",
+    "specs": [
+      "12 April 1981",
+      "2 solid boosters",
+      "3 main engines"
+    ]
   },
   {
     "id": "sts-6-stack",
@@ -469,7 +845,13 @@
     "detail": "LAUNCH STACK / STS-6",
     "group": "spacecraft",
     "year": "1983",
-    "revision": "f11082d8bf55a031"
+    "revision": "f11082d8bf55a031",
+    "blurb": "Challenger’s first launch introduced a lightweight external tank. It weighed about 10,000 pounds less empty than Columbia’s tank on STS-1.",
+    "specs": [
+      "4 April 1983",
+      "Pad 39A",
+      "TDRS-A payload"
+    ]
   },
   {
     "id": "sts-26-stack",
@@ -477,7 +859,13 @@
     "detail": "LAUNCH STACK / STS-26",
     "group": "spacecraft",
     "year": "1988",
-    "revision": "a96ea14613830aa1"
+    "revision": "a96ea14613830aa1",
+    "blurb": "Discovery flew with redesigned solid rocket boosters. The satellite in its bay rode a separate two-stage rocket after the crew released it in orbit.",
+    "specs": [
+      "29 September 1988",
+      "Pad 39B",
+      "TDRS-C payload"
+    ]
   },
   {
     "id": "sts-134-stack",
@@ -485,7 +873,13 @@
     "detail": "LAUNCH STACK / STS-134",
     "group": "spacecraft",
     "year": "2011",
-    "revision": "2f46948ee655d8d2"
+    "revision": "2f46948ee655d8d2",
+    "blurb": "Endeavour lifted a cosmic-ray detector and a carrier loaded with spare equipment into orbit. Both loads stayed aboard the International Space Station.",
+    "specs": [
+      "16 May 2011",
+      "Pad 39A",
+      "AMS-02 and ELC-3"
+    ]
   },
   {
     "id": "sts-135-stack",
@@ -493,7 +887,13 @@
     "detail": "LAUNCH STACK / STS-135",
     "group": "spacecraft",
     "year": "2011",
-    "revision": "ebd481f0417fe47e"
+    "revision": "ebd481f0417fe47e",
+    "blurb": "The last pair of Shuttle boosters helped Atlantis lift a pressurized cargo module to orbit. The module rode inside the bay beneath the closed payload doors.",
+    "specs": [
+      "8 July 2011",
+      "Pad 39A",
+      "Raffaello module"
+    ]
   },
   {
     "id": "gemini-viii",
@@ -501,7 +901,13 @@
     "detail": "GT-8 / FIRST ORBITAL DOCKING",
     "group": "spacecraft",
     "year": "1966",
-    "revision": "9e1620970cd2a58d"
+    "revision": "9e1620970cd2a58d",
+    "blurb": "Neil Armstrong and Dave Scott achieved the first docking in orbit. A stuck thruster on Gemini sent the joined vehicles into a roll and forced an early return.",
+    "specs": [
+      "16 March 1966",
+      "2 crew",
+      "Titan II booster"
+    ]
   },
   {
     "id": "agena-gatv-5003",
@@ -509,7 +915,13 @@
     "detail": "GATV-5003 / GEMINI VIII",
     "group": "spacecraft",
     "year": "1966",
-    "revision": "fd8e62ab7c0d11c2"
+    "revision": "fd8e62ab7c0d11c2",
+    "blurb": "An Atlas launched this uncrewed target ahead of Gemini VIII. Its docking collar received the nose of Armstrong and Scott’s spacecraft.",
+    "specs": [
+      "16 March 1966",
+      "GATV-5003",
+      "Atlas booster"
+    ]
   },
   {
     "id": "apollo-11",
@@ -517,7 +929,13 @@
     "detail": "AS-506 / APOLLO 11",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "1d26715713c0e010"
+    "revision": "1d26715713c0e010",
+    "blurb": "Five F-1 engines lifted Apollo 11 from Kennedy’s Pad 39A. The third stage fired twice, first to reach Earth orbit and then to send the crew toward the Moon.",
+    "specs": [
+      "16 July 1969",
+      "3 stages",
+      "AS-506"
+    ]
   },
   {
     "id": "apollo-11-columbia",
@@ -525,7 +943,13 @@
     "detail": "APOLLO 11 / CSM-107",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "fe11edf3125800e3"
+    "revision": "fe11edf3125800e3",
+    "blurb": "Michael Collins flew Columbia alone around the Moon while his crewmates explored the surface. Only the conical command module returned through Earth’s atmosphere.",
+    "specs": [
+      "CSM-107",
+      "3 crew",
+      "24 July 1969 splashdown"
+    ]
   },
   {
     "id": "apollo-11-eagle",
@@ -533,7 +957,13 @@
     "detail": "APOLLO 11 / LM-5",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "ba2f9ee06973eaf3"
+    "revision": "ba2f9ee06973eaf3",
+    "blurb": "Eagle’s descent stage doubled as a launch platform. When Armstrong and Aldrin lifted off to rejoin Columbia, the legs and ladder stayed at Tranquility Base.",
+    "specs": [
+      "LM-5",
+      "2 lunar crew",
+      "20 July 1969 landing"
+    ]
   },
   {
     "id": "crew-mercury-astronaut",
@@ -541,7 +971,13 @@
     "detail": "MARK IV PRESSURE SUIT",
     "group": "crew",
     "year": "1961",
-    "revision": "5340d6a1191aabe5"
+    "revision": "5340d6a1191aabe5",
+    "blurb": "Mercury astronauts flew in a silver pressure suit adapted from the Navy’s Mark IV. Locking rings joined the helmet and gloves to the suit.",
+    "specs": [
+      "Mercury Mark IV",
+      "Male fit",
+      "Silver outer layer"
+    ]
   },
   {
     "id": "crew-mercury-astronaut-f",
@@ -549,7 +985,13 @@
     "detail": "MARK IV PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "1ef14a7084364e51"
+    "revision": "1ef14a7084364e51",
+    "blurb": "The female sandbox fitting keeps the Mercury helmet ring and wrist seals in place as the suit bends at the elbows and knees.",
+    "specs": [
+      "Mercury Mark IV",
+      "Female fit",
+      "Sandbox adaptation"
+    ]
   },
   {
     "id": "crew-gemini-astronaut",
@@ -557,7 +999,13 @@
     "detail": "G3C PRESSURE SUIT",
     "group": "crew",
     "year": "1965",
-    "revision": "c4cf763c0ca7fc5c"
+    "revision": "c4cf763c0ca7fc5c",
+    "blurb": "Grissom and Young wore the white G3C inside Gemini III. The chest fittings connected each astronaut to the spacecraft’s life support system.",
+    "specs": [
+      "Gemini III, 1965",
+      "G3C cabin suit",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-gemini-astronaut-f",
@@ -565,7 +1013,13 @@
     "detail": "G3C PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1965",
-    "revision": "acc932f2d14f19cd"
+    "revision": "acc932f2d14f19cd",
+    "blurb": "The white harness crosses the torso between the helmet ring and waist. This sandbox version fits the G3C to the female crew model.",
+    "specs": [
+      "Gemini G3C",
+      "Female fit",
+      "Sandbox adaptation"
+    ]
   },
   {
     "id": "crew-apollo-astronaut",
@@ -573,7 +1027,13 @@
     "detail": "A7L PRESSURE SUIT",
     "group": "crew",
     "year": "1968",
-    "revision": "a55223d654e2fb9e"
+    "revision": "a55223d654e2fb9e",
+    "blurb": "Apollo 7’s crew wore the A7L with a clear bubble helmet. Look for the grouped connectors where the spacecraft supplied oxygen to the suit.",
+    "specs": [
+      "Apollo 7, 1968",
+      "A7L cabin suit",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-apollo-astronaut-f",
@@ -581,7 +1041,13 @@
     "detail": "A7L PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1968",
-    "revision": "71e30c2e8496c867"
+    "revision": "71e30c2e8496c867",
+    "blurb": "This female sandbox fitting follows Apollo 7’s cabin suit. The close-fitting neck ring supports a clear helmet large enough to turn your head inside.",
+    "specs": [
+      "Apollo A7L",
+      "Female fit",
+      "Sandbox adaptation"
+    ]
   },
   {
     "id": "crew-cosmonaut-sk1",
@@ -589,7 +1055,13 @@
     "detail": "SK-1 PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "f5f3d68f6dbc1460"
+    "revision": "f5f3d68f6dbc1460",
+    "blurb": "The orange cover made a Vostok pilot easier to find after ejecting from the capsule and descending under a personal parachute.",
+    "specs": [
+      "Vostok 1, 1961",
+      "SK-1",
+      "White helmet"
+    ]
   },
   {
     "id": "crew-cosmonaut-sk2",
@@ -597,7 +1069,13 @@
     "detail": "SK-2 PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1963",
-    "revision": "2fbb91f836fdb32a"
+    "revision": "2fbb91f836fdb32a",
+    "blurb": "Valentina Tereshkova wore the SK-2 aboard Vostok 6. The suit retained the orange outer cover of the earlier SK-1.",
+    "specs": [
+      "Vostok 6, 1963",
+      "SK-2",
+      "Female fit"
+    ]
   },
   {
     "id": "crew-flight-controller",
@@ -605,7 +1083,13 @@
     "detail": "MERCURY CONTROL / HEADSET",
     "group": "crew",
     "year": "1961",
-    "revision": "b9ace8f34843c20a"
+    "revision": "b9ace8f34843c20a",
+    "blurb": "A headset kept the controller on the voice loop while leaving both hands free for console work. The light shirt and dark tie follow Mercury Control photographs.",
+    "specs": [
+      "Mercury Control",
+      "Headset",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-control-engineer",
@@ -613,7 +1097,13 @@
     "detail": "MERCURY CONTROL / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "be1ef8f00a53b63b"
+    "revision": "be1ef8f00a53b63b",
+    "blurb": "The narrow tie and headset place this engineer at a Mercury-era console. The sandbox crew can take the same station in either fit.",
+    "specs": [
+      "Control room",
+      "Female fit",
+      "Sandbox role"
+    ]
   },
   {
     "id": "crew-pad-technician",
@@ -621,7 +1111,13 @@
     "detail": "MERCURY / PAD CREW",
     "group": "crew",
     "year": "1961",
-    "revision": "5b76e11b496650e5"
+    "revision": "5b76e11b496650e5",
+    "blurb": "The white cap and coveralls follow the technicians who helped Mercury pilots through the capsule hatch. Pen slots sit high on the chest within easy reach.",
+    "specs": [
+      "White room",
+      "Gloves",
+      "White coveralls"
+    ]
   },
   {
     "id": "crew-jet-pilot",
@@ -629,7 +1125,13 @@
     "detail": "K-2B SUIT / P-4B HELMET",
     "group": "crew",
     "year": "1961",
-    "revision": "3c4319349135cf4f"
+    "revision": "3c4319349135cf4f",
+    "blurb": "A corrugated hose runs from the oxygen mask to the pilot’s harness. The pale helmet carries a sliding visor over the mask.",
+    "specs": [
+      "K-2B flight suit",
+      "P-4B helmet",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-jet-pilot-f",
@@ -637,7 +1139,13 @@
     "detail": "K-2B SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "4b43e6bc2f1e7c5f"
+    "revision": "4b43e6bc2f1e7c5f",
+    "blurb": "The sage flight suit has zippered pockets to keep loose items secure in the cockpit. An oxygen hose follows the female harness down from the mask.",
+    "specs": [
+      "K-2B flight suit",
+      "P-4B helmet",
+      "Female fit"
+    ]
   },
   {
     "id": "crew-helicopter-pilot",
@@ -645,7 +1153,13 @@
     "detail": "APH-5 HELMET / MK-2 VEST",
     "group": "crew",
     "year": "1961",
-    "revision": "56d286e6933d9095"
+    "revision": "56d286e6933d9095",
+    "blurb": "The recovery pilot wears a flotation vest folded close to the chest. A boom microphone leaves the face clear in the helicopter cockpit.",
+    "specs": [
+      "APH-5 helmet",
+      "Stowed flotation vest",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-helicopter-pilot-f",
@@ -653,7 +1167,13 @@
     "detail": "APH-5 HELMET / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "fcd2449b26ffc255"
+    "revision": "fcd2449b26ffc255",
+    "blurb": "The orange panels hold the folded life preserver on either side of the chest. The headset microphone curves forward from the white helmet.",
+    "specs": [
+      "APH-5 helmet",
+      "Stowed flotation vest",
+      "Female fit"
+    ]
   },
   {
     "id": "crew-pad-firefighter",
@@ -661,7 +1181,13 @@
     "detail": "ALUMINIZED PROXIMITY SUIT",
     "group": "crew",
     "year": "1961",
-    "revision": "504abf2c0d017be8"
+    "revision": "504abf2c0d017be8",
+    "blurb": "The reflective coat overlaps the trousers at the waist. Separate overboots extend the same heat-reflective finish to the feet.",
+    "specs": [
+      "Pad fire crew",
+      "Open-face helmet",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-pad-firefighter-f",
@@ -669,7 +1195,13 @@
     "detail": "ALUMINIZED SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "10fe167b70df7e30"
+    "revision": "10fe167b70df7e30",
+    "blurb": "This pad firefighter wears a reflective outer suit from shoulders to boots. The helmet leaves the face visible in this configuration.",
+    "specs": [
+      "Reflective coat",
+      "Overtrousers",
+      "Female fit"
+    ]
   },
   {
     "id": "crew-utility-driver",
@@ -677,7 +1209,13 @@
     "detail": "CAPE GROUND CREW",
     "group": "crew",
     "year": "1961",
-    "revision": "4d3a04903ec37a39"
+    "revision": "4d3a04903ec37a39",
+    "blurb": "A wide brim shades the driver’s face during work on the pad. Reinforced knees and a tool pocket distinguish the coveralls from a flight suit.",
+    "specs": [
+      "Utility crew",
+      "Hard hat",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-utility-driver-f",
@@ -685,7 +1223,13 @@
     "detail": "CAPE GROUND CREW / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "be2a8555cb12edfc"
+    "revision": "be2a8555cb12edfc",
+    "blurb": "The rolled brim runs all the way around the white hard hat. Work gloves and reinforced knees equip the driver for jobs outside the cab.",
+    "specs": [
+      "Utility crew",
+      "Hard hat",
+      "Female fit"
+    ]
   },
   {
     "id": "crew-water-driver",
@@ -693,7 +1237,13 @@
     "detail": "FIRE SUPPORT CREW",
     "group": "crew",
     "year": "1961",
-    "revision": "e352a5fe33274c72"
+    "revision": "e352a5fe33274c72",
+    "blurb": "The water tender brings a mobile water supply to the pad fire crew. Its driver wears a light short-sleeved shirt and belted work trousers.",
+    "specs": [
+      "Water tender",
+      "Driver",
+      "Male fit"
+    ]
   },
   {
     "id": "crew-water-driver-f",
@@ -701,15 +1251,27 @@
     "detail": "FIRE SUPPORT CREW / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "58aa339770e8db2f"
+    "revision": "58aa339770e8db2f",
+    "blurb": "This member of the fire crew drives the water supply truck. The short sleeves leave the elbows clear when reaching across the wheel.",
+    "specs": [
+      "Water tender",
+      "Driver",
+      "Female fit"
+    ]
   },
   {
     "id": "crew-apollo-eva",
     "title": "Apollo Lunar EVA Suit",
-    "detail": "A7LB / PLSS & GOLD VISOR",
+    "detail": "APOLLO 11 / A7L WITH PLSS",
     "group": "crew",
-    "year": "1971",
-    "revision": "fe395c6c5e2c9c88"
+    "year": "1969",
+    "revision": "a1839d7f8a796fdf",
+    "blurb": "Armstrong and Aldrin carried oxygen and cooling equipment on their backs as they explored Tranquility Base. A gold visor shielded their eyes from lunar glare.",
+    "specs": [
+      "Apollo 11, 1969",
+      "A7L lunar suit",
+      "PLSS backpack"
+    ]
   },
   {
     "id": "uss-lake-champlain-cvs-39-starboard-bow",
@@ -717,7 +1279,13 @@
     "detail": "CVS-39 / STARBOARD BOW",
     "group": "carrier",
     "year": "",
-    "revision": "74e30bf473745688"
+    "revision": "74e30bf473745688",
+    "blurb": "A Marine helicopter brought Alan Shepard and Freedom 7 back to Lake Champlain. The island stands to starboard of a straight flight deck.",
+    "specs": [
+      "Essex class",
+      "5 May 1961",
+      "Mercury-Redstone 3"
+    ]
   },
   {
     "id": "uss-lake-champlain-cvs-39-port-quarter",
@@ -725,7 +1293,13 @@
     "detail": "CVS-39 / PORT QUARTER",
     "group": "carrier",
     "year": "",
-    "revision": "551380e65d903267"
+    "revision": "551380e65d903267",
+    "blurb": "Looking forward from the port quarter, the landing area runs straight toward the bow. Three aircraft lifts connect the flight deck to the hangar.",
+    "specs": [
+      "CVS-39",
+      "Straight deck",
+      "3 aircraft lifts"
+    ]
   },
   {
     "id": "uss-randolph-cvs-15-starboard-bow",
@@ -733,7 +1307,13 @@
     "detail": "CVS-15 / STARBOARD BOW",
     "group": "carrier",
     "year": "",
-    "revision": "47a29eeff52b55c8"
+    "revision": "47a29eeff52b55c8",
+    "blurb": "Randolph received Gus Grissom after the hatch blew on Liberty Bell 7. The recovery helicopter had to release the flooded capsule into the Atlantic.",
+    "specs": [
+      "Essex class",
+      "21 July 1961",
+      "Mercury-Redstone 4"
+    ]
   },
   {
     "id": "uss-randolph-cvs-15-port-quarter",
@@ -741,7 +1321,13 @@
     "detail": "CVS-15 / PORT QUARTER",
     "group": "carrier",
     "year": "",
-    "revision": "4a0ea55101e8abcf"
+    "revision": "4a0ea55101e8abcf",
+    "blurb": "The angled landing strip projects over the port side, leaving the bow clear. A deck-edge lift sits on each side of the ship.",
+    "specs": [
+      "CVS-15",
+      "Angled deck",
+      "3 aircraft lifts"
+    ]
   },
   {
     "id": "uss-hornet-cvs-12",
@@ -749,7 +1335,13 @@
     "detail": "CVS-12 / APOLLO 11 RECOVERY",
     "group": "carrier",
     "year": "1969",
-    "revision": "a5a3648aa7e56969"
+    "revision": "a5a3648aa7e56969",
+    "blurb": "Hornet recovered Apollo 11 in the Pacific. The open lattice crane beside the island lifted Columbia aboard after the crew left the capsule.",
+    "specs": [
+      "24 July 1969",
+      "846 ft flight deck",
+      "Essex class"
+    ]
   },
   {
     "id": "uss-noa-dd-841",
@@ -757,7 +1349,13 @@
     "detail": "DD-841 / FRIENDSHIP 7 RECOVERY",
     "group": "carrier",
     "year": "1962",
-    "revision": "9175b662633245ea"
+    "revision": "9175b662633245ea",
+    "blurb": "John Glenn was still inside Friendship 7 when Noa hoisted the capsule aboard. The destroyer used its aft starboard whaleboat davit for the lift.",
+    "specs": [
+      "20 February 1962",
+      "Gearing class",
+      "Mercury-Atlas 6"
+    ]
   },
   {
     "id": "ksc-tug",
@@ -765,7 +1363,13 @@
     "detail": "CANAVERAL / TURNING BASIN",
     "group": "carrier",
     "year": "1981",
-    "revision": "3fa565fbc40a11e2"
+    "revision": "3fa565fbc40a11e2",
+    "blurb": "This sandbox harbor tug combines features of two Kennedy workboats. Tire fenders cushion the hull when the tug pushes against a barge.",
+    "specs": [
+      "Single screw",
+      "26.2 m over fenders (assumed)",
+      "8 m beam (estimated)"
+    ]
   },
   {
     "id": "pegasus-barge",
@@ -773,7 +1377,13 @@
     "detail": "EXTERNAL TANK BARGE / 266 FT",
     "group": "carrier",
     "year": "1999",
-    "revision": "ba975b4128d0c9d7"
+    "revision": "ba975b4128d0c9d7",
+    "blurb": "Pegasus carried Shuttle external tanks from Michoud to Kennedy under a corrugated cover. This is the original hull, before NASA lengthened it for the Space Launch System.",
+    "specs": [
+      "1999 configuration",
+      "266 ft long",
+      "50 ft beam"
+    ]
   },
   {
     "id": "ford-custom-300-1957-fordor-sedan",
@@ -781,7 +1391,13 @@
     "detail": "1957 / FORDOR SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "1bd784949f58a0d6"
+    "revision": "1bd784949f58a0d6",
+    "blurb": "Ford called this four-door body the Fordor. It shares a model year with the Country Sedan wagon in the LC-5 parking lot.",
+    "specs": [
+      "Four doors",
+      "20 US gal tank assumed",
+      "Simulated 0–60 mph in 11.5 s"
+    ]
   },
   {
     "id": "volkswagen-type-1-beetle-two-door-sedan",
@@ -789,7 +1405,13 @@
     "detail": "BEETLE / TWO-DOOR SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "3b540cf4ca3c0f0e"
+    "revision": "3b540cf4ca3c0f0e",
+    "blurb": "When the main supply runs dry, the driver can turn a tap to draw the last five litres from the same tank.",
+    "specs": [
+      "36 hp rear engine",
+      "Four-speed De Luxe transaxle",
+      "40 L including reserve"
+    ]
   },
   {
     "id": "rambler-american-1958-60-two-tone-sedan",
@@ -797,7 +1419,13 @@
     "detail": "1958–60 / TWO-TONE SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "76351b32fc78d723"
+    "revision": "76351b32fc78d723",
+    "blurb": "Two colours pick out the American’s compact body. Under the hood, the valves sit beside the cylinders in the block.",
+    "specs": [
+      "1958–60 body",
+      "195.6 cu in L-head six",
+      "Simulated 0–60 mph in 13.8 s"
+    ]
   },
   {
     "id": "chevrolet-corvair-700-1960-rear-engine-sedan",
@@ -805,7 +1433,13 @@
     "detail": "1960 / REAR-ENGINE SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "ff478f06a77a8411"
+    "revision": "ff478f06a77a8411",
+    "blurb": "Open the rear lid to find the Corvair’s air-cooled six. This version pairs it with a manual gearbox.",
+    "specs": [
+      "80 hp gross",
+      "Three forward speeds",
+      "Simulated 0–60 mph in 16.0 s"
+    ]
   },
   {
     "id": "ford-fairlane-1956-town-sedan",
@@ -813,7 +1447,13 @@
     "detail": "1956 / TOWN SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "8b8afb4f88c69bc8"
+    "revision": "8b8afb4f88c69bc8",
+    "blurb": "The LC-5 Town Sedan carries Ford’s six-cylinder engine. Its tank holds half a gallon less than the F-100’s.",
+    "specs": [
+      "223 cu in six",
+      "17.5 US gal tank",
+      "Simulated 0–60 mph in 11.8 s"
+    ]
   },
   {
     "id": "ford-sedan-1956-green-finish",
@@ -821,7 +1461,13 @@
     "detail": "1956 / GREEN FINISH",
     "group": "ground",
     "year": "",
-    "revision": "5d2404558daba3e0"
+    "revision": "5d2404558daba3e0",
+    "blurb": "This green Ford shares the Town Sedan’s running gear. The finish is an interpretation of the cars parked at the Cape.",
+    "specs": [
+      "223 cu in six",
+      "17.5 US gal tank",
+      "Simulated 0–30 mph in 3.5 s"
+    ]
   },
   {
     "id": "chevrolet-biscayne-1959-blue-finish",
@@ -829,7 +1475,13 @@
     "detail": "1959 / BLUE FINISH",
     "group": "ground",
     "year": "",
-    "revision": "14748a0610953404"
+    "revision": "14748a0610953404",
+    "blurb": "The blue Biscayne’s Powerglide makes just one upshift on its way to highway speed.",
+    "specs": [
+      "235 cu in six",
+      "Two-speed automatic",
+      "Simulated 0–60 mph in 15.0 s"
+    ]
   },
   {
     "id": "chevrolet-biscayne-1959-white-finish",
@@ -837,7 +1489,13 @@
     "detail": "1959 / WHITE FINISH",
     "group": "ground",
     "year": "",
-    "revision": "cc1e56e54412b2b4"
+    "revision": "cc1e56e54412b2b4",
+    "blurb": "The white Biscayne gets help pulling away from a stop. Its torque converter can more than double engine torque at stall.",
+    "specs": [
+      "235 cu in six",
+      "Powerglide automatic",
+      "2.10:1 stall multiplication"
+    ]
   },
   {
     "id": "ford-country-sedan-1957-station-wagon",
@@ -845,7 +1503,13 @@
     "detail": "1957 / STATION WAGON",
     "group": "ground",
     "year": "",
-    "revision": "81ff11dce7d5cf20"
+    "revision": "81ff11dce7d5cf20",
+    "blurb": "Despite the Sedan name, this Ford carries a long wagon roof. It takes an extra second to reach 60 mph in the game compared with the Fordor.",
+    "specs": [
+      "1957 model year",
+      "20 US gal tank assumed",
+      "Simulated 0–60 mph in 12.5 s"
+    ]
   },
   {
     "id": "chevrolet-suburban-1960-carryall",
@@ -853,7 +1517,13 @@
     "detail": "1960 / CARRYALL",
     "group": "ground",
     "year": "",
-    "revision": "a7fc626ecd25719b"
+    "revision": "a7fc626ecd25719b",
+    "blurb": "Chevrolet offered the Carryall in its truck line. This Cape example uses the same engine displacement as the Biscayne sedans.",
+    "specs": [
+      "Series 10",
+      "235 cu in six",
+      "Simulated 0–60 mph in 15.8 s"
+    ]
   },
   {
     "id": "ford-f-100-utility-1957-60-enclosed-body",
@@ -861,7 +1531,13 @@
     "detail": "1957–60 / ENCLOSED BODY",
     "group": "ground",
     "year": "",
-    "revision": "1ac8b5c4b5e9140c"
+    "revision": "1ac8b5c4b5e9140c",
+    "blurb": "An enclosed service body takes the place of the open pickup bed. The extra bodywork costs two seconds to 60 mph in the simulation.",
+    "specs": [
+      "223 cu in six",
+      "18 US gal tank",
+      "Simulated 0–60 mph in 14.3 s"
+    ]
   },
   {
     "id": "ford-f-100-flareside-1957-60-tow-pickup-1",
@@ -869,7 +1545,13 @@
     "detail": "1957–60 / TOW PICKUP 1",
     "group": "ground",
     "year": "",
-    "revision": "64bec343b6a0b129"
+    "revision": "64bec343b6a0b129",
+    "blurb": "The Flareside’s rear fenders sit outside the box, leaving a step between each fender and the cab.",
+    "specs": [
+      "1957–60 body",
+      "223 cu in six",
+      "Simulated 0–30 mph in 3.3 s"
+    ]
   },
   {
     "id": "ford-f-100-flareside-1957-60-tow-pickup-2",
@@ -877,7 +1559,13 @@
     "detail": "1957–60 / TOW PICKUP 2",
     "group": "ground",
     "year": "",
-    "revision": "150a7e02ea94521a"
+    "revision": "150a7e02ea94521a",
+    "blurb": "The second tow pickup gives a clear view of the narrow bed between the projecting rear fenders. Both LC-5 pickups use the same six-cylinder engine.",
+    "specs": [
+      "223 cu in six",
+      "18 US gal tank",
+      "Simulated 0–60 mph in 12.3 s"
+    ]
   },
   {
     "id": "m275-tractor-6-6-olive-finish",
@@ -885,7 +1573,13 @@
     "detail": "6 × 6 / OLIVE FINISH",
     "group": "ground",
     "year": "",
-    "revision": "b640337e869153a2"
+    "revision": "b640337e869153a2",
+    "blurb": "The short olive tractor shows the military chassis beneath the Cape’s trailer rigs. All three axles are driven.",
+    "specs": [
+      "Gasoline M275",
+      "50 US gal tank",
+      "58 mph Army speed limit"
+    ]
   },
   {
     "id": "cherry-picker-lc-5-mobile-aerial-tower",
@@ -893,7 +1587,13 @@
     "detail": "LC-5 / MOBILE AERIAL TOWER",
     "group": "ground",
     "year": "",
-    "revision": "dfbaec56c6b7d2af"
+    "revision": "dfbaec56c6b7d2af",
+    "blurb": "A truck-mounted boom brought a work platform up alongside the Redstone. The model borrows M275 engine data for the unidentified powerplant.",
+    "specs": [
+      "International R-series styling",
+      "Outriggers and lifting boom",
+      "Simulated 0–30 mph in 19 s"
+    ]
   },
   {
     "id": "engine-1-usaf-750-series-pumper",
@@ -901,7 +1601,13 @@
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
     "year": "",
-    "revision": "d764bddc9498ace3"
+    "revision": "d764bddc9498ace3",
+    "blurb": "NASA’s emergency plan put two fire engines on call for the pad. The enclosed cab follows a Ward LaFrance military pumper of the period.",
+    "specs": [
+      "Representative 750-series body",
+      "Estimated 163 in wheelbase",
+      "Estimated 240 hp"
+    ]
   },
   {
     "id": "engine-2-usaf-750-series-pumper",
@@ -909,7 +1615,13 @@
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
     "year": "",
-    "revision": "0be34e3b2cfdba2e"
+    "revision": "0be34e3b2cfdba2e",
+    "blurb": "The second pumper carries steps that project beside the pump controls. The game includes those steps in the truck’s clearance on narrow approaches.",
+    "specs": [
+      "One of two LC-5 pumpers",
+      "Estimated 20,200 lb operating weight",
+      "Estimated 163 in wheelbase"
+    ]
   },
   {
     "id": "water-tender-fire-support-tanker-2",
@@ -917,7 +1629,13 @@
     "detail": "FIRE SUPPORT / TANKER 2",
     "group": "ground",
     "year": "",
-    "revision": "33fac36cc9d7ffe2"
+    "revision": "33fac36cc9d7ffe2",
+    "blurb": "A water truck backed up both pumpers. A full tank adds more than four tons to the weight of the truck.",
+    "specs": [
+      "1,000 US gal model capacity",
+      "8,345 lb water load",
+      "154 in wheelbase assumed from M50"
+    ]
   },
   {
     "id": "lox-topping-trailer-lc-5-liquid-oxygen",
@@ -925,7 +1643,13 @@
     "detail": "LC-5 / LIQUID OXYGEN",
     "group": "ground",
     "year": "",
-    "revision": "cbb15eb02019ecb6"
+    "revision": "cbb15eb02019ecb6",
+    "blurb": "The countdown called for liquid oxygen topping to stop one minute before launch. Three bands hold the trailer’s white tank above the deck.",
+    "specs": [
+      "Model deck 26 × 8 ft",
+      "Model tank diameter 5 ft",
+      "Tandem rear axles"
+    ]
   },
   {
     "id": "mobile-searchlight-lc-5-60-inch-carbon-arc",
@@ -933,7 +1657,13 @@
     "detail": "LC-5 / 60-INCH CARBON ARC",
     "group": "ground",
     "year": "",
-    "revision": "9facaf4370c6dae6"
+    "revision": "9facaf4370c6dae6",
+    "blurb": "Searchlights lit LC-5 during the night count. Half an hour before Liberty Bell 7 lifted off, crews shut them down to clear telemetry interference.",
+    "specs": [
+      "Carbon arc type assumed",
+      "Estimated 60 in reflector",
+      "Three modeled lights"
+    ]
   },
   {
     "id": "emergency-shower-lc-5-mobile-stall",
@@ -941,7 +1671,13 @@
     "detail": "LC-5 / MOBILE STALL",
     "group": "ground",
     "year": "",
-    "revision": "17026624260952e3"
+    "revision": "17026624260952e3",
+    "blurb": "A May 1961 photograph shows the emergency shower on the pad. White tubing frames an open passage so a worker can enter from either side.",
+    "specs": [
+      "Mobile stall",
+      "Two open sides",
+      "NASA KSC-61-4457"
+    ]
   },
   {
     "id": "tank-cart-lc-5-single-axle",
@@ -949,7 +1685,13 @@
     "detail": "LC-5 / SINGLE AXLE",
     "group": "ground",
     "year": "",
-    "revision": "1998e56ae130a7fe"
+    "revision": "1998e56ae130a7fe",
+    "blurb": "Behind the blast screen, a small orange cylinder rests in saddles on a two-wheeled cart.",
+    "specs": [
+      "Single axle",
+      "Two retaining straps",
+      "Estimated mass 340 kg"
+    ]
   },
   {
     "id": "nasa-sp-no-1-mercury-m275-trailer",
@@ -957,7 +1699,13 @@
     "detail": "MERCURY / M275 & TRAILER",
     "group": "ground",
     "year": "",
-    "revision": "3601edef76015b78"
+    "revision": "3601edef76015b78",
+    "blurb": "A Mercury photograph shows the SP-No 1 lettering beside the parked service structure. The white trailer rides behind a military tractor.",
+    "specs": [
+      "M275 tractor",
+      "Estimated trailer mass 3,800 kg",
+      "NASA S61-03158"
+    ]
   },
   {
     "id": "m275-tractor-6-6-nasa-transfer",
@@ -965,7 +1713,13 @@
     "detail": "6 × 6 / NASA TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "6126ab5bcc16c41d"
+    "revision": "6126ab5bcc16c41d",
+    "blurb": "July 1961 photographs show a white M275 towing the transfer van to Pad 5. Its fifth wheel sits just ahead of the midpoint between the rear axles.",
+    "specs": [
+      "6×6 drive",
+      "50 US gal gasoline tank",
+      "Simulated 0–30 mph in 20.4 s"
+    ]
   },
   {
     "id": "nasa-tv-no-1-mercury-crew-transfer",
@@ -973,7 +1727,13 @@
     "detail": "MERCURY / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "7d1003ccd976d395"
+    "revision": "7d1003ccd976d395",
+    "blurb": "Gus Grissom rode to the pad in a semitrailer. Look for the rounded front, roof unit and broad feet on the landing legs.",
+    "specs": [
+      "Mercury-Redstone 4",
+      "M275 tractor",
+      "Dual trailer wheels"
+    ]
   },
   {
     "id": "gemini-transfer-van-gemini-iii-crew-transfer",
@@ -981,7 +1741,13 @@
     "detail": "GEMINI III / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "edfd641eb3477d86"
+    "revision": "edfd641eb3477d86",
+    "blurb": "Gus Grissom and John Young rode to Pad 19 in this short-cab van. A split windshield slopes back beneath the tall crew compartment.",
+    "specs": [
+      "Gemini III · 23 March 1965",
+      "Estimated 152 in wheelbase",
+      "Estimated length 274 in"
+    ]
   },
   {
     "id": "clark-cortez-apollo-7-crew-transfer",
@@ -989,7 +1755,13 @@
     "detail": "APOLLO 7 / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "552953f7d4b57d9f"
+    "revision": "552953f7d4b57d9f",
+    "blurb": "Apollo 7’s crew boarded through the rear door at the Manned Spacecraft Operations Building. The countdown called for the coach to leave for Pad 34 with 2 hours 46 minutes to go.",
+    "specs": [
+      "11 October 1968",
+      "Standard coach wheelbase 120 in",
+      "Nominal body width 95 in"
+    ]
   },
   {
     "id": "dodge-d100-utiline-1967-cape-study",
@@ -997,7 +1769,13 @@
     "detail": "1967 / CAPE STUDY",
     "group": "ground",
     "year": "",
-    "revision": "dc6203e5a95ee87f"
+    "revision": "dc6203e5a95ee87f",
+    "blurb": "Four grille openings identify the front of this Cape pickup study. Chains support the lowered tailgate at the other end of the short box.",
+    "specs": [
+      "114 in wheelbase assumed",
+      "6½ ft box assumed",
+      "225 cu in Slant Six assumed"
+    ]
   },
   {
     "id": "lunar-roving-vehicle-apollo-lunar-surface",
@@ -1005,7 +1783,13 @@
     "detail": "APOLLO / LUNAR SURFACE",
     "group": "ground",
     "year": "",
-    "revision": "16445315a2d70a69"
+    "revision": "b5a93b31b88e3bac",
+    "blurb": "David Scott and Jim Irwin took the first lunar rover to Hadley Rille on Apollo 15. The seated figure wears an earlier suit.",
+    "specs": [
+      "Apollo 15 · 1971",
+      "27.9 km driven on the Moon",
+      "1969 A7L suit stand-in"
+    ]
   },
   {
     "id": "catalina",
@@ -1013,7 +1797,13 @@
     "detail": "M2-F1 / TOW CAR",
     "group": "ground",
     "year": "1963",
-    "revision": "f7343ab233ecaa75"
+    "revision": "f7343ab233ecaa75",
+    "blurb": "NASA towed the M2-F1 lifting body across the dry lake at Edwards with a modified Pontiac. Milt Thompson raised its nose during an April trial.",
+    "specs": [
+      "1963 Catalina",
+      "Ground trials began 1 March",
+      "Nose lift 5 April 1963"
+    ]
   },
   {
     "id": "gemini-stake-body",
@@ -1021,7 +1811,13 @@
     "detail": "GEMINI VI / STAKE BODY",
     "group": "ground",
     "year": "1965",
-    "revision": "9eeeeac8c013e699"
+    "revision": "9eeeeac8c013e699",
+    "blurb": "Observers watched the scrubbed Gemini VI launch attempt from a stake bed at Pad 19. Only the removable body could be identified.",
+    "specs": [
+      "12 December 1965",
+      "Estimated deck length 12 ft",
+      "NASA S65-61916"
+    ]
   },
   {
     "id": "kloader-25k",
@@ -1029,7 +1825,13 @@
     "detail": "USAF / CARGO TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "55ac748383ed483c"
+    "revision": "55ac748383ed483c",
+    "blurb": "The loader brings its roller deck level with the aircraft so crews can slide loaded pallets straight into the hold.",
+    "specs": [
+      "25,000 lb capacity class",
+      "Three 463L pallet positions",
+      "Model lift travel 3.00 m"
+    ]
   },
   {
     "id": "r5-refueler",
@@ -1037,7 +1839,13 @@
     "detail": "USAF / FLIGHT LINE",
     "group": "ground",
     "year": "",
-    "revision": "b3495424b0241909"
+    "revision": "b3495424b0241909",
+    "blurb": "A tandem-axle tanker carries fuel to aircraft on the apron. This reconstruction combines features of early Air Force refuelers.",
+    "specs": [
+      "5,000 US gal tank",
+      "Modeled pump rate 2,271 L/min",
+      "Three nozzles"
+    ]
   },
   {
     "id": "edwards-tow-tractor",
@@ -1045,7 +1853,13 @@
     "detail": "STS-1 RECOVERY / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "96af8f79ed1090f3"
+    "revision": "96af8f79ed1090f3",
+    "blurb": "The open Paymover hitched its tow bar at the end opposite the chevrons. NASA also photographed a cabbed tractor at Edwards.",
+    "specs": [
+      "International Hough type",
+      "Model length 5.68 m without bar",
+      "Model width 2.62 m"
+    ]
   },
   {
     "id": "edwards-crash-truck",
@@ -1053,7 +1867,13 @@
     "detail": "USAF FIRE RESCUE / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "3ef5b8ce6fe9a7ba"
+    "revision": "3ef5b8ce6fe9a7ba",
+    "blurb": "The lime Oshkosh carries water turrets at roof and bumper height. Its place in the STS-1 recovery convoy is assumed.",
+    "specs": [
+      "USAF P-4",
+      "Model length 9.52 m",
+      "Model height 3.30 m"
+    ]
   },
   {
     "id": "edwards-stair-truck",
@@ -1061,7 +1881,13 @@
     "detail": "FORD F-350 / NA-4184 / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "a8e0999f31415168"
+    "revision": "a8e0999f31415168",
+    "blurb": "The Ford’s cab tucked underneath Columbia to bring an enclosed landing alongside the hatch. The NA-4184 plate is visible in recovery photographs.",
+    "specs": [
+      "1978–79 F-350",
+      "17 risers",
+      "Model height 5.73 m"
+    ]
   },
   {
     "id": "edwards-purge-truck",
@@ -1069,7 +1895,13 @@
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "5b10eadbde419410"
+    "revision": "5b10eadbde419410",
+    "blurb": "Red hoses mark out the purge rig in the line of white tractors at Edwards. Its boom swings out from the flatbed to serve the orbiter.",
+    "specs": [
+      "Mack cab-over",
+      "Model length 18.24 m",
+      "Stowed model height 4.10 m"
+    ]
   },
   {
     "id": "edwards-coolant-truck",
@@ -1077,7 +1909,13 @@
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "3ad6b2a9d72cf3ab"
+    "revision": "3ad6b2a9d72cf3ab",
+    "blurb": "The coolant rig supported Columbia’s thermal control systems after landing. Its trailer carries a swivelling boom with an estimated telescoping section.",
+    "specs": [
+      "Mack cab-over",
+      "Model length 18.60 m",
+      "Stowed model height 3.84 m"
+    ]
   },
   {
     "id": "edwards-crew-van",
@@ -1085,7 +1923,13 @@
     "detail": "FORD CLUB WAGON / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "4433e949eb4bc5fb"
+    "revision": "4433e949eb4bc5fb",
+    "blurb": "Two powder blue Club Wagons stand beside Columbia in NASA’s photograph of the recovery convoy. The beacon rises just above the roof.",
+    "specs": [
+      "Ford Club Wagon",
+      "138 in wheelbase",
+      "Model height 2.17 m with beacon"
+    ]
   },
   {
     "id": "edwards-support-van",
@@ -1093,7 +1937,13 @@
     "detail": "FORD ECONOLINE / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "eeb6229e883dd361"
+    "revision": "eeb6229e883dd361",
+    "blurb": "Paired doors open at the side and rear of the Econoline. Its support equipment is a sandbox interpretation of a period Ford van.",
+    "specs": [
+      "138 in wheelbase assumed",
+      "Model width 2.03 m",
+      "Model length 5.29 m"
+    ]
   },
   {
     "id": "edwards-pickup",
@@ -1101,7 +1951,13 @@
     "detail": "FORD F-SERIES / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "ed0e5042d11d509b"
+    "revision": "ed0e5042d11d509b",
+    "blurb": "The tall aerial on this Ford reaches well above the roof. The recovery equipment is an imagined fit for a period pickup.",
+    "specs": [
+      "133 in wheelbase",
+      "Model roof height 1.82 m",
+      "Model aerial height 3.02 m"
+    ]
   },
   {
     "id": "ksc-crawler",
@@ -1109,7 +1965,13 @@
     "detail": "KENNEDY / TRACKED TRANSPORT",
     "group": "ground",
     "year": "",
-    "revision": "7a6a09fb8073cbd6"
+    "revision": "7a6a09fb8073cbd6",
+    "blurb": "The crawler carried the Shuttle and its mobile launch platform from the Vehicle Assembly Building to the pad. Eight track belts spread the load across the crawlerway.",
+    "specs": [
+      "131 × 114 ft",
+      "Four steering units",
+      "57 shoes per belt"
+    ]
   },
   {
     "id": "lc-5-mercury-launch-pad",
@@ -1117,7 +1979,13 @@
     "detail": "MERCURY / LAUNCH PAD",
     "group": "facilities",
     "year": "",
-    "revision": "4ece7b6205aa7462"
+    "revision": "4ece7b6205aa7462",
+    "blurb": "The gantry gave Alan Shepard access to Freedom 7. It rolled clear before the Redstone lifted off, leaving two slender masts beside the rocket.",
+    "specs": [
+      "5 May 1961",
+      "Mercury-Redstone 3",
+      "Launch pedestal and rail-mounted gantry"
+    ]
   },
   {
     "id": "lc-6-gantry-launcher",
@@ -1125,7 +1993,13 @@
     "detail": "GANTRY / LAUNCHER",
     "group": "facilities",
     "year": "",
-    "revision": "3f5ed99fa8733e89"
+    "revision": "3f5ed99fa8733e89",
+    "blurb": "A square top distinguishes the gantry at the other end of the LC-5 rails. Army Redstones were still flying from here during Shepard’s preparations.",
+    "specs": [
+      "About 520 ft from LC-5",
+      "Launch ring with scale plate",
+      "Gantry position estimated"
+    ]
   },
   {
     "id": "lc-5-6-shared-blockhouse",
@@ -1133,7 +2007,13 @@
     "detail": "SHARED BLOCKHOUSE",
     "group": "facilities",
     "year": "",
-    "revision": "b3922e0592c78add"
+    "revision": "b3922e0592c78add",
+    "blurb": "Each half of the arrowhead faces a different pad. A covered passage links the firing rooms to the ready rooms and kitchen.",
+    "specs": [
+      "Built in 1955",
+      "Two firing rooms",
+      "Reinforced concrete"
+    ]
   },
   {
     "id": "lc-14-mercury-pad-hardware",
@@ -1141,7 +2021,13 @@
     "detail": "MERCURY / PAD HARDWARE",
     "group": "facilities",
     "year": "",
-    "revision": "9878de37edbca389"
+    "revision": "9878de37edbca389",
+    "blurb": "After the tower rolled away from the Atlas, a transfer table carried the whole structure east to its parking area.",
+    "specs": [
+      "24 May 1962 configuration",
+      "About 300 ft eastward travel",
+      "Eight lift stops"
+    ]
   },
   {
     "id": "lc-19-gemini-erector-stand",
@@ -1149,7 +2035,14 @@
     "detail": "GEMINI / ERECTOR & STAND",
     "group": "facilities",
     "year": "",
-    "revision": "dd4cdcbb412ee3f0"
+    "revision": "dd4cdcbb412ee3f0",
+    "blurb": "The Gemini crew entered the spacecraft with the erector upright. Its floors folded clear so the whole structure could tip back beside the Titan II.",
+    "specs": [
+      "Gemini 3 configuration",
+      "March 1965",
+      "90° erector travel",
+      "Four mount heads"
+    ]
   },
   {
     "id": "lc-34-apollo-umbilical-tower",
@@ -1157,7 +2050,13 @@
     "detail": "APOLLO / UMBILICAL TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "6a40b682d76394ec"
+    "revision": "6a40b682d76394ec",
+    "blurb": "Four arms reached across to Apollo 7 and its Saturn IB. The highest gave the crew a passage into the command module.",
+    "specs": [
+      "11 October 1968",
+      "27 ft pedestal",
+      "Eight hold-downs"
+    ]
   },
   {
     "id": "lc-34-service-structure",
@@ -1165,7 +2064,13 @@
     "detail": "SERVICE STRUCTURE",
     "group": "facilities",
     "year": "",
-    "revision": "4c2ce3d146cbbffb"
+    "revision": "4c2ce3d146cbbffb",
+    "blurb": "The larger of the two towers at LC-34 rode on rails. Crews could surround the Saturn with work platforms and then move the building away for launch.",
+    "specs": [
+      "Apollo 7 configuration",
+      "310 ft tower in the model",
+      "600 ft parking offset in the model"
+    ]
   },
   {
     "id": "lc-17-1961-distant-scenery",
@@ -1173,7 +2078,13 @@
     "detail": "THOR / LAUNCHER AND SERVICE TOWER",
     "group": "facilities",
     "year": "1961",
-    "revision": "1f8b1607286813a6"
+    "revision": "1f8b1607286813a6",
+    "blurb": "Thor-Delta used Pad A and Thor-Able-Star used Pad B. Each launcher projected out over its own flame deflector, with room to roll the tower west.",
+    "specs": [
+      "Two Thor pads",
+      "58 ft rail spacing",
+      "400 ft rollback"
+    ]
   },
   {
     "id": "lc-25-1961-distant-scenery",
@@ -1181,7 +2092,13 @@
     "detail": "POLARIS / PAD 25A SERVICE TOWER",
     "group": "facilities",
     "year": "1961",
-    "revision": "23bea1494f4982e8"
+    "revision": "23bea1494f4982e8",
+    "blurb": "The Navy tested Polaris on a flat pad at 25A and from a ship motion simulator at 25B. By May 1961 the simulator was idle.",
+    "specs": [
+      "Pad A access tower",
+      "33 ft square simulator pit",
+      "55 ft pit depth"
+    ]
   },
   {
     "id": "lc-26-1961-distant-scenery",
@@ -1189,7 +2106,13 @@
     "detail": "JUPITER / NOBLE GANTRY",
     "group": "facilities",
     "year": "1961",
-    "revision": "efd07fbc13554682"
+    "revision": "efd07fbc13554682",
+    "blurb": "One Noble gantry served both Army pads along a common track. The same blockhouse gave each firing crew its own view of the launch.",
+    "specs": [
+      "Gantry built in 1957",
+      "111 ft 9 in to top rail",
+      "2 ft blockhouse walls"
+    ]
   },
   {
     "id": "lc-29-1961-distant-scenery",
@@ -1197,7 +2120,13 @@
     "detail": "POLARIS / LAUNCH STAND AND BOOM",
     "group": "facilities",
     "year": "1961",
-    "revision": "fbdaa629b3266d31"
+    "revision": "fbdaa629b3266d31",
+    "blurb": "This Polaris stand leaves the missile exposed beside a boom. The enclosed tower familiar from later photographs is absent from the 1961 reconstruction.",
+    "specs": [
+      "Single Navy pad",
+      "In use January 1961",
+      "Stand dimensions estimated"
+    ]
   },
   {
     "id": "lc-30-1961-distant-scenery",
@@ -1205,7 +2134,13 @@
     "detail": "PERSHING / MOBILE SERVICE TOWER",
     "group": "facilities",
     "year": "1961",
-    "revision": "1aa18804ba1303fd"
+    "revision": "1aa18804ba1303fd",
+    "blurb": "The Army provided one mobile tower for two Pershing pads. Only 30A ever saw a launch.",
+    "specs": [
+      "Accepted February 1960",
+      "Two-storey blockhouse",
+      "Tower height estimated at 63 ft"
+    ]
   },
   {
     "id": "ksc-39a-1969",
@@ -1213,7 +2148,14 @@
     "detail": "KENNEDY / APOLLO 11",
     "group": "facilities",
     "year": "1969",
-    "revision": "de2a369ba944a813"
+    "revision": "de2a369ba944a813",
+    "blurb": "Apollo 11’s umbilical tower travelled to Pad A on the same launcher as the Saturn V. Four arms at the base held the rocket down as the engines started.",
+    "specs": [
+      "16 July 1969",
+      "Mobile Launcher 1",
+      "Saturn V AS-506",
+      "29 deck water nozzles"
+    ]
   },
   {
     "id": "ksc-39a-1981-tower",
@@ -1221,7 +2163,13 @@
     "detail": "COLUMBIA / 1981 / TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "05dc888c5081c5f3"
+    "revision": "05dc888c5081c5f3",
+    "blurb": "Columbia’s crew crossed the access arm into the white room. On the opposite side of the tower, baskets offered a fast way back to ground level in an emergency.",
+    "specs": [
+      "STS-1",
+      "Five escape baskets in the model",
+      "Hammerhead crane"
+    ]
   },
   {
     "id": "ksc-39a-1981",
@@ -1229,7 +2177,13 @@
     "detail": "COLUMBIA / 1981",
     "group": "facilities",
     "year": "",
-    "revision": "60edaad7abcd3806"
+    "revision": "60edaad7abcd3806",
+    "blurb": "Kennedy reused the Apollo hardstand for the first Shuttle flight. A rotating structure brought an enclosed payload room up to Columbia’s open cargo bay.",
+    "specs": [
+      "12 April 1981",
+      "Pad A at 48 ft above sea level",
+      "160 ft rail radius"
+    ]
   },
   {
     "id": "ksc-39b-1988-tower",
@@ -1237,7 +2191,13 @@
     "detail": "DISCOVERY / 1988 / TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "353c0351ad51719c"
+    "revision": "353c0351ad51719c",
+    "blurb": "Discovery’s service structure carried extra weather protection for the return to flight. The crew escape system had grown to seven baskets.",
+    "specs": [
+      "STS-26",
+      "12 fixed tower levels",
+      "Two lift shafts"
+    ]
   },
   {
     "id": "ksc-39b-1988",
@@ -1245,7 +2205,13 @@
     "detail": "DISCOVERY / 1988",
     "group": "facilities",
     "year": "",
-    "revision": "5359119f288022f6"
+    "revision": "5359119f288022f6",
+    "blurb": "Discovery lifted off from the higher of Kennedy’s two Shuttle pads. The separate oxygen and hydrogen storage spheres flank the launch area.",
+    "specs": [
+      "29 September 1988",
+      "Pad B at 55 ft above sea level",
+      "STS-26"
+    ]
   },
   {
     "id": "ksc-39a-2011-tower",
@@ -1253,7 +2219,13 @@
     "detail": "ATLANTIS / 2011 / TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "4c9b400128308085"
+    "revision": "4c9b400128308085",
+    "blurb": "By the time Atlantis flew the last Shuttle mission, the hammerhead crane was gone. The tall white lightning mast still rose above the access arms.",
+    "specs": [
+      "STS-135",
+      "80 ft mast",
+      "Seven escape baskets"
+    ]
   },
   {
     "id": "ksc-39a-2011",
@@ -1261,55 +2233,13 @@
     "detail": "ATLANTIS / 2011",
     "group": "facilities",
     "year": "",
-    "revision": "2ee6e30a0a9ba481"
-  },
-  {
-    "id": "ksc-vab-1981",
-    "title": "Vehicle Assembly Building",
-    "detail": "KENNEDY / 1981",
-    "group": "facilities",
-    "year": "",
-    "revision": "afc43fd03a689837"
-  },
-  {
-    "id": "ksc-vab",
-    "title": "Vehicle Assembly Building",
-    "detail": "KENNEDY / SHUTTLE ERA",
-    "group": "facilities",
-    "year": "",
-    "revision": "ee267a1fe99b2bb5"
-  },
-  {
-    "id": "ksc-lcc",
-    "title": "Launch Control Center",
-    "detail": "KENNEDY / FIRING ROOMS",
-    "group": "facilities",
-    "year": "",
-    "revision": "7cc19abacde18319"
-  },
-  {
-    "id": "ksc-opf12",
-    "title": "Orbiter Processing Facility",
-    "detail": "KENNEDY / BAYS 1 & 2",
-    "group": "facilities",
-    "year": "",
-    "revision": "3d504a2d9bd716fb"
-  },
-  {
-    "id": "ksc-opf3",
-    "title": "Orbiter Processing Facility",
-    "detail": "KENNEDY / BAY 3",
-    "group": "facilities",
-    "year": "",
-    "revision": "a694ad8e596c79aa"
-  },
-  {
-    "id": "ksc-mlp",
-    "title": "Mobile Launcher Platform",
-    "detail": "KENNEDY / SHUTTLE ERA",
-    "group": "facilities",
-    "year": "",
-    "revision": "376a59895582daae"
+    "revision": "2ee6e30a0a9ba481",
+    "blurb": "The trench carried exhaust away from Atlantis and its two solid boosters. The raised water tank supplied the deluge that softened the sound of launch.",
+    "specs": [
+      "STS-135",
+      "About 490 ft of flame trench",
+      "Five water tower legs"
+    ]
   },
   {
     "id": "ksc-slf",
@@ -1317,15 +2247,13 @@
     "detail": "KENNEDY / RUNWAY",
     "group": "facilities",
     "year": "",
-    "revision": "75649102033c93d7"
-  },
-  {
-    "id": "ksc-slf-1990",
-    "title": "Shuttle Landing Facility",
-    "detail": "KENNEDY / 1990",
-    "group": "facilities",
-    "year": "",
-    "revision": "f6ce97704a60e064"
+    "revision": "75649102033c93d7",
+    "blurb": "An orbiter returning to Kennedy could approach the same strip from either end. The paved overruns extend another thousand feet beyond each threshold.",
+    "specs": [
+      "Runway 15/33",
+      "15,000 × 300 ft",
+      "50 ft shoulders"
+    ]
   },
   {
     "id": "ksc-crawlerway",
@@ -1333,7 +2261,98 @@
     "detail": "KENNEDY / TRANSPORT ROUTE",
     "group": "facilities",
     "year": "",
-    "revision": "694c3922f5edad79"
+    "revision": "694c3922f5edad79",
+    "blurb": "Two broad strips of stone carry the crawler’s tracks. The route forks on the way out from the Vehicle Assembly Building, with the longer branch leading to Pad B.",
+    "specs": [
+      "Two 40 ft lanes",
+      "50 ft median",
+      "3.4 miles to A",
+      "4.2 miles to B"
+    ]
+  },
+  {
+    "id": "ksc-vab-1981",
+    "title": "Vehicle Assembly Building",
+    "detail": "KENNEDY / 1981",
+    "group": "facilities",
+    "year": "",
+    "revision": "afc43fd03a689837",
+    "blurb": "The early Shuttle assembly building wore the red NASA wordmark alongside the American flag. Its tall doors let the stack leave upright.",
+    "specs": [
+      "1981 configuration",
+      "525 ft high bay",
+      "Seven lifting panels per high bay door"
+    ]
+  },
+  {
+    "id": "ksc-vab",
+    "title": "Vehicle Assembly Building",
+    "detail": "KENNEDY / SHUTTLE ERA",
+    "group": "facilities",
+    "year": "",
+    "revision": "ee267a1fe99b2bb5",
+    "blurb": "In 1998 the round NASA insignia replaced the red wordmark on the south wall. Inside, the transfer aisle runs between the assembly bays.",
+    "specs": [
+      "Late Shuttle era",
+      "Four high bays",
+      "210 ft low bay"
+    ]
+  },
+  {
+    "id": "ksc-lcc",
+    "title": "Launch Control Center",
+    "detail": "KENNEDY / FIRING ROOMS",
+    "group": "facilities",
+    "year": "",
+    "revision": "7cc19abacde18319",
+    "blurb": "From the firing room, tiers of desks face a wall of glass overlooking the pads. A gallery gives supervisors a view across the consoles.",
+    "specs": [
+      "Four third-floor firing rooms",
+      "Room 1 interior reconstructed",
+      "385 ft building length assumed"
+    ]
+  },
+  {
+    "id": "ksc-opf12",
+    "title": "Orbiter Processing Facility",
+    "detail": "KENNEDY / BAYS 1 & 2",
+    "group": "facilities",
+    "year": "",
+    "revision": "3d504a2d9bd716fb",
+    "blurb": "A low building connects the first two orbiter shops. Rolling bridges let technicians work above the wings and reach the open payload bay.",
+    "specs": [
+      "Two high bays",
+      "197 × 150 ft per bay",
+      "95 ft high"
+    ]
+  },
+  {
+    "id": "ksc-opf3",
+    "title": "Orbiter Processing Facility",
+    "detail": "KENNEDY / BAY 3",
+    "group": "facilities",
+    "year": "",
+    "revision": "a694ad8e596c79aa",
+    "blurb": "The third orbiter shop stands apart from the first pair and has a low bay of its own. Side stairs lead to work platforms around the empty orbiter position.",
+    "specs": [
+      "Building completed in 1987",
+      "One high bay",
+      "197 × 150 ft processing floor"
+    ]
+  },
+  {
+    "id": "ksc-mlp",
+    "title": "Mobile Launcher Platform",
+    "detail": "KENNEDY / SHUTTLE ERA",
+    "group": "facilities",
+    "year": "",
+    "revision": "376a59895582daae",
+    "blurb": "The launcher deck has three openings. One takes the exhaust from the orbiter’s main engines and the other two sit directly beneath the solid boosters.",
+    "specs": [
+      "160 × 135 ft deck",
+      "Two enclosed levels",
+      "Four hold-downs per booster"
+    ]
   },
   {
     "id": "skid-tower",
@@ -1341,7 +2360,13 @@
     "detail": "CONTROL TOWER / CRASH RESCUE",
     "group": "facilities",
     "year": "",
-    "revision": "17d332af89de4794"
+    "revision": "17d332af89de4794",
+    "blurb": "Six flights of stairs lead up to the controller’s cab above the watch office and crash rescue bay. The combined layout is a reconstruction.",
+    "specs": [
+      "Skid Strip",
+      "Eight-sided cab",
+      "Estimated 1963 setting"
+    ]
   },
   {
     "id": "skid-hangar",
@@ -1349,7 +2374,13 @@
     "detail": "CAPE CANAVERAL / MAINTENANCE",
     "group": "facilities",
     "year": "",
-    "revision": "748b859d716d2683"
+    "revision": "748b859d716d2683",
+    "blurb": "Two banks of doors open the front of the maintenance hangar. A smaller door lets the crew enter without moving a whole bank.",
+    "specs": [
+      "Illustrative airfield building",
+      "Eight sliding leaves",
+      "Briefing room and crew office"
+    ]
   },
   {
     "id": "skid-ops",
@@ -1357,7 +2388,12 @@
     "detail": "CAPE CANAVERAL / BASE OPS",
     "group": "facilities",
     "year": "",
-    "revision": "dc9dec51ea74ad94"
+    "revision": "dc9dec51ea74ad94",
+    "blurb": "A counter separates arriving aircrew from the operations staff. The weather room and crew room share the same building in this imagined station layout.",
+    "specs": [
+      "Illustrative Skid Strip offices",
+      "Front and rear entrances"
+    ]
   },
   {
     "id": "skid-fuel",
@@ -1365,7 +2401,13 @@
     "detail": "CAPE CANAVERAL / AVGAS & JP-4",
     "group": "facilities",
     "year": "",
-    "revision": "e43e317d33d84838"
+    "revision": "e43e317d33d84838",
+    "blurb": "A stile carries the footpath over the low wall around the tanks. This imagined fuel store serves both piston aircraft and jets.",
+    "specs": [
+      "Illustrative Skid Strip installation",
+      "Aviation gasoline",
+      "JP-4 jet fuel"
+    ]
   },
   {
     "id": "hangar-s",
@@ -1373,7 +2415,13 @@
     "detail": "ORIGINAL CONFIGURATION",
     "group": "facilities",
     "year": "",
-    "revision": "c85f5ab3047885e3"
+    "revision": "c85f5ab3047885e3",
+    "blurb": "Large sliding doors at both ends open the original hangar floor. A mezzanine runs along each side.",
+    "specs": [
+      "184 × 170½ ft",
+      "45 ft high",
+      "Six leaves per end"
+    ]
   },
   {
     "id": "hangar-s-labs",
@@ -1381,7 +2429,13 @@
     "detail": "LABORATORY ANNEXES",
     "group": "facilities",
     "year": "",
-    "revision": "835e976b6c2b07ed"
+    "revision": "835e976b6c2b07ed",
+    "blurb": "Covered passages connect the hangar to its two laboratory annexes. This version shows the building after Mercury checkout equipment left.",
+    "specs": [
+      "Post-Mercury configuration",
+      "Two laboratories",
+      "Later clean room omitted"
+    ]
   },
   {
     "id": "hangar-s-mercury",
@@ -1389,7 +2443,13 @@
     "detail": "MERCURY / CREW QUARTERS",
     "group": "facilities",
     "year": "",
-    "revision": "1c97de57d30ae8ea"
+    "revision": "1c97de57d30ae8ea",
+    "blurb": "Mercury astronauts slept, ate and suited up upstairs. On the floor below, a white room enclosed the spacecraft for checkout.",
+    "specs": [
+      "1960 crew quarters fit",
+      "Five reconstructed rooms upstairs",
+      "Northeast white room"
+    ]
   },
   {
     "id": "hangar-s-mercury-labs",
@@ -1397,7 +2457,13 @@
     "detail": "MERCURY / LABORATORY ANNEXES",
     "group": "facilities",
     "year": "",
-    "revision": "f29c3e5116a7e007"
+    "revision": "f29c3e5116a7e007",
+    "blurb": "The laboratories joined Hangar S while Mercury checkout continued inside. Covered passages linked the additions to the original hall.",
+    "specs": [
+      "Late 1961 fit estimated",
+      "Twin laboratory annexes",
+      "Crew rooms upstairs"
+    ]
   },
   {
     "id": "hangar-ae",
@@ -1405,7 +2471,13 @@
     "detail": "TELEMETRY HALL",
     "group": "facilities",
     "year": "",
-    "revision": "11559827eca3443d"
+    "revision": "11559827eca3443d",
+    "blurb": "Hangar AE began as a warehouse. At each end, a bank of rolling doors gave access to the long central hall.",
+    "specs": [
+      "1959 building",
+      "Original door arrangement",
+      "Side workrooms"
+    ]
   },
   {
     "id": "hangar-ae-west",
@@ -1413,7 +2485,13 @@
     "detail": "WEST EXTENSION",
     "group": "facilities",
     "year": "",
-    "revision": "647bb0fb31f12a67"
+    "revision": "647bb0fb31f12a67",
+    "blurb": "The west addition gave the telemetry team a taller test floor. The rolling doors moved out to the new end wall.",
+    "specs": [
+      "1961 extension",
+      "West high bay",
+      "Original east entrance"
+    ]
   },
   {
     "id": "hangar-ae-both",
@@ -1421,7 +2499,13 @@
     "detail": "BOTH EXTENSIONS",
     "group": "facilities",
     "year": "",
-    "revision": "cb48daa80a452a2f"
+    "revision": "cb48daa80a452a2f",
+    "blurb": "A sheltered lobby replaced the rolling doors at the east end. The taller west test bay kept its wide opening.",
+    "specs": [
+      "1963 east addition",
+      "West high bay retained",
+      "Covered entrance"
+    ]
   },
   {
     "id": "engineering",
@@ -1429,7 +2513,13 @@
     "detail": "BUILDING 60650 / SOUTH WING",
     "group": "facilities",
     "year": "",
-    "revision": "4333f600bce724b0"
+    "revision": "4333f600bce724b0",
+    "blurb": "The recessed entrance opens into the original south wing of Building 60650. The later north extension followed in 1963–64.",
+    "specs": [
+      "Completed 26 April 1961",
+      "Two office floors",
+      "29,216 sq ft"
+    ]
   },
   {
     "id": "mercury-control",
@@ -1437,6 +2527,12 @@
     "detail": "BUILDING 1385",
     "group": "facilities",
     "year": "",
-    "revision": "73fbd992096e2eca"
+    "revision": "73fbd992096e2eca",
+    "blurb": "Controllers followed the spacecraft across a large wall map. Visitors could watch the console rows from the gallery behind them.",
+    "specs": [
+      "Building 1385",
+      "Mercury control floor",
+      "Reconstructed operator stations"
+    ]
   }
 ]
