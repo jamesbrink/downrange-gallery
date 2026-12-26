@@ -282,8 +282,8 @@
   {
     "id": "f15a",
     "title": "McDonnell Douglas F-15A Eagle",
-    "group": "aircraft",
     "detail": "71ST TFS / LANGLEY",
+    "group": "aircraft",
     "year": "",
     "revision": "9b827f4586746875",
     "blurb": "A single broad speed brake rises from the Eagle’s spine just behind the cockpit. This single-seat aircraft wears a reconstruction of the 71st Tactical Fighter Squadron’s Langley markings.",
@@ -702,8 +702,8 @@
   {
     "id": "a6a",
     "title": "A-6A Intruder",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "0e67c86af44b7023",
     "blurb": "The pilot and bombardier-navigator sat side by side under the Intruder’s broad canopy. This clean aircraft takes its markings from NH 503, photographed aboard USS Kitty Hawk in April 1966.",
@@ -716,8 +716,8 @@
   {
     "id": "pby5a",
     "title": "PBY-5A Catalina",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "b05045da8f2174f8",
     "blurb": "The Catalina’s floats swing up to form the wingtips in flight. Retractable wheels let this amphibian operate from a runway as well as open water.",
@@ -730,8 +730,8 @@
   {
     "id": "skycrane",
     "title": "CH-54A Skycrane",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "7485f50464c445df",
     "blurb": "A narrow spine links the Skycrane’s cockpit to its tail, leaving space below for a suspended load. A rear-facing operator can watch the load as the helicopter lowers it.",
@@ -744,8 +744,8 @@
   {
     "id": "huey",
     "title": "Bell UH-1H Huey",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "400009f9abe36b20",
     "blurb": "The Huey’s wide sliding doors open to a cabin between the pilots and the tail boom. The number 071 belongs to a fictional Army helicopter in the sandbox.",
@@ -758,8 +758,8 @@
   {
     "id": "f4j",
     "title": "F-4J Phantom II",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "3d10c62bde37121a",
     "blurb": "The Phantom’s outer wing panels tilt up while its tailplanes slope down. This clean jet borrows the markings of VF-84’s AE 207 and other squadron aircraft photographed around 1970.",
@@ -772,8 +772,8 @@
   {
     "id": "xb70",
     "title": "XB-70 Valkyrie",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "68fa31467060962c",
     "blurb": "The Valkyrie bends its outer wings down as it accelerates. From behind, all six exhausts line up beneath the delta wing between two vertical fins.",
@@ -786,8 +786,8 @@
   {
     "id": "f86f",
     "title": "F-86F Sabre",
-    "group": "aircraft",
     "detail": "Sandbox flight line",
+    "group": "aircraft",
     "year": "",
     "revision": "92d4b3d31464d425",
     "blurb": "Small fences on the swept wings help identify this Sabre’s short-span 6-3 wing. The nose intake sits between three recessed gun ports on each side.",
@@ -2119,7 +2119,7 @@
     "detail": "MERCURY / PAD HARDWARE",
     "group": "facilities",
     "year": "",
-    "revision": "9878de37edbca389",
+    "revision": "5c72287182f631bb",
     "blurb": "After the tower rolled away from the Atlas, a transfer table carried the whole structure east to its parking area.",
     "specs": [
       "24 May 1962 configuration",
@@ -2148,7 +2148,7 @@
     "detail": "APOLLO / UMBILICAL TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "6a40b682d76394ec",
+    "revision": "2193211932db7322",
     "blurb": "Four arms reached across to Apollo 7 and its Saturn IB. The highest gave the crew a passage into the command module.",
     "specs": [
       "11 October 1968",
@@ -2162,7 +2162,7 @@
     "detail": "SERVICE STRUCTURE",
     "group": "facilities",
     "year": "",
-    "revision": "4c2ce3d146cbbffb",
+    "revision": "2ff9de65112ccfd6",
     "blurb": "The larger of the two towers at LC-34 rode on rails. Crews could surround the Saturn with work platforms and then move the building away for launch.",
     "specs": [
       "Apollo 7 configuration",
@@ -2317,7 +2317,7 @@
     "detail": "ATLANTIS / 2011 / TOWER",
     "group": "facilities",
     "year": "",
-    "revision": "4c9b400128308085",
+    "revision": "a6705e1b7b04f1d3",
     "blurb": "By the time Atlantis flew the last Shuttle mission, the hammerhead crane was gone. The tall white lightning mast still rose above the access arms.",
     "specs": [
       "STS-135",
@@ -2331,7 +2331,7 @@
     "detail": "ATLANTIS / 2011",
     "group": "facilities",
     "year": "",
-    "revision": "2ee6e30a0a9ba481",
+    "revision": "fb47bc395083fed5",
     "blurb": "The trench carried exhaust away from Atlantis and its two solid boosters. The raised water tank supplied the deluge that softened the sound of launch.",
     "specs": [
       "STS-135",
@@ -2345,7 +2345,7 @@
     "detail": "KENNEDY / RUNWAY",
     "group": "facilities",
     "year": "",
-    "revision": "75649102033c93d7",
+    "revision": "3396ccfe39d5d0e4",
     "blurb": "An orbiter returning to Kennedy could approach the same strip from either end. The paved overruns extend another thousand feet beyond each threshold.",
     "specs": [
       "Runway 15/33",
@@ -2359,13 +2359,394 @@
     "detail": "KENNEDY / TRANSPORT ROUTE",
     "group": "facilities",
     "year": "",
-    "revision": "694c3922f5edad79",
+    "revision": "ce7c506c99b18a01",
     "blurb": "Two broad strips of stone carry the crawler’s tracks. The route forks on the way out from the Vehicle Assembly Building, with the longer branch leading to Pad B.",
     "specs": [
       "Two 40 ft lanes",
       "50 ft median",
       "3.4 miles to A",
       "4.2 miles to B"
+    ]
+  },
+  {
+    "id": "skid-strip",
+    "title": "the Skid Strip, the Cape's runway",
+    "detail": "Cape Canaveral / 1969-07-16",
+    "group": "facilities",
+    "year": "",
+    "revision": "f45174d4183c8bc6",
+    "blurb": "The Cape’s single runway had already reached 10,000 feet by the Mercury years. A paved overrun extends another thousand feet at each end.",
+    "specs": [
+      "Runway 13/31",
+      "200 ft width assumed",
+      "1955 extension"
+    ]
+  },
+  {
+    "id": "apron",
+    "title": "Skid Strip aircraft apron",
+    "detail": "Cape Canaveral / 1969-07-16",
+    "group": "facilities",
+    "year": "",
+    "revision": "ef7ac0fd39450872",
+    "blurb": "A short taxiway connects the Skid Strip to the parking apron. The reconstruction uses a later aerial photograph to place the apron beside the runway.",
+    "specs": [
+      "Estimated 180 × 110 m apron",
+      "Estimated 28 m taxiway width"
+    ]
+  },
+  {
+    "id": "slf-lacb",
+    "title": "Landing Aids Control Building",
+    "detail": "Cape Canaveral / 1981-04-12",
+    "group": "facilities",
+    "year": "",
+    "revision": "046c4bd4c8e7adeb",
+    "blurb": "The operations and planning rooms share a service counter. The cable room has its own entrance outside on the south wall.",
+    "specs": [
+      "Building J6-2313",
+      "80 × 58 ft foundation",
+      "April 2010 survey"
+    ]
+  },
+  {
+    "id": "slf-tower",
+    "title": "Shuttle Landing Facility control tower",
+    "detail": "Cape Canaveral / 2004-12-31",
+    "group": "facilities",
+    "year": "",
+    "revision": "b21c9a206d443a6d",
+    "blurb": "The newer Kennedy tower rose east of midfield. During construction in 2003, the old lattice tower still stood beside its replacement.",
+    "specs": [
+      "Shuttle Landing Facility",
+      "2003–04 replacement",
+      "Raked cab windows"
+    ]
+  },
+  {
+    "id": "edwards-dryden",
+    "title": "NASA ramp",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "4c242fe994329417",
+    "blurb": "The flight line outside NASA’s headquarters grew in stages. The reconstruction widens the west apron for Shuttle testing and adds the eastern extension in the 1990s.",
+    "specs": [
+      "Rogers Dry Lake",
+      "Ramp expansion dates estimated"
+    ]
+  },
+  {
+    "id": "edwards-dryden-front",
+    "title": "NASA Building 4800",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "af2a4b5328db2e68",
+    "blurb": "The NACA moved here from South Base in 1954. Six years later the X-1E went on display in front of the headquarters.",
+    "specs": [
+      "Building 4800",
+      "Opened 26 June 1954",
+      "Approximate 71 × 67 m footprint"
+    ]
+  },
+  {
+    "id": "edwards-4801",
+    "title": "NASA Hangar 4801",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "daa322e62aa3adf3",
+    "blurb": "One of two matching hangars flanked the original research station on this side. Its twin on the southwest side grew to more than three times the original depth.",
+    "specs": [
+      "Opened in 1954",
+      "152 × 114 ft clear bay",
+      "32½ ft clearance"
+    ]
+  },
+  {
+    "id": "edwards-4802",
+    "title": "NASA Hangar 4802",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "124d1c1e241f9200",
+    "blurb": "The southwest hangar began as a twin of 4801. Maps from 1956 and 1973 bracket the extension that brought the bay to its present length.",
+    "specs": [
+      "152 × 351 ft clear bay",
+      "32½ ft clearance",
+      "1963 extension date estimated"
+    ]
+  },
+  {
+    "id": "edwards-4820",
+    "title": "Flight Loads Laboratory",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "796ba24ba758427a",
+    "blurb": "The Flight Loads Laboratory allows engineers to test full aircraft structures on the ground. A door stretching 136 feet across the front gives access to the hall.",
+    "specs": [
+      "Built in 1964",
+      "40 ft door height",
+      "NASA flight research station"
+    ]
+  },
+  {
+    "id": "edwards-4826",
+    "title": "Building 4826",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "e6b84cbe9186890a",
+    "blurb": "NASA later renovated this research hangar for the X-59. The model keeps the plain front seen in the Shuttle years.",
+    "specs": [
+      "Built in 1968",
+      "1981 exterior"
+    ]
+  },
+  {
+    "id": "edwards-4823",
+    "title": "Building 4823",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "3aab03e6651f6c02",
+    "blurb": "An aircraft dock and its adjoining shops sit near the Flight Loads Laboratory. The building appears on the 1992 map but is absent from the 1973 sheet.",
+    "specs": [
+      "72 × 50 ft dock",
+      "20 ft clearance",
+      "1983 opening date estimated"
+    ]
+  },
+  {
+    "id": "edwards-4840",
+    "title": "Integration facility",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "075f84eaa1ada8ce",
+    "blurb": "The Integrated Test Facility has six bays. The first three have doors spanning the full 225-foot width of each bay.",
+    "specs": [
+      "Opened 24 October 1992",
+      "50 ft high doors on bays 1–3",
+      "Later named for Walter C. Williams"
+    ]
+  },
+  {
+    "id": "edwards-mdd",
+    "title": "Mate-Demate Device",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "7f281156f99606ac",
+    "blurb": "The gantry lifted the orbiter high enough for its Boeing 747 carrier to roll underneath. It could also lift a returning orbiter off the aircraft.",
+    "specs": [
+      "Mate-Demate Device",
+      "100 ft high",
+      "70 ft overhang"
+    ]
+  },
+  {
+    "id": "edwards-shuttle-hangar",
+    "title": "Shuttle hangar",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "398e4b767468343c",
+    "blurb": "Building 4833 sheltered the orbiter at Edwards. The NASA lettering on its front gave way to the round insignia in the 1990s.",
+    "specs": [
+      "140 × 170 ft bay",
+      "Nominal 80 ft height",
+      "Sign change date estimated"
+    ]
+  },
+  {
+    "id": "edwards-tower",
+    "title": "Control tower",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "f890288e2de49ab8",
+    "blurb": "A concrete tower took over from the red and white tower in April 1987. A photograph taken eleven days later shows both structures still standing.",
+    "specs": [
+      "First tower in service from 1956",
+      "Handover 20 April 1987"
+    ]
+  },
+  {
+    "id": "edwards-base-ops",
+    "title": "Base operations",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "275d32d9e14ca806",
+    "blurb": "This fictional 1950s operations building brings flight planning, weather and briefing rooms together near the main flight line. The plotting area is upstairs.",
+    "specs": [
+      "Sandbox reconstruction",
+      "Two exterior exits"
+    ]
+  },
+  {
+    "id": "edwards-hangar-1600",
+    "title": "Hangar 1600",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "16e274ed861ecdab",
+    "blurb": "Low workshops wrap around the high central hall. A 2018 laser survey gives the height of the ridge above the main floor.",
+    "specs": [
+      "Approximate 95 × 191 m high hall",
+      "32.5 m roof peak"
+    ]
+  },
+  {
+    "id": "edwards-west-hangars",
+    "title": "West hangars",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "6fb5629bae451189",
+    "blurb": "A narrow strip along the crown breaks up each arched roof. The reconstruction traces the roof profile from laser survey data and the footprint from aerial views.",
+    "specs": [
+      "Estimated 96 × 80 m footprint",
+      "Approximate 27 m crown height"
+    ]
+  },
+  {
+    "id": "edwards-main-gate",
+    "title": "Main gate",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "0d8b2ddc8345246a",
+    "blurb": "The base took the Edwards name in December 1949. The two-lane checkpoint is an imagined entrance for the sandbox.",
+    "specs": [
+      "Two traffic lanes",
+      "Reconstructed guard booth"
+    ]
+  },
+  {
+    "id": "edwards-south",
+    "title": "South Base flight line",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "0de371663d864a7d",
+    "blurb": "Wooden hangars lined the old Muroc ramp before the main base opened. The NACA used one of them until its move across the field in 1954.",
+    "specs": [
+      "Two 1944 hangars represented",
+      "NACA tenancy from April 1948"
+    ]
+  },
+  {
+    "id": "edwards-muroc-gate",
+    "title": "Muroc gate",
+    "detail": "Edwards AFB / 1943-11-08",
+    "group": "facilities",
+    "year": "",
+    "revision": "d6bff5dac199ed82",
+    "blurb": "The name on the wooden booth places this entrance in the Army airfield years. The layout is an interpretation of a 1947 checkpoint.",
+    "specs": [
+      "Muroc Army Air Field",
+      "Illustrative guard station"
+    ]
+  },
+  {
+    "id": "edwards-pit",
+    "title": "X-1 loading pit",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "2eecc29e0f1a2755",
+    "blurb": "Crews rolled the X-1 down the north ramp so its B-29 carrier could straddle the rocket plane. The bomber carried the hoist.",
+    "specs": [
+      "46 × 30 ft pit",
+      "61 in deep",
+      "South Base"
+    ]
+  },
+  {
+    "id": "edwards-04",
+    "title": "Runway 04",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "16eca445e3f8fdf7",
+    "blurb": "An F-100 landed for the dedication of the main runway in 1954. This end looks northeast towards Rogers Dry Lake.",
+    "specs": [
+      "12 October 1954",
+      "15,024 × 300 ft",
+      "04R from 2008"
+    ]
+  },
+  {
+    "id": "edwards-22",
+    "title": "Runway 22",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "a598db7759c032ac",
+    "blurb": "The southwest approach direction shares the main pavement with Runway 04. A parallel strip opened in 2008 while the original runway underwent rebuilding.",
+    "specs": [
+      "15,024 ft between thresholds",
+      "300 ft wide",
+      "22L from 2008"
+    ]
+  },
+  {
+    "id": "edwards-06",
+    "title": "South Base runway 06",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "3f7bb295ceaef042",
+    "blurb": "Muroc had a concrete runway for year-round operations by November 1943. This end faces northeast along the South Base flight line.",
+    "specs": [
+      "Runway 06/24",
+      "2,479 m modeled length",
+      "91.4 m modeled width"
+    ]
+  },
+  {
+    "id": "edwards-24",
+    "title": "South Base runway 24",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "f3e1760f0f3a2ae4",
+    "blurb": "Looking southwest from this threshold gives the reverse view down Muroc’s original concrete strip. The modeled pavement follows the visible slab ends in aerial photographs.",
+    "specs": [
+      "South Base",
+      "2,479 m modeled length",
+      "About 41 m beyond the assumed length"
+    ]
+  },
+  {
+    "id": "edwards-lake-23",
+    "title": "Lakebed runway 23",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "97bbe852384b8d74",
+    "blurb": "Columbia finished the first Shuttle flight on this strip across Rogers Dry Lake. Painted lines define the runway on the clay.",
+    "specs": [
+      "STS-1 landing",
+      "14 April 1981",
+      "300 ft wide"
+    ]
+  },
+  {
+    "id": "edwards-rose",
+    "title": "Compass rose",
+    "detail": "Edwards AFB",
+    "group": "facilities",
+    "year": "",
+    "revision": "bf031c5af15097a7",
+    "blurb": "The giant compass rose stands out against the dry lakebed. Its estimated radius comes from a 1973 map of Rogers Lake.",
+    "specs": [
+      "Approximate 610 m radius",
+      "USGS map reconstruction"
     ]
   },
   {
@@ -2631,387 +3012,6 @@
       "Building 1385",
       "Mercury control floor",
       "Reconstructed operator stations"
-    ]
-  },
-  {
-    "id": "skid-strip",
-    "title": "the Skid Strip, the Cape's runway",
-    "detail": "Cape Canaveral / 1969-07-16",
-    "group": "facilities",
-    "year": "",
-    "revision": "f45174d4183c8bc6",
-    "blurb": "The Cape’s single runway had already reached 10,000 feet by the Mercury years. A paved overrun extends another thousand feet at each end.",
-    "specs": [
-      "Runway 13/31",
-      "200 ft width assumed",
-      "1955 extension"
-    ]
-  },
-  {
-    "id": "edwards-dryden",
-    "title": "NASA ramp",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "4c242fe994329417",
-    "blurb": "The flight line outside NASA’s headquarters grew in stages. The reconstruction widens the west apron for Shuttle testing and adds the eastern extension in the 1990s.",
-    "specs": [
-      "Rogers Dry Lake",
-      "Ramp expansion dates estimated"
-    ]
-  },
-  {
-    "id": "edwards-dryden-front",
-    "title": "NASA Building 4800",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "af2a4b5328db2e68",
-    "blurb": "The NACA moved here from South Base in 1954. Six years later the X-1E went on display in front of the headquarters.",
-    "specs": [
-      "Building 4800",
-      "Opened 26 June 1954",
-      "Approximate 71 × 67 m footprint"
-    ]
-  },
-  {
-    "id": "edwards-4801",
-    "title": "NASA Hangar 4801",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "daa322e62aa3adf3",
-    "blurb": "One of two matching hangars flanked the original research station on this side. Its twin on the southwest side grew to more than three times the original depth.",
-    "specs": [
-      "Opened in 1954",
-      "152 × 114 ft clear bay",
-      "32½ ft clearance"
-    ]
-  },
-  {
-    "id": "edwards-4802",
-    "title": "NASA Hangar 4802",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "124d1c1e241f9200",
-    "blurb": "The southwest hangar began as a twin of 4801. Maps from 1956 and 1973 bracket the extension that brought the bay to its present length.",
-    "specs": [
-      "152 × 351 ft clear bay",
-      "32½ ft clearance",
-      "1963 extension date estimated"
-    ]
-  },
-  {
-    "id": "edwards-4820",
-    "title": "Flight Loads Laboratory",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "796ba24ba758427a",
-    "blurb": "The Flight Loads Laboratory allows engineers to test full aircraft structures on the ground. A door stretching 136 feet across the front gives access to the hall.",
-    "specs": [
-      "Built in 1964",
-      "40 ft door height",
-      "NASA flight research station"
-    ]
-  },
-  {
-    "id": "edwards-4826",
-    "title": "Building 4826",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "e6b84cbe9186890a",
-    "blurb": "NASA later renovated this research hangar for the X-59. The model keeps the plain front seen in the Shuttle years.",
-    "specs": [
-      "Built in 1968",
-      "1981 exterior"
-    ]
-  },
-  {
-    "id": "edwards-4823",
-    "title": "Building 4823",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "3aab03e6651f6c02",
-    "blurb": "An aircraft dock and its adjoining shops sit near the Flight Loads Laboratory. The building appears on the 1992 map but is absent from the 1973 sheet.",
-    "specs": [
-      "72 × 50 ft dock",
-      "20 ft clearance",
-      "1983 opening date estimated"
-    ]
-  },
-  {
-    "id": "edwards-4840",
-    "title": "Integration facility",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "075f84eaa1ada8ce",
-    "blurb": "The Integrated Test Facility has six bays. The first three have doors spanning the full 225-foot width of each bay.",
-    "specs": [
-      "Opened 24 October 1992",
-      "50 ft high doors on bays 1–3",
-      "Later named for Walter C. Williams"
-    ]
-  },
-  {
-    "id": "edwards-mdd",
-    "title": "Mate-Demate Device",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "7f281156f99606ac",
-    "blurb": "The gantry lifted the orbiter high enough for its Boeing 747 carrier to roll underneath. It could also lift a returning orbiter off the aircraft.",
-    "specs": [
-      "Mate-Demate Device",
-      "100 ft high",
-      "70 ft overhang"
-    ]
-  },
-  {
-    "id": "edwards-shuttle-hangar",
-    "title": "Shuttle hangar",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "398e4b767468343c",
-    "blurb": "Building 4833 sheltered the orbiter at Edwards. The NASA lettering on its front gave way to the round insignia in the 1990s.",
-    "specs": [
-      "140 × 170 ft bay",
-      "Nominal 80 ft height",
-      "Sign change date estimated"
-    ]
-  },
-  {
-    "id": "edwards-tower",
-    "title": "Control tower",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "f890288e2de49ab8",
-    "blurb": "A concrete tower took over from the red and white tower in April 1987. A photograph taken eleven days later shows both structures still standing.",
-    "specs": [
-      "First tower in service from 1956",
-      "Handover 20 April 1987"
-    ]
-  },
-  {
-    "id": "edwards-base-ops",
-    "title": "Base operations",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "275d32d9e14ca806",
-    "blurb": "This fictional 1950s operations building brings flight planning, weather and briefing rooms together near the main flight line. The plotting area is upstairs.",
-    "specs": [
-      "Sandbox reconstruction",
-      "Two exterior exits"
-    ]
-  },
-  {
-    "id": "edwards-hangar-1600",
-    "title": "Hangar 1600",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "16e274ed861ecdab",
-    "blurb": "Low workshops wrap around the high central hall. A 2018 laser survey gives the height of the ridge above the main floor.",
-    "specs": [
-      "Approximate 95 × 191 m high hall",
-      "32.5 m roof peak"
-    ]
-  },
-  {
-    "id": "edwards-west-hangars",
-    "title": "West hangars",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "6fb5629bae451189",
-    "blurb": "A narrow strip along the crown breaks up each arched roof. The reconstruction traces the roof profile from laser survey data and the footprint from aerial views.",
-    "specs": [
-      "Estimated 96 × 80 m footprint",
-      "Approximate 27 m crown height"
-    ]
-  },
-  {
-    "id": "edwards-main-gate",
-    "title": "Main gate",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "0d8b2ddc8345246a",
-    "blurb": "The base took the Edwards name in December 1949. The two-lane checkpoint is an imagined entrance for the sandbox.",
-    "specs": [
-      "Two traffic lanes",
-      "Reconstructed guard booth"
-    ]
-  },
-  {
-    "id": "edwards-south",
-    "title": "South Base flight line",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "0de371663d864a7d",
-    "blurb": "Wooden hangars lined the old Muroc ramp before the main base opened. The NACA used one of them until its move across the field in 1954.",
-    "specs": [
-      "Two 1944 hangars represented",
-      "NACA tenancy from April 1948"
-    ]
-  },
-  {
-    "id": "edwards-pit",
-    "title": "X-1 loading pit",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "2eecc29e0f1a2755",
-    "blurb": "Crews rolled the X-1 down the north ramp so its B-29 carrier could straddle the rocket plane. The bomber carried the hoist.",
-    "specs": [
-      "46 × 30 ft pit",
-      "61 in deep",
-      "South Base"
-    ]
-  },
-  {
-    "id": "edwards-rose",
-    "title": "Compass rose",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "bf031c5af15097a7",
-    "blurb": "The giant compass rose stands out against the dry lakebed. Its estimated radius comes from a 1973 map of Rogers Lake.",
-    "specs": [
-      "Approximate 610 m radius",
-      "USGS map reconstruction"
-    ]
-  },
-  {
-    "id": "edwards-04",
-    "title": "Runway 04",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "16eca445e3f8fdf7",
-    "blurb": "An F-100 landed for the dedication of the main runway in 1954. This end looks northeast towards Rogers Dry Lake.",
-    "specs": [
-      "12 October 1954",
-      "15,024 × 300 ft",
-      "04R from 2008"
-    ]
-  },
-  {
-    "id": "edwards-22",
-    "title": "Runway 22",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "a598db7759c032ac",
-    "blurb": "The southwest approach direction shares the main pavement with Runway 04. A parallel strip opened in 2008 while the original runway underwent rebuilding.",
-    "specs": [
-      "15,024 ft between thresholds",
-      "300 ft wide",
-      "22L from 2008"
-    ]
-  },
-  {
-    "id": "edwards-06",
-    "title": "South Base runway 06",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "3f7bb295ceaef042",
-    "blurb": "Muroc had a concrete runway for year-round operations by November 1943. This end faces northeast along the South Base flight line.",
-    "specs": [
-      "Runway 06/24",
-      "2,479 m modeled length",
-      "91.4 m modeled width"
-    ]
-  },
-  {
-    "id": "edwards-24",
-    "title": "South Base runway 24",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "f3e1760f0f3a2ae4",
-    "blurb": "Looking southwest from this threshold gives the reverse view down Muroc’s original concrete strip. The modeled pavement follows the visible slab ends in aerial photographs.",
-    "specs": [
-      "South Base",
-      "2,479 m modeled length",
-      "About 41 m beyond the assumed length"
-    ]
-  },
-  {
-    "id": "edwards-lake-23",
-    "title": "Lakebed runway 23",
-    "detail": "Edwards AFB",
-    "group": "facilities",
-    "year": "",
-    "revision": "97bbe852384b8d74",
-    "blurb": "Columbia finished the first Shuttle flight on this strip across Rogers Dry Lake. Painted lines define the runway on the clay.",
-    "specs": [
-      "STS-1 landing",
-      "14 April 1981",
-      "300 ft wide"
-    ]
-  },
-  {
-    "id": "edwards-muroc-gate",
-    "title": "Muroc gate",
-    "detail": "Edwards AFB / 1943-11-08",
-    "group": "facilities",
-    "year": "",
-    "revision": "d6bff5dac199ed82",
-    "blurb": "The name on the wooden booth places this entrance in the Army airfield years. The layout is an interpretation of a 1947 checkpoint.",
-    "specs": [
-      "Muroc Army Air Field",
-      "Illustrative guard station"
-    ]
-  },
-  {
-    "id": "slf-lacb",
-    "title": "Landing Aids Control Building",
-    "detail": "Cape Canaveral / 1981-04-12",
-    "group": "facilities",
-    "year": "",
-    "revision": "046c4bd4c8e7adeb",
-    "blurb": "The operations and planning rooms share a service counter. The cable room has its own entrance outside on the south wall.",
-    "specs": [
-      "Building J6-2313",
-      "80 × 58 ft foundation",
-      "April 2010 survey"
-    ]
-  },
-  {
-    "id": "slf-tower",
-    "title": "Shuttle Landing Facility control tower",
-    "detail": "Cape Canaveral / 2004-12-31",
-    "group": "facilities",
-    "year": "",
-    "revision": "b21c9a206d443a6d",
-    "blurb": "The newer Kennedy tower rose east of midfield. During construction in 2003, the old lattice tower still stood beside its replacement.",
-    "specs": [
-      "Shuttle Landing Facility",
-      "2003–04 replacement",
-      "Raked cab windows"
-    ]
-  },
-  {
-    "id": "apron",
-    "title": "Skid Strip aircraft apron",
-    "detail": "Cape Canaveral / 1969-07-16",
-    "group": "facilities",
-    "year": "",
-    "revision": "ef7ac0fd39450872",
-    "blurb": "A short taxiway connects the Skid Strip to the parking apron. The reconstruction uses a later aerial photograph to place the apron beside the runway.",
-    "specs": [
-      "Estimated 180 × 110 m apron",
-      "Estimated 28 m taxiway width"
     ]
   }
 ]
