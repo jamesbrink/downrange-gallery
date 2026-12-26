@@ -2077,7 +2077,7 @@
     "detail": "MERCURY / LAUNCH PAD",
     "group": "facilities",
     "year": "",
-    "revision": "4ece7b6205aa7462",
+    "revision": "a4d451bc6aa693bb",
     "blurb": "The gantry gave Alan Shepard access to Freedom 7. It rolled clear before the Redstone lifted off, leaving two slender masts beside the rocket.",
     "specs": [
       "5 May 1961",
@@ -2091,7 +2091,7 @@
     "detail": "GANTRY / LAUNCHER",
     "group": "facilities",
     "year": "",
-    "revision": "3f5ed99fa8733e89",
+    "revision": "41b74a961979b38b",
     "blurb": "A square top distinguishes the gantry at the other end of the LC-5 rails. Army Redstones were still flying from here during Shepard’s preparations.",
     "specs": [
       "About 520 ft from LC-5",
@@ -2105,7 +2105,7 @@
     "detail": "SHARED BLOCKHOUSE",
     "group": "facilities",
     "year": "",
-    "revision": "b3922e0592c78add",
+    "revision": "f92affe4bb79199b",
     "blurb": "Each half of the arrowhead faces a different pad. A covered passage links the firing rooms to the ready rooms and kitchen.",
     "specs": [
       "Built in 1955",
@@ -2133,7 +2133,7 @@
     "detail": "GEMINI / ERECTOR & STAND",
     "group": "facilities",
     "year": "",
-    "revision": "dd4cdcbb412ee3f0",
+    "revision": "16b620841fafcc43",
     "blurb": "The Gemini crew entered the spacecraft with the erector upright. Its floors folded clear so the whole structure could tip back beside the Titan II.",
     "specs": [
       "Gemini 3 configuration",
@@ -2176,7 +2176,7 @@
     "detail": "THOR / LAUNCHER AND SERVICE TOWER",
     "group": "facilities",
     "year": "1961",
-    "revision": "1f8b1607286813a6",
+    "revision": "8f96b2defaf17f11",
     "blurb": "Thor-Delta used Pad A and Thor-Able-Star used Pad B. Each launcher projected out over its own flame deflector, with room to roll the tower west.",
     "specs": [
       "Two Thor pads",
@@ -2190,7 +2190,7 @@
     "detail": "POLARIS / PAD 25A SERVICE TOWER",
     "group": "facilities",
     "year": "1961",
-    "revision": "23bea1494f4982e8",
+    "revision": "967a41957b36f4b2",
     "blurb": "The Navy tested Polaris on a flat pad at 25A and from a ship motion simulator at 25B. By May 1961 the simulator was idle.",
     "specs": [
       "Pad A access tower",
@@ -2204,7 +2204,7 @@
     "detail": "JUPITER / NOBLE GANTRY",
     "group": "facilities",
     "year": "1961",
-    "revision": "efd07fbc13554682",
+    "revision": "282b2ca4d8dcede3",
     "blurb": "One Noble gantry served both Army pads along a common track. The same blockhouse gave each firing crew its own view of the launch.",
     "specs": [
       "Gantry built in 1957",
@@ -2218,7 +2218,7 @@
     "detail": "POLARIS / LAUNCH STAND AND BOOM",
     "group": "facilities",
     "year": "1961",
-    "revision": "fbdaa629b3266d31",
+    "revision": "b08f7612d79fa8a7",
     "blurb": "This Polaris stand leaves the missile exposed beside a boom. The enclosed tower familiar from later photographs is absent from the 1961 reconstruction.",
     "specs": [
       "Single Navy pad",
@@ -2232,7 +2232,7 @@
     "detail": "PERSHING / MOBILE SERVICE TOWER",
     "group": "facilities",
     "year": "1961",
-    "revision": "1aa18804ba1303fd",
+    "revision": "7281188f0ac43d90",
     "blurb": "The Army provided one mobile tower for two Pershing pads. Only 30A ever saw a launch.",
     "specs": [
       "Accepted February 1960",
