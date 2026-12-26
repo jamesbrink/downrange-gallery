@@ -282,10 +282,10 @@
   {
     "id": "f15a",
     "title": "McDonnell Douglas F-15A Eagle",
-    "detail": "71ST TFS / LANGLEY",
     "group": "aircraft",
+    "detail": "71ST TFS / LANGLEY",
     "year": "",
-    "revision": "ace9fee392d6ee54",
+    "revision": "9b827f4586746875",
     "blurb": "A single broad speed brake rises from the Eagle’s spine just behind the cockpit. This single-seat aircraft wears a reconstruction of the 71st Tactical Fighter Squadron’s Langley markings.",
     "specs": [
       "FF 76-0071, estimated markings",
@@ -697,6 +697,104 @@
       "12 August 1977",
       "Enterprise OV-101",
       "Tail cone fitted"
+    ]
+  },
+  {
+    "id": "a6a",
+    "title": "A-6A Intruder",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "0e67c86af44b7023",
+    "blurb": "The pilot and bombardier-navigator sat side by side under the Intruder’s broad canopy. This clean aircraft takes its markings from NH 503, photographed aboard USS Kitty Hawk in April 1966.",
+    "specs": [
+      "VA-85",
+      "BuNo 151783",
+      "Folding outer wings"
+    ]
+  },
+  {
+    "id": "pby5a",
+    "title": "PBY-5A Catalina",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "b05045da8f2174f8",
+    "blurb": "The Catalina’s floats swing up to form the wingtips in flight. Retractable wheels let this amphibian operate from a runway as well as open water.",
+    "specs": [
+      "Two radial engines",
+      "High parasol wing",
+      "Estimated Navy rescue fit"
+    ]
+  },
+  {
+    "id": "skycrane",
+    "title": "CH-54A Skycrane",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "7485f50464c445df",
+    "blurb": "A narrow spine links the Skycrane’s cockpit to its tail, leaving space below for a suspended load. A rear-facing operator can watch the load as the helicopter lowers it.",
+    "specs": [
+      "CH-54A",
+      "Six-blade main rotor",
+      "Estimated Army markings"
+    ]
+  },
+  {
+    "id": "huey",
+    "title": "Bell UH-1H Huey",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "400009f9abe36b20",
+    "blurb": "The Huey’s wide sliding doors open to a cabin between the pilots and the tail boom. The number 071 belongs to a fictional Army helicopter in the sandbox.",
+    "specs": [
+      "UH-1H",
+      "Two-blade main rotor",
+      "Skid landing gear"
+    ]
+  },
+  {
+    "id": "f4j",
+    "title": "F-4J Phantom II",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "3d10c62bde37121a",
+    "blurb": "The Phantom’s outer wing panels tilt up while its tailplanes slope down. This clean jet borrows the markings of VF-84’s AE 207 and other squadron aircraft photographed around 1970.",
+    "specs": [
+      "BuNo 155562 reference",
+      "Tandem seats",
+      "Two J79 engines"
+    ]
+  },
+  {
+    "id": "xb70",
+    "title": "XB-70 Valkyrie",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "68fa31467060962c",
+    "blurb": "The Valkyrie bends its outer wings down as it accelerates. From behind, all six exhausts line up beneath the delta wing between two vertical fins.",
+    "specs": [
+      "XB-70-1, 62-0001",
+      "Six YJ93 engines",
+      "Up to 65° tip droop"
+    ]
+  },
+  {
+    "id": "f86f",
+    "title": "F-86F Sabre",
+    "group": "aircraft",
+    "detail": "Sandbox flight line",
+    "year": "",
+    "revision": "92d4b3d31464d425",
+    "blurb": "Small fences on the swept wings help identify this Sabre’s short-span 6-3 wing. The nose intake sits between three recessed gun ports on each side.",
+    "specs": [
+      "F-86F-30-NA",
+      "Fixed leading edge",
+      "12th Fighter-Bomber Squadron"
     ]
   },
   {
