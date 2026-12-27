@@ -4,7 +4,6 @@ const types = {
   all: ['All', 'focus'],
   aircraft: ['Aircraft', 'fly'],
   spacecraft: ['Spacecraft', 'rocket'],
-  shuttle: ['Orbiters', 'orbit'],
   crew: ['Crew', 'crew'],
   ground: ['Ground vehicles', 'drive'],
   carrier: ['Ships', 'wings'],
@@ -13,17 +12,14 @@ const types = {
 const spotlightPicks = {
   all: ['sca905-alt1', 'kc135q', 'baikonur-site1', 'sts-1', 'prometheus', 'lot-laz695b'],
   aircraft: ['kc135q', 'sca905-alt1', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d'],
-  spacecraft: ['vostok-1', 'prometheus', 'gemini-viii', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
-  shuttle: ['sts-1', 'sts-26', 'sts-135', 'sts-6', 'sts-134', 'alt-1'],
+  spacecraft: ['vostok-1', 'prometheus', 'sts-135', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
   ground: ['lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
   facilities: ['baikonur-site1', 'baikonur-mik-interior', 'edwards-06', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
 };
-// Full-width game captures already have a sky and horizon.
-const landscapeFlights = new Set(['prometheus', 'vostok-1']);
 const portrait = item => item.group === 'crew' ||
-  (item.group === 'spacecraft' && !landscapeFlights.has(item.id));
+  (item.group === 'spacecraft' && !item.landscape);
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
@@ -561,6 +557,10 @@ function wire() {
 }
 
 fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => response.json()).then(rows => {
+  // Old catalogs can outlive a deployment in intermediary caches.
+  for (const item of rows) {
+    if (item.group === 'shuttle') Object.assign(item, {group: 'spacecraft', landscape: true});
+  }
   const picks = [
     'NASA 905 & Enterprise', 'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
     'Agena Target Vehicle', 'NASA Barge Pegasus', 'Boeing 747-100 SCA',
@@ -572,7 +572,7 @@ fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => respons
   catalog = [...first, ...rows.filter(r => !first.includes(r))];
   saved = new Set(rows.filter(i => saved.has(i.id)).map(i => i.id));
   const params = new URLSearchParams(location.search);
-  const requested = params.get('group');
+  const requested = params.get('group') === 'shuttle' ? 'spacecraft' : params.get('group');
   if (catalog.some(row => row.group === requested)) group = requested;
   get('query').value = params.get('q') || '';
   wire();

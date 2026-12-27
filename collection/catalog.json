@@ -3,7 +3,7 @@
     "id": "sts-1",
     "title": "Columbia",
     "detail": "ORBITER / STS-1",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "1981",
     "revision": "9557c0c731bc8e14",
     "blurb": "John Young and Bob Crippen took Columbia on the first orbital Shuttle flight. Three tape recorders in the payload bay captured engineering data.",
@@ -11,13 +11,14 @@
       "OV-102",
       "2 crew",
       "36 orbits"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "sts-6",
     "title": "Challenger",
     "detail": "ORBITER / STS-6",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "1983",
     "revision": "2656bddf2f985c42",
     "blurb": "Challenger’s debut included the first Shuttle spacewalk. Story Musgrave and Don Peterson tested their suits and tools in the open payload bay.",
@@ -25,13 +26,14 @@
       "OV-099",
       "4 crew",
       "4 April 1983"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "sts-26",
     "title": "Discovery",
     "detail": "ORBITER / STS-26",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "1988",
     "revision": "fe2c052f36cdb125",
     "blurb": "Discovery returned the Shuttle fleet to flight after the loss of Challenger. Its crew deployed a satellite to relay signals between orbiting spacecraft and Earth.",
@@ -39,13 +41,14 @@
       "OV-103",
       "5 crew",
       "29 September 1988"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "sts-134",
     "title": "Endeavour",
     "detail": "ORBITER / STS-134",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "2011",
     "revision": "393601d6b5cf5fa5",
     "blurb": "Endeavour delivered a particle detector to the International Space Station on its last trip to orbit. The Alpha Magnetic Spectrometer measures cosmic rays.",
@@ -53,13 +56,14 @@
       "OV-105",
       "6 crew",
       "16 May 2011"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "sts-135",
     "title": "Atlantis",
     "detail": "ORBITER / STS-135",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "2011",
     "revision": "78e6a63ea785c35b",
     "blurb": "Atlantis carried supplies to the International Space Station on the final Shuttle mission. The crew packed the emptied Raffaello module with cargo for the return trip.",
@@ -67,13 +71,14 @@
       "OV-104",
       "4 crew",
       "8 July 2011"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "alt-1",
     "title": "Enterprise",
     "detail": "ORBITER / ALT-1",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "1977",
     "revision": "1392a85312f541a8",
     "blurb": "Enterprise separated from its 747 carrier for the first free flight over Edwards. A streamlined tail cone reduced drag on the glide to Rogers Dry Lake.",
@@ -81,13 +86,14 @@
       "OV-101",
       "2 crew",
       "12 August 1977"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "alt-5",
     "title": "Enterprise",
     "detail": "ORBITER / ALT-5",
-    "group": "shuttle",
+    "group": "spacecraft",
     "year": "1977",
     "revision": "9d621fbd8963632b",
     "blurb": "The fifth free flight exposed Enterprise’s simulated engine bells to the airflow. Fred Haise and Gordon Fullerton landed on the concrete runway at Edwards.",
@@ -95,7 +101,8 @@
       "OV-101",
       "2 crew",
       "26 October 1977"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "lockheed-t-33a-shooting-star-90939",
@@ -3332,7 +3339,7 @@
     "detail": "USAF / Aerial refueling",
     "group": "aircraft",
     "year": "",
-    "revision": "c546925948cc81c3",
+    "revision": "9d692b331e64ca92",
     "blurb": "The Q carried JP-7 for the Blackbird. In the sandbox, fly the tanker, take the receiver’s controls or lie prone at the tail window and guide the boom into position.",
     "specs": [
       "Flying boom",
@@ -3346,7 +3353,7 @@
     "detail": "Baikonur / Sandbox",
     "group": "ground",
     "year": "",
-    "revision": "a7ab7a7a5f5790e7",
+    "revision": "91c1c480f70724ad",
     "blurb": "A GAZ-69 carried staff around the range. This open utility vehicle has a side-mounted spare and rear benches. Its parking spot near Site 1 is a sandbox choice.",
     "specs": [
       "Three forward gears",
@@ -3360,7 +3367,7 @@
     "detail": "Baikonur / Crew coach",
     "group": "ground",
     "year": "",
-    "revision": "b22a91265dbb4e7a",
+    "revision": "fb2ac77dfc7def38",
     "blurb": "A converted LAZ carried the cosmonauts to the pad. This sandbox reconstruction has a rear engine and a pair of chairs for suited passengers behind the driver.",
     "specs": [
       "Five forward gears",
@@ -3374,13 +3381,14 @@
     "detail": "Fictional / Sandbox",
     "group": "spacecraft",
     "year": "",
-    "revision": "59caf52aa4950dc7",
+    "revision": "9f77ab0ae70f2114",
     "blurb": "A fictional expedition ship at the Skid Strip. Walk up the forward ramp to the bridge and turn the four engine pods from vertical lift to forward flight.",
     "specs": [
       "Fictional spacecraft",
       "Sandbox only",
       "Cargo lift"
-    ]
+    ],
+    "landscape": true
   },
   {
     "id": "vostok-1",
@@ -3388,7 +3396,7 @@
     "detail": "Baikonur / Site 1",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "11d6fb53c9a9b407",
+    "revision": "987f32eca2ba974c",
     "blurb": "Yuri Gagarin left Site 1 on 12 April 1961 and became the first person to orbit Earth. Downrange follows his flight through ejection and a separate parachute descent.",
     "specs": [
       "12 April 1961",
