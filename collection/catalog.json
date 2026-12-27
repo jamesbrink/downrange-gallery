@@ -3376,6 +3376,20 @@
     ]
   },
   {
+    "id": "lot-corvette",
+    "title": "Chevrolet Corvette Stingray",
+    "detail": "L36 427 / M40 coupe",
+    "group": "ground",
+    "year": "1969",
+    "revision": "763e3e838891428d",
+    "blurb": "The 1969 Stingray hides four headlamps in the nose. Switch the lights on to raise them, or tip the hood forward for a view of the 427. This coupe joins the staff cars in the sandbox.",
+    "specs": [
+      "390 hp gross at 5,400 rpm",
+      "Three-speed Turbo Hydra-Matic",
+      "98 in wheelbase"
+    ]
+  },
+  {
     "id": "prometheus",
     "title": "USCSS Prometheus",
     "detail": "Fictional / Sandbox",
