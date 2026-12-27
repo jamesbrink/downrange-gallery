@@ -460,7 +460,7 @@
     "detail": "NASA / TOW AIRCRAFT",
     "group": "aircraft",
     "year": "1963",
-    "revision": "977d20f756f14dae",
+    "revision": "dc9716df4bded198",
     "blurb": "A Douglas Skytrain towed the M2-F1 into the air at Edwards. The model follows a photograph taken two weeks later, so the identity of the first tow plane remains uncertain.",
     "specs": [
       "Former R4D-5",
@@ -502,7 +502,7 @@
     "detail": "377SG / N1038V",
     "group": "aircraft",
     "year": "1965",
-    "revision": "3529cad1063c031f",
+    "revision": "5903cea478c5af33",
     "blurb": "The original Super Guppy first flew on 31 August 1965. The enlarged fin and three-bladed propellers match photographs taken at Lancaster soon afterwards.",
     "specs": [
       "377SG",
@@ -1902,7 +1902,7 @@
     "detail": "M2-F1 / TOW CAR",
     "group": "ground",
     "year": "1963",
-    "revision": "f7343ab233ecaa75",
+    "revision": "e965fd523d08ab19",
     "blurb": "NASA towed the M2-F1 lifting body across the dry lake at Edwards with a modified Pontiac. Milt Thompson raised its nose during an April trial.",
     "specs": [
       "1963 Catalina",
