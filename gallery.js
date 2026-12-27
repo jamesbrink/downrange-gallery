@@ -11,16 +11,19 @@ const types = {
   facilities: ['Facilities', 'tools']
 };
 const spotlightPicks = {
-  all: ['sca905-alt1', 'sts-1', 'ksc-tug', 'edwards-crash-truck', 'falcon-apollo-15-lunar-module', 'pegasus-barge'],
-  aircraft: ['sca905-alt1', 'sca905', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d'],
-  spacecraft: ['falcon-apollo-15-lunar-module', 'agena-gatv-5003', 'gemini-viii', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
+  all: ['sca905-alt1', 'kc135q', 'baikonur-site1', 'sts-1', 'prometheus', 'lot-laz695b'],
+  aircraft: ['kc135q', 'sca905-alt1', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d'],
+  spacecraft: ['vostok-1', 'prometheus', 'gemini-viii', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
   shuttle: ['sts-1', 'sts-26', 'sts-135', 'sts-6', 'sts-134', 'alt-1'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
-  ground: ['edwards-crash-truck', 'edwards-purge-truck', 'edwards-tow-tractor', 'engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
+  ground: ['lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
-  facilities: ['ksc-39a-1981', 'ksc-vab-1981', 'skid-hangar', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
+  facilities: ['baikonur-site1', 'baikonur-mik-interior', 'edwards-06', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
 };
-const portrait = item => item.group === 'spacecraft' || item.group === 'crew';
+// Full-width game captures already have a sky and horizon.
+const landscapeFlights = new Set(['prometheus', 'vostok-1']);
+const portrait = item => item.group === 'crew' ||
+  (item.group === 'spacecraft' && !landscapeFlights.has(item.id));
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
@@ -561,6 +564,7 @@ fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => respons
   const picks = [
     'NASA 905 & Enterprise', 'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
     'Agena Target Vehicle', 'NASA Barge Pegasus', 'Boeing 747-100 SCA',
+    'Boeing KC-135Q Stratotanker', 'Site 1, Pad 1', 'USCSS Prometheus',
     'Mercury Astronaut', 'LC-39A', 'Gemini VIII', 'Lockheed T-33A', 'Orbiter Purge Truck'
   ];
   const pick = name => rows.find(row => row.title === name);

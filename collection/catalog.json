@@ -2426,10 +2426,10 @@
   {
     "id": "edwards-dryden",
     "title": "NASA ramp",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "226b0f8ca8d223e9",
+    "revision": "794bf1fa96ad3226",
     "blurb": "The flight line outside NASA’s headquarters grew in stages. The reconstruction widens the west apron for Shuttle testing and adds the eastern extension in the 1990s.",
     "specs": [
       "Rogers Dry Lake",
@@ -2439,10 +2439,10 @@
   {
     "id": "edwards-dryden-front",
     "title": "NASA Building 4800",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "d5aa30e41f9d5171",
+    "revision": "7175665124dc29b6",
     "blurb": "The NACA moved here from South Base in 1954. Six years later the X-1E went on display in front of the headquarters.",
     "specs": [
       "Building 4800",
@@ -2453,10 +2453,10 @@
   {
     "id": "edwards-4801",
     "title": "NASA Hangar 4801",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "ca90b36da66daa64",
+    "revision": "c1cfb7a45e0cc557",
     "blurb": "One of two matching hangars flanked the original research station on this side. Its twin on the southwest side grew to more than three times the original depth.",
     "specs": [
       "Opened in 1954",
@@ -2467,10 +2467,10 @@
   {
     "id": "edwards-4802",
     "title": "NASA Hangar 4802",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "985bf2d3548be2e5",
+    "revision": "b4d8741dd168ba1f",
     "blurb": "The southwest hangar began as a twin of 4801. Maps from 1956 and 1973 bracket the extension that brought the bay to its present length.",
     "specs": [
       "152 × 351 ft clear bay",
@@ -2481,10 +2481,10 @@
   {
     "id": "edwards-4820",
     "title": "Flight Loads Laboratory",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "06cf31f3fde6ce27",
+    "revision": "2d8c510ce2f7b2b3",
     "blurb": "The Flight Loads Laboratory allows engineers to test full aircraft structures on the ground. A door stretching 136 feet across the front gives access to the hall.",
     "specs": [
       "Built in 1964",
@@ -2495,10 +2495,10 @@
   {
     "id": "edwards-4826",
     "title": "Building 4826",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "3162ada19fd46ca5",
+    "revision": "9177bdb58e80069f",
     "blurb": "NASA later renovated this research hangar for the X-59. The model keeps the plain front seen in the Shuttle years.",
     "specs": [
       "Built in 1968",
@@ -2508,10 +2508,10 @@
   {
     "id": "edwards-4823",
     "title": "Building 4823",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "7e23f3363686174e",
+    "revision": "4fcdea973ddf2712",
     "blurb": "An aircraft dock and its adjoining shops sit near the Flight Loads Laboratory. The building appears on the 1992 map but is absent from the 1973 sheet.",
     "specs": [
       "72 × 50 ft dock",
@@ -2522,10 +2522,10 @@
   {
     "id": "edwards-4840",
     "title": "Integration facility",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "5a90fe4220e4d780",
+    "revision": "2439ded8db62a85e",
     "blurb": "The Integrated Test Facility has six bays. The first three have doors spanning the full 225-foot width of each bay.",
     "specs": [
       "Opened 24 October 1992",
@@ -2536,10 +2536,10 @@
   {
     "id": "edwards-mdd",
     "title": "Mate-Demate Device",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "f13f8ea4abd708a8",
+    "revision": "faca1219d336974e",
     "blurb": "The gantry lifted the orbiter high enough for its Boeing 747 carrier to roll underneath. It could also lift a returning orbiter off the aircraft.",
     "specs": [
       "Mate-Demate Device",
@@ -2550,10 +2550,10 @@
   {
     "id": "edwards-shuttle-hangar",
     "title": "Shuttle hangar",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "e16223859d5302a9",
+    "revision": "63dac82832bdaf53",
     "blurb": "Building 4833 sheltered the orbiter at Edwards. The NASA lettering on its front gave way to the round insignia in the 1990s.",
     "specs": [
       "140 × 170 ft bay",
@@ -2564,10 +2564,10 @@
   {
     "id": "edwards-tower",
     "title": "Control tower",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "814324525a5df12c",
+    "revision": "3f6e5d0bc48c33c9",
     "blurb": "A concrete tower took over from the red and white tower in April 1987. A photograph taken eleven days later shows both structures still standing.",
     "specs": [
       "First tower in service from 1956",
@@ -2577,10 +2577,10 @@
   {
     "id": "edwards-base-ops",
     "title": "Base operations",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "4520cc359a76b06f",
+    "revision": "be26a9c3ca6eecbe",
     "blurb": "This fictional 1950s operations building brings flight planning, weather and briefing rooms together near the main flight line. The plotting area is upstairs.",
     "specs": [
       "Sandbox reconstruction",
@@ -2590,10 +2590,10 @@
   {
     "id": "edwards-hangar-1600",
     "title": "Hangar 1600",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "3a4c1b334facb74f",
+    "revision": "3a15a51e8186676e",
     "blurb": "Low workshops wrap around the high central hall. A 2018 laser survey gives the height of the ridge above the main floor.",
     "specs": [
       "Approximate 95 × 191 m high hall",
@@ -2603,10 +2603,10 @@
   {
     "id": "edwards-west-hangars",
     "title": "West hangars",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "4d4321088873e368",
+    "revision": "ce7b7992f59543d0",
     "blurb": "A narrow strip along the crown breaks up each arched roof. The reconstruction traces the roof profile from laser survey data and the footprint from aerial views.",
     "specs": [
       "Estimated 96 × 80 m footprint",
@@ -2616,10 +2616,10 @@
   {
     "id": "edwards-main-gate",
     "title": "Main gate",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "1dbf49f319d21965",
+    "revision": "42fd560f1c4f72cc",
     "blurb": "The base took the Edwards name in December 1949. The two-lane checkpoint is an imagined entrance for the sandbox.",
     "specs": [
       "Two traffic lanes",
@@ -2629,10 +2629,10 @@
   {
     "id": "edwards-south",
     "title": "South Base flight line",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "5641272f90621fc4",
+    "revision": "bfde3ad8a67f10a4",
     "blurb": "Wooden hangars lined the old Muroc ramp before the main base opened. The NACA used one of them until its move across the field in 1954.",
     "specs": [
       "Two 1944 hangars represented",
@@ -2642,10 +2642,10 @@
   {
     "id": "edwards-muroc-gate",
     "title": "Muroc gate",
-    "detail": "Edwards AFB / 1943-11-08",
+    "detail": "Edwards Air Force Base / 1943-11-08",
     "group": "facilities",
     "year": "",
-    "revision": "d6bff5dac199ed82",
+    "revision": "9734bfa315b68139",
     "blurb": "The name on the wooden booth places this entrance in the Army airfield years. The layout is an interpretation of a 1947 checkpoint.",
     "specs": [
       "Muroc Army Air Field",
@@ -2655,10 +2655,10 @@
   {
     "id": "edwards-pit",
     "title": "X-1 loading pit",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "282aa2ccf71cc61e",
+    "revision": "c1e5b5c8f346be69",
     "blurb": "Crews rolled the X-1 down the north ramp so its B-29 carrier could straddle the rocket plane. The bomber carried the hoist.",
     "specs": [
       "46 × 30 ft pit",
@@ -2669,10 +2669,10 @@
   {
     "id": "edwards-04",
     "title": "Runway 04",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "5f576487423975f8",
+    "revision": "8d80801e8ea7bee2",
     "blurb": "An F-100 landed for the dedication of the main runway in 1954. This end looks northeast towards Rogers Dry Lake.",
     "specs": [
       "12 October 1954",
@@ -2683,10 +2683,10 @@
   {
     "id": "edwards-22",
     "title": "Runway 22",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "8dced1c384bf6681",
+    "revision": "3bb275ad3c1860b3",
     "blurb": "The southwest approach direction shares the main pavement with Runway 04. A parallel strip opened in 2008 while the original runway underwent rebuilding.",
     "specs": [
       "15,024 ft between thresholds",
@@ -2697,10 +2697,10 @@
   {
     "id": "edwards-06",
     "title": "South Base runway 06",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "780f46ef55bb4d2b",
+    "revision": "7bd7c223866b45de",
     "blurb": "Muroc had a concrete runway for year-round operations by November 1943. This end faces northeast along the South Base flight line.",
     "specs": [
       "Runway 06/24",
@@ -2711,10 +2711,10 @@
   {
     "id": "edwards-24",
     "title": "South Base runway 24",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "92216ffb0f8d9f43",
+    "revision": "c2c67351ad4b8cf0",
     "blurb": "Looking southwest from this threshold gives the reverse view down Muroc’s original concrete strip. The modeled pavement follows the visible slab ends in aerial photographs.",
     "specs": [
       "South Base",
@@ -2725,10 +2725,10 @@
   {
     "id": "edwards-lake-23",
     "title": "Lakebed runway 23",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "be7c493d98f0c126",
+    "revision": "a7fd0dc30aa457a4",
     "blurb": "Columbia finished the first Shuttle flight on this strip across Rogers Dry Lake. Painted lines define the runway on the clay.",
     "specs": [
       "STS-1 landing",
@@ -2739,10 +2739,10 @@
   {
     "id": "edwards-rose",
     "title": "Compass rose",
-    "detail": "Edwards AFB",
+    "detail": "Edwards Air Force Base",
     "group": "facilities",
     "year": "",
-    "revision": "355939a38fee39f2",
+    "revision": "5b5ccdfb4e412f51",
     "blurb": "The giant compass rose stands out against the dry lakebed. Its estimated radius comes from a 1973 map of Rogers Lake.",
     "specs": [
       "Approximate 610 m radius",
@@ -3012,6 +3012,388 @@
       "Building 1385",
       "Mercury control floor",
       "Reconstructed operator stations"
+    ]
+  },
+  {
+    "id": "baikonur-05",
+    "title": "Krainy runway 05",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "c4a81d034f03d27d",
+    "blurb": "The southwestern approach to Krainy follows a strip resurfaced with reddish aggregate in the 1980s.",
+    "specs": [
+      "Krainy",
+      "3,100 × 54 m"
+    ]
+  },
+  {
+    "id": "baikonur-06",
+    "title": "Yubileiny runway 06",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "bd5f900e6ea63299",
+    "blurb": "A broad concrete strip runs northeast toward the far threshold. The unpaved overrun extends another 400 metres beyond the concrete.",
+    "specs": [
+      "Yubileiny",
+      "4,500 × 84 m"
+    ]
+  },
+  {
+    "id": "baikonur-110-right",
+    "title": "Site 110, right pad",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "ef853f757ea97e72",
+    "blurb": "The second table shares the three-channel design of its neighbour. The sandbox retains the earlier N1 service tower here.",
+    "specs": [
+      "Site 110",
+      "Mixed-era view"
+    ]
+  },
+  {
+    "id": "baikonur-23",
+    "title": "Krainy runway 23",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "c4cb189fd6d46697",
+    "blurb": "From the northeast, three taxiways connect the landing strip to the parallel taxiway and the terminal apron.",
+    "specs": [
+      "Krainy",
+      "3,100 × 54 m"
+    ]
+  },
+  {
+    "id": "baikonur-24",
+    "title": "Yubileiny runway 24",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "273ca522d4d17e2c",
+    "blurb": "Looking southwest along the Buran landing strip, the shallow crown drains toward the shoulders on either side.",
+    "specs": [
+      "Yubileiny",
+      "4,500 × 84 m"
+    ]
+  },
+  {
+    "id": "baikonur-bunker",
+    "title": "Pad 1 command bunker",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "d57b6fd42ed563fd",
+    "blurb": "A low earth bank covers the launch command post. The control room is about eight metres below the steppe.",
+    "specs": [
+      "Site 1",
+      "60 steps down"
+    ]
+  },
+  {
+    "id": "baikonur-bunker-door",
+    "title": "Bunker blast door",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "4fc05775252ccb6b",
+    "blurb": "The heavy steel door opens into the covered entrance of the launch command bunker. The earth bank shields the stairway down to the control room.",
+    "specs": [
+      "Site 1",
+      "Bunker entrance"
+    ]
+  },
+  {
+    "id": "baikonur-energia-tower",
+    "title": "Energia access tower",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "1cce0fc4a5b82eba",
+    "blurb": "An access arm swings away from the fixed tower beside the launch table. The sandbox lets you operate it from the platform controls.",
+    "specs": [
+      "Site 110",
+      "Energia"
+    ]
+  },
+  {
+    "id": "baikonur-gate",
+    "title": "Main checkpoint",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "b0279c326e639bf7",
+    "blurb": "The road north leads from the settlement into the launch range. The checkpoint layout is a sandbox reconstruction.",
+    "specs": [
+      "Road access"
+    ]
+  },
+  {
+    "id": "baikonur-krainy",
+    "title": "Krainy terminal",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "64d198cc55752006",
+    "blurb": "The terminal stands beside the apron at the southern end of the range. Its interior layout is an estimate.",
+    "specs": [
+      "Krainy",
+      "Sandbox view"
+    ]
+  },
+  {
+    "id": "baikonur-krainy-hangar",
+    "title": "Krainy hangar",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "61b46e77792aab6f",
+    "blurb": "Open the hangar doors from the control box to reach the working bay and bridge crane.",
+    "specs": [
+      "Krainy",
+      "Aircraft maintenance"
+    ]
+  },
+  {
+    "id": "baikonur-lastochka",
+    "title": "Lastochka command post",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "9568e87d733ec258",
+    "blurb": "This small command post overlooks the original blacktop strip. The sandbox keeps it alongside the later airfields.",
+    "specs": [
+      "Site 15",
+      "Mixed-era view"
+    ]
+  },
+  {
+    "id": "baikonur-lastochka-05",
+    "title": "Lastochka runway, west end",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "18d0848afabc2345",
+    "blurb": "The first airstrip served the range before Krainy opened in 1964. Its blacktop ran just over a kilometre.",
+    "specs": [
+      "Lastochka",
+      "Site 15"
+    ]
+  },
+  {
+    "id": "baikonur-lastochka-23",
+    "title": "Lastochka runway, east end",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "03c79ada322979b8",
+    "blurb": "The eastern approach looks back toward the command post and the old airstrip. The field has no runway lamps.",
+    "specs": [
+      "Lastochka",
+      "Site 15"
+    ]
+  },
+  {
+    "id": "baikonur-mate",
+    "title": "Yubileiny transfer apron",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "ae94b732c7ecc709",
+    "blurb": "The hoist and access galleries let crews work above the back of a carrier aircraft. Try the powered controls in the sandbox.",
+    "specs": [
+      "Yubileiny",
+      "Orbiter transfer"
+    ]
+  },
+  {
+    "id": "baikonur-mik",
+    "title": "Site 2 assembly hall",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "a8ea4bdf30c38417",
+    "blurb": "Crews assembled the rocket horizontally and rolled it out by rail. The extension at the far end belongs to the 1970s.",
+    "specs": [
+      "Site 2",
+      "Rail access"
+    ]
+  },
+  {
+    "id": "baikonur-mik-interior",
+    "title": "Assembly floor",
+    "detail": "Baikonur / Site 2 reconstruction",
+    "group": "facilities",
+    "year": "1961",
+    "revision": "07ffe49163d275f5",
+    "blurb": "The tracks run beneath the overhead crane and out through the rail doors. The arrangement of the work platforms is an estimate based on later photographs.",
+    "specs": [
+      "Site 2",
+      "Reconstructed interior"
+    ]
+  },
+  {
+    "id": "baikonur-n1-tower",
+    "title": "N1 service tower",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "9c088993696198e0",
+    "blurb": "The sandbox preserves the N1 service tower on the right pad alongside hardware from the later Energia programme.",
+    "specs": [
+      "Site 110",
+      "Mixed-era view"
+    ]
+  },
+  {
+    "id": "baikonur-site1",
+    "title": "Site 1, Pad 1",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "049022ef28686104",
+    "blurb": "An R-7 family launcher hangs over the flame trench from four supports. The two tracks at the back bring the rocket to the table on its side.",
+    "specs": [
+      "Site 1",
+      "42 m deep trench",
+      "Mixed-era view"
+    ]
+  },
+  {
+    "id": "baikonur-site110",
+    "title": "Site 110, left pad",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "6fc87504956a40de",
+    "blurb": "Three flame channels fan out beneath the left pad. In the sandbox the rotating tower and fixed access arm stand beside the opening.",
+    "specs": [
+      "Site 110",
+      "Energia"
+    ]
+  },
+  {
+    "id": "baikonur-site112",
+    "title": "Site 112 assembly hall",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "9cfe885e980cd59d",
+    "blurb": "Two great rail doors open into the assembly bays where the N1 took shape. The hall is shown before the roof collapse.",
+    "specs": [
+      "Site 112",
+      "Rail access"
+    ]
+  },
+  {
+    "id": "baikonur-site112a",
+    "title": "Site 112A fuelling hall",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "878e821b7e067175",
+    "blurb": "The high bay rises above the adjoining workshops. The interior is an interpretation of photographs taken long after construction.",
+    "specs": [
+      "Site 112A",
+      "Fuelling hall"
+    ]
+  },
+  {
+    "id": "baikonur-site254",
+    "title": "Site 254 orbiter hall",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "afdec71c1707082b",
+    "blurb": "The orbiter hall takes Buran through a gate about 41 metres wide. Inside, overhead cranes span the work floor.",
+    "specs": [
+      "Site 254",
+      "22 m gate height"
+    ]
+  },
+  {
+    "id": "baikonur-yubileiny",
+    "title": "Yubileiny control building",
+    "detail": "Baikonur Cosmodrome",
+    "group": "facilities",
+    "year": "",
+    "revision": "39b86de435700bde",
+    "blurb": "The raised control room looks across the apron at the landing complex built for Buran.",
+    "specs": [
+      "Site 251",
+      "Control building"
+    ]
+  },
+  {
+    "id": "kc135q",
+    "title": "Boeing KC-135Q Stratotanker",
+    "detail": "USAF / Aerial refueling",
+    "group": "aircraft",
+    "year": "",
+    "revision": "c546925948cc81c3",
+    "blurb": "The Q carried JP-7 for the Blackbird. In the sandbox, fly the tanker, take the receiver’s controls or lie prone at the tail window and guide the boom into position.",
+    "specs": [
+      "Flying boom",
+      "Optional drogue adapter",
+      "SR-71A rendezvous"
+    ]
+  },
+  {
+    "id": "lot-gaz69",
+    "title": "GAZ-69",
+    "detail": "Baikonur / Sandbox",
+    "group": "ground",
+    "year": "",
+    "revision": "a7ab7a7a5f5790e7",
+    "blurb": "A GAZ-69 carried staff around the range. This open utility vehicle has a side-mounted spare and rear benches. Its parking spot near Site 1 is a sandbox choice.",
+    "specs": [
+      "Three forward gears",
+      "Two operating seats",
+      "High range"
+    ]
+  },
+  {
+    "id": "lot-laz695b",
+    "title": "LAZ-695B",
+    "detail": "Baikonur / Crew coach",
+    "group": "ground",
+    "year": "",
+    "revision": "b22a91265dbb4e7a",
+    "blurb": "A converted LAZ carried the cosmonauts to the pad. This sandbox reconstruction has a rear engine and a pair of chairs for suited passengers behind the driver.",
+    "specs": [
+      "Five forward gears",
+      "4.19 m wheelbase",
+      "Estimated interior"
+    ]
+  },
+  {
+    "id": "prometheus",
+    "title": "USCSS Prometheus",
+    "detail": "Fictional / Sandbox",
+    "group": "spacecraft",
+    "year": "",
+    "revision": "59caf52aa4950dc7",
+    "blurb": "A fictional expedition ship at the Skid Strip. Walk up the forward ramp to the bridge and turn the four engine pods from vertical lift to forward flight.",
+    "specs": [
+      "Fictional spacecraft",
+      "Sandbox only",
+      "Cargo lift"
+    ]
+  },
+  {
+    "id": "vostok-1",
+    "title": "Vostok 1",
+    "detail": "Baikonur / Site 1",
+    "group": "spacecraft",
+    "year": "1961",
+    "revision": "11d6fb53c9a9b407",
+    "blurb": "Yuri Gagarin left Site 1 on 12 April 1961 and became the first person to orbit Earth. Downrange follows his flight through ejection and a separate parachute descent.",
+    "specs": [
+      "12 April 1961",
+      "Vostok-K",
+      "One orbit"
     ]
   }
 ]
