@@ -3407,14 +3407,14 @@
   {
     "id": "vostok-1",
     "title": "Vostok 1",
-    "detail": "Baikonur / Site 1",
+    "detail": "3KA / No. 3",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "987f32eca2ba974c",
-    "blurb": "Yuri Gagarin left Site 1 on 12 April 1961 and became the first person to orbit Earth. Downrange follows his flight through ejection and a separate parachute descent.",
+    "revision": "ad17c4c515d72d3b",
+    "blurb": "Yuri Gagarin orbited Earth inside the spherical descent module. The instrument section below carried the braking engine that brought him home.",
     "specs": [
       "12 April 1961",
-      "Vostok-K",
+      "Baikonur · Site 1",
       "One orbit"
     ]
   }
