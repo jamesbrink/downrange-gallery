@@ -810,7 +810,7 @@
     "detail": "MERCURY / MR-3",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "fb0b39cc2f65531f",
+    "revision": "56e83477e1d136dd",
     "blurb": "Alan Shepard became the first American in space aboard Freedom 7. The capsule’s two small portholes gave him a narrower view than later Mercury pilots enjoyed.",
     "specs": [
       "5 May 1961",
@@ -824,7 +824,7 @@
     "detail": "MERCURY / MR-4",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "155657d02d79aa1b",
+    "revision": "bef2a1021509f2a7",
     "blurb": "Gus Grissom had a new trapezoidal window directly in front of him. After splashdown the explosive hatch opened and Liberty Bell 7 sank.",
     "specs": [
       "21 July 1961",
@@ -838,7 +838,7 @@
     "detail": "MERCURY / MA-6",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "fd9e12d938ce9a7d",
+    "revision": "1d6113cbd42f3dba",
     "blurb": "A warning suggested that John Glenn’s heat shield might be loose. He kept the retrorocket pack strapped across it during reentry as a precaution.",
     "specs": [
       "20 February 1962",
@@ -852,7 +852,7 @@
     "detail": "MERCURY / MA-7",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "cb1f2d7598ced32d",
+    "revision": "3c33eaca6dd6c1a1",
     "blurb": "Scott Carpenter landed well beyond the planned recovery area. He climbed into a life raft to wait for the rescue helicopter.",
     "specs": [
       "24 May 1962",
@@ -866,7 +866,7 @@
     "detail": "MERCURY / MA-8",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "6ddda12105ba3ba8",
+    "revision": "1ea6dec70facee45",
     "blurb": "Wally Schirra conserved fuel by letting Sigma 7 drift with its thrusters off for long stretches. His flight doubled Mercury’s previous orbit count for a single mission.",
     "specs": [
       "3 October 1962",
@@ -880,13 +880,103 @@
     "detail": "MERCURY / MA-9",
     "group": "spacecraft",
     "year": "1963",
-    "revision": "968f81ce468b586f",
+    "revision": "f4fd3c537f333418",
     "blurb": "Gordon Cooper spent more than a day in the last crewed Mercury capsule. Electrical failures near the end of the flight forced him to control reentry manually.",
     "specs": [
       "15 May 1963",
       "Atlas booster",
       "22 orbits"
     ]
+  },
+  {
+    "id": "mercury-mr-3-cabin",
+    "title": "Freedom 7 Cabin",
+    "detail": "MERCURY / MR-3 / CUTAWAY",
+    "group": "spacecraft",
+    "year": "1961",
+    "revision": "07276a410f87f344",
+    "blurb": "Shepard lay back on a contoured couch with his knees bent beneath the panel. The cutaway exposes the wrist dial on his silver sleeve.",
+    "specs": [
+      "Alan Shepard",
+      "MR-3",
+      "Cabin cutaway"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "mercury-mr-4-cabin",
+    "title": "Liberty Bell 7 Cabin",
+    "detail": "MERCURY / MR-4 / CUTAWAY",
+    "group": "spacecraft",
+    "year": "1961",
+    "revision": "5f6a5a4154c9cfdd",
+    "blurb": "The cutaway reveals Grissom’s shoulder harness and the chest mirror. The panel sits just above his knees, with the hand controller beside the couch.",
+    "specs": [
+      "Gus Grissom",
+      "MR-4",
+      "Cabin cutaway"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "mercury-ma-6-cabin",
+    "title": "Friendship 7 Cabin",
+    "detail": "MERCURY / MA-6 / CUTAWAY",
+    "group": "spacecraft",
+    "year": "1962",
+    "revision": "5d8fbba570473738",
+    "blurb": "The cabin wall and window surround are cut away together to show John Glenn’s station. The couch supports the helmet just below the instrument panel.",
+    "specs": [
+      "John Glenn",
+      "MA-6",
+      "Cabin cutaway"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "mercury-ma-7-cabin",
+    "title": "Aurora 7 Cabin",
+    "detail": "MERCURY / MA-7 / CUTAWAY",
+    "group": "spacecraft",
+    "year": "1962",
+    "revision": "ed42c9ffb43b3815",
+    "blurb": "Scott Carpenter’s hands sit below the panel, close to the side consoles. This reconstruction shows his personal harness and omits the separate chest and knee restraints on the couch.",
+    "specs": [
+      "Scott Carpenter",
+      "MA-7",
+      "Cabin cutaway"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "mercury-ma-8-cabin",
+    "title": "Sigma 7 Cabin",
+    "detail": "MERCURY / MA-8 / CUTAWAY",
+    "group": "spacecraft",
+    "year": "1962",
+    "revision": "58a11e497ee658f6",
+    "blurb": "Compare the seated suit with the boarding view. The model leaves off the chest mirror here because it is hard to identify in photographs of Schirra entering the capsule.",
+    "specs": [
+      "Wally Schirra",
+      "MA-8",
+      "Cabin cutaway"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "mercury-ma-9-cabin",
+    "title": "Faith 7 Cabin",
+    "detail": "MERCURY / MA-9 / CUTAWAY",
+    "group": "spacecraft",
+    "year": "1963",
+    "revision": "2a2d756e033d85e5",
+    "blurb": "The cutaway shows how Gordon Cooper’s legs fit beneath the panel during the last Mercury flight. The folds at the knees and shoulders are estimates for the seated pose.",
+    "specs": [
+      "Gordon Cooper",
+      "MA-9",
+      "Cabin cutaway"
+    ],
+    "landscape": true
   },
   {
     "id": "gemini-iii-gt-3-molly-brown",
@@ -1072,16 +1162,86 @@
   },
   {
     "id": "crew-mercury-astronaut",
-    "title": "Mercury Astronaut",
-    "detail": "MARK IV PRESSURE SUIT",
+    "title": "Freedom 7 Suit",
+    "detail": "MERCURY / MR-3 / MARK IV",
     "group": "crew",
     "year": "1961",
-    "revision": "5340d6a1191aabe5",
-    "blurb": "Mercury astronauts flew in a silver pressure suit adapted from the Navy’s Mark IV. Locking rings joined the helmet and gloves to the suit.",
+    "revision": "a5ec512f47a74819",
+    "blurb": "Alan Shepard wore a silver pressure suit adapted from the Navy’s Mark IV. The seals at his wrists used zippers. Compare them with the rings on the Liberty Bell 7 suit.",
     "specs": [
-      "Mercury Mark IV",
-      "Male fit",
-      "Silver outer layer"
+      "Alan Shepard",
+      "MR-3",
+      "Mark IV pressure suit"
+    ]
+  },
+  {
+    "id": "crew-mercury-mr-4",
+    "title": "Liberty Bell 7 Suit",
+    "detail": "MERCURY / MR-4 / MARK IV",
+    "group": "crew",
+    "year": "1961",
+    "revision": "510d98baca1a2c07",
+    "blurb": "On Gus Grissom’s suit the gloves lock onto rings at the wrists. A small mirror hangs from the parachute harness high on the chest.",
+    "specs": [
+      "Gus Grissom",
+      "MR-4",
+      "Mark IV pressure suit"
+    ]
+  },
+  {
+    "id": "crew-mercury-ma-6",
+    "title": "Friendship 7 Suit",
+    "detail": "MERCURY / MA-6 / MARK IV",
+    "group": "crew",
+    "year": "1962",
+    "revision": "d73052c000c31adc",
+    "blurb": "Look for the pale bezel around the wrist gauge and the connector on the right thigh. The reconstruction borrows the shape of John Glenn’s chest mirror from the MR-4 suit.",
+    "specs": [
+      "John Glenn",
+      "MA-6",
+      "Mark IV pressure suit"
+    ]
+  },
+  {
+    "id": "crew-mercury-ma-7",
+    "title": "Aurora 7 Suit",
+    "detail": "MERCURY / MA-7 / MARK IV",
+    "group": "crew",
+    "year": "1962",
+    "revision": "5688fe9d0d2622e3",
+    "blurb": "Dark palms distinguish Scott Carpenter’s gloves. A rolled rubber dam sits below the helmet ring. The harness and chest mirror follow the Friendship 7 reconstruction.",
+    "specs": [
+      "Scott Carpenter",
+      "MA-7",
+      "Mark IV pressure suit"
+    ]
+  },
+  {
+    "id": "crew-mercury-ma-8",
+    "title": "Sigma 7 Suit",
+    "detail": "MERCURY / MA-8 / MARK IV",
+    "group": "crew",
+    "year": "1962",
+    "revision": "9eeeba3d7d98f7ec",
+    "blurb": "Wally Schirra’s boarding suit has a rolled neck dam and a pair of helmet microphones. The chest mirror is an estimate based on the earlier Friendship 7 suit.",
+    "specs": [
+      "Wally Schirra",
+      "MA-8",
+      "Mark IV pressure suit"
+    ]
+  },
+  {
+    "id": "crew-mercury-ma-9",
+    "title": "Faith 7 Suit",
+    "detail": "MERCURY / MA-9 / MARK IV",
+    "group": "crew",
+    "year": "1963",
+    "revision": "3ab1ec055bb543f9",
+    "blurb": "Gordon Cooper’s suit has a connector on the right thigh and two helmet microphones. The model retains the quick-release wrist rings used on earlier flights.",
+    "specs": [
+      "Gordon Cooper",
+      "MA-9",
+      "Mark IV pressure suit"
     ]
   },
   {
@@ -1216,12 +1376,40 @@
     "detail": "MERCURY / PAD CREW",
     "group": "crew",
     "year": "1961",
-    "revision": "5b76e11b496650e5",
-    "blurb": "The white cap and coveralls follow the technicians who helped Mercury pilots through the capsule hatch. Pen slots sit high on the chest within easy reach.",
+    "revision": "4be785d108d38a89",
+    "blurb": "The white cap and coveralls follow photographs of the Mercury pad crew. In the game, two technicians help the pilot through the hatch before securing it with a socket drive.",
     "specs": [
       "White room",
       "Gloves",
       "White coveralls"
+    ]
+  },
+  {
+    "id": "mercury-hatch-latch",
+    "title": "Hatch Latch Ratchet",
+    "detail": "MERCURY / MR-3 / ILLUSTRATIVE TOOL",
+    "group": "crew",
+    "year": "",
+    "revision": "9e39b846669f2337",
+    "blurb": "The short socket reaches the latch on Freedom 7. The game gives the technician a longer handle for a gloved grip. The tool and fastening sequence are illustrative.",
+    "specs": [
+      "White room",
+      "Freedom 7",
+      "Short socket drive"
+    ]
+  },
+  {
+    "id": "mercury-hatch-bolt",
+    "title": "Hatch Bolt Ratchet",
+    "detail": "MERCURY / MR-4 TO MA-9 / ILLUSTRATIVE TOOL",
+    "group": "crew",
+    "year": "",
+    "revision": "5b83dba2a07aa02e",
+    "blurb": "The extended socket leaves room for a gloved hand beside the hatch bolts. The tool is a reconstruction inspired by period ratchets. Its exact shape and use are estimates.",
+    "specs": [
+      "White room",
+      "Bolted hatch",
+      "Long socket drive"
     ]
   },
   {
