@@ -11,8 +11,8 @@
 <meta property="og:description" content="Explore the flight line, launch sites and recovery fleet of Downrange in a collection of studio renders and in-game views.">
 <meta property="og:image" content="https://jamesbrink.online/downrange-gallery/collection/sts-1.webp">
 <link rel="icon" href="mark.svg?v=3">
-<link rel="stylesheet" href="style.css?v=6">
-<script src="gallery.js?v=9" defer></script>
+<link rel="stylesheet" href="style.css?v=7">
+<script src="gallery.js?v=10" defer></script>
 </head>
 <body>
 <header>
@@ -52,9 +52,10 @@
 </div>
 </div>
 <div class="wrap catalog-body">
+<a class="all-sites mono" id="allSites" href="?group=facilities" hidden><svg aria-hidden="true"><use href="#left"/></svg>All locations</a>
 <div class="cataloghead">
 <div class="catalog-title-row">
-<h2 id="catalogtitle">All models</h2>
+<h2 id="catalogtitle" tabindex="-1">All models</h2>
 <span id="total" aria-live="polite" class="count-pill mono"></span>
 <button type="button" id="clearFilters" class="reset-chip" hidden>Show all</button>
 </div>
@@ -96,7 +97,7 @@
 <h2 id="storyTitle">From the Cape to orbit</h2>
 <p>Downrange is a spaceflight sandbox by urandom.io Studios. The collection follows the hardware of the space program from the Cape to orbit and back, including the aircraft, crews’ vehicles and recovery ships that made each flight possible.</p>
 <p>The gallery pairs studio renders of individual models with in-game views of facilities. Each view is framed separately, so apparent size varies. Some details are estimated, and the gallery includes work in progress.</p>
-<p>Select any category to filter the flight line, or tap a model to inspect it up close. Save favorites on this device or copy a link to a specific render. Swipe or use the arrow keys to browse. Press Escape to close.</p></dialog>
+<p>Select any category to filter the flight line, or tap a model to inspect it up close. Choose a location in Facilities to explore its views. Save favorites on this device or copy a link to a specific render. Swipe or use the arrow keys to browse. Press Escape to close.</p></dialog>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
 <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>

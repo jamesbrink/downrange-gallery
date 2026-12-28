@@ -18,6 +18,27 @@ const spotlightPicks = {
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
   facilities: ['baikonur-site1', 'baikonur-mik-interior', 'edwards-06', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
 };
+// Published facility records carry a stable site key. Keep existing bookmarks
+// usable while older versions of the catalog are still in browser caches.
+const sites = {
+  edwards: ['Edwards Air Force Base', 'California', 'edwards-town'],
+  cape: ['Cape Canaveral', 'Florida', 'lc-5-mercury-launch-pad'],
+  kennedy: ['Kennedy Space Center', 'Florida', 'ksc-39a-1969'],
+  baikonur: ['Baikonur Cosmodrome', 'Kazakhstan', 'baikonur-site1']
+};
+function siteOf(item) {
+  if (item.group !== 'facilities') return '';
+  if (Object.hasOwn(sites, item.site)) return item.site;
+  if (item.id.startsWith('edwards-')) return 'edwards';
+  if (item.id.startsWith('baikonur-')) return 'baikonur';
+  if (/^(ksc|slf)-/.test(item.id)) return 'kennedy';
+  if (/^(lc-|skid-|hangar-|apron$|engineering$|mercury-control$)/.test(item.id)) return 'cape';
+  return '';
+}
+const siteViews = key => catalog.filter(row => siteOf(row) === key);
+const viewCount = n => n + (n === 1 ? ' view' : ' views');
+let site = '';
+
 const portrait = item => item.group === 'crew' ||
   (item.group === 'spacecraft' && !item.landscape);
 const viewer = get('viewer');
@@ -104,11 +125,18 @@ function annotate(item) {
 
 function resolveFeatured() {
   const byId = id => catalog.find(item => item.id === id);
-  const key = savedOnly ? 'saved:' + group + ':' + saved.size : group;
+  const key = [group, site, savedOnly ? [...saved].join(',') : ''].join(':');
   if (key === featuredKey && featured.length) return;
   featuredKey = key;
 
   let pool = [];
+  if (site) {
+    const rows = siteViews(site);
+    const cover = byId(sites[site][2]);
+    pool = [cover, ...rows.filter(i => i !== cover)].filter(Boolean).slice(0, 6);
+  } else if (group === 'facilities' && !savedOnly) {
+    pool = Object.values(sites).map(([, , id]) => byId(id)).filter(Boolean);
+  }
   if (savedOnly) {
     pool = catalog.filter(item => saved.has(item.id) && (group === 'all' || item.group === group)).slice(0, 6);
   }
@@ -232,7 +260,7 @@ function card(item, showGroupBadge) {
   const h = document.createElement('h3');
   const info = document.createElement('p');
   h.textContent = item.title;
-  info.textContent = label(item);
+  info.textContent = site && label(item) === sites[site][0] ? (item.specs?.[0] || label(item)) : label(item);
   body.append(h, info);
   link.append(pic, body);
   const star = button('', '#bookmark', () => toggle(item));
@@ -241,6 +269,71 @@ function card(item, showGroupBadge) {
   savedState(star, item);
   article.append(link, star);
   return article;
+}
+
+function siteLink(key) {
+  const url = new URL(location.href);
+  url.searchParams.set('group', 'facilities');
+  if (key) url.searchParams.set('site', key);
+  else url.searchParams.delete('site');
+  url.searchParams.delete('q');
+  url.hash = '';
+  return url;
+}
+
+function visitSite(e, key) {
+  if (e.button || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+  e.preventDefault();
+  const previous = site;
+  history.pushState(null, '', siteLink(key));
+  readFilters();
+  filter({ animate: true });
+  const focus = get('site-' + previous) || get('catalogtitle');
+  focus.focus({ preventScroll: true });
+  get('groups').querySelector('[aria-pressed="true"]').scrollIntoView({ inline: 'nearest', block: 'nearest' });
+  scrollToCollection();
+}
+
+function siteCard(key, rows) {
+  const [name, region, cover] = sites[key];
+  const link = document.createElement('a');
+  link.id = 'site-' + key;
+  link.className = 'card site-card';
+  link.href = siteLink(key);
+  link.onclick = e => visitSite(e, key);
+  const pic = document.createElement('div');
+  pic.className = 'picture';
+  const img = new Image();
+  img.loading = 'lazy';
+  img.alt = '';
+  img.src = imagePath(rows.find(item => item.id === cover) || rows[0], true);
+  pic.append(img);
+  const body = document.createElement('div');
+  body.className = 'card-body';
+  const title = document.createElement('h3');
+  title.textContent = name;
+  const detail = document.createElement('p');
+  detail.textContent = region + ' · ' + viewCount(rows.length);
+  const arrow = svgIcon('#right');
+  arrow.setAttribute('aria-hidden', 'true');
+  body.append(title, detail, arrow);
+  link.append(pic, body);
+  const article = document.createElement('article');
+  article.append(link);
+  return article;
+}
+
+function siteGrid(keys) {
+  const list = document.createElement('section');
+  list.className = 'site-grid';
+  list.setAttribute('aria-label', 'Facilities by location');
+  if (group === 'all') {
+    const heading = document.createElement('h2');
+    heading.textContent = 'Facilities by location';
+    list.append(heading);
+  }
+  list.append(...keys.map(key => siteCard(key, siteViews(key))));
+  return list;
 }
 
 function updateGroupCounts() {
@@ -279,27 +372,34 @@ function scrollToCollection() {
 
 function matchesTokens(item, tokens) {
   if (!tokens.length) return true;
-  const haystack = (describe(item) + ' ' + types[item.group][0]).toLowerCase().replace(/-/g, '');
+  const place = sites[siteOf(item)]?.slice(0, 2).join(' ') || '';
+  const haystack = (describe(item) + ' ' + types[item.group][0] + ' ' + place).toLowerCase().replace(/-/g, '');
   return tokens.every(term => haystack.includes(term.replace(/-/g, '')));
 }
 
 function filter({ animate = false } = {}) {
   const query = get('query').value.trim();
   const url = new URL(location.href);
-  for (const [key, value] of [['q', query], ['group', group === 'all' ? '' : group]]) {
+  for (const [key, value] of [['q', query], ['group', group === 'all' ? '' : group], ['site', site]]) {
     if (value) url.searchParams.set(key, value);
     else url.searchParams.delete(key);
   }
   if (url.href !== location.href) history.replaceState(null, '', url);
   const tokens = query ? query.toLowerCase().split(/\s+/).filter(Boolean) : [];
   const baseForGroup = catalog.filter(item =>
-    (!savedOnly || saved.has(item.id)) && (group === 'all' || item.group === group)
+    (!savedOnly || saved.has(item.id)) && (group === 'all' || item.group === group) &&
+    (!site || siteOf(item) === site)
   );
-  visible = baseForGroup.filter(item => matchesTokens(item, tokens));
+  const grouped = !site && !savedOnly && !query && ['all', 'facilities'].includes(group);
+  const keys = grouped ? Object.keys(sites).filter(key => siteViews(key).length) : [];
+  visible = baseForGroup.filter(item => !(grouped && siteOf(item)) && matchesTokens(item, tokens));
+  get('allSites').hidden = !site;
+  get('allSites').href = siteLink('');
+  if (!viewer.open) document.title = pageTitle();
 
   const titleText = savedOnly
     ? (group === 'all' ? 'Saved models' : 'Saved · ' + types[group][0])
-    : groupTitle(group);
+    : site ? sites[site][0] : groupTitle(group);
   get('catalogtitle').textContent = titleText;
   get('favorites').setAttribute('aria-pressed', savedOnly);
   get('count').textContent = saved.size;
@@ -307,21 +407,24 @@ function filter({ animate = false } = {}) {
   get('query').placeholder = group === 'all' ? 'Search all models' : 'Search ' + types[group][0].toLowerCase();
 
   const hasFilter = savedOnly || group !== 'all' || Boolean(query);
-  get('clearFilters').hidden = !hasFilter;
-  get('total').textContent = query
-    ? visible.length + ' of ' + plural(baseForGroup.length)
-    : plural(visible.length);
+  get('clearFilters').hidden = !hasFilter || Boolean(site);
+  const count = group === 'facilities' ? viewCount : plural;
+  const tally = query ? visible.length + ' of ' + count(baseForGroup.length) : count(visible.length);
+  const locations = keys.length + (keys.length === 1 ? ' location' : ' locations');
+  get('total').textContent = !keys.length ? tally : group === 'facilities'
+    ? locations + ' · ' + viewCount(baseForGroup.length) : tally + ' · ' + locations;
 
   const showGroupBadge = group === 'all';
   const grid = get('grid');
   grid.replaceChildren(...visible.map(item => card(item, showGroupBadge)));
+  if (keys.length) grid.append(siteGrid(keys));
   if (animate) {
     grid.classList.remove('grid-refresh');
     void grid.offsetWidth;
     grid.classList.add('grid-refresh');
   }
 
-  const isEmpty = visible.length === 0;
+  const isEmpty = !keys.length && !visible.length;
   get('empty').hidden = !isEmpty;
   if (isEmpty) {
     const otherMatches = (group !== 'all' && query)
@@ -333,7 +436,7 @@ function filter({ animate = false } = {}) {
       msg.textContent = 'Use the bookmark icon on any model to save it on this device.';
       searchAllBtn.hidden = true;
     } else if (otherMatches > 0) {
-      msg.textContent = 'No matches in ' + types[group][0] + '. Found ' + plural(otherMatches) + ' across all categories.';
+      msg.textContent = 'No matches in ' + (site ? sites[site][0] : types[group][0]) + '. Found ' + plural(otherMatches) + ' across all categories.';
       searchAllBtn.hidden = false;
     } else {
       msg.textContent = 'No matching models.';
@@ -348,7 +451,8 @@ function filter({ animate = false } = {}) {
 }
 
 function selectGroup(key, triggerButton) {
-  const changed = group !== key;
+  const changed = group !== key || !!site;
+  site = '';
   group = key;
   filter({ animate: changed });
   if (triggerButton) {
@@ -367,13 +471,14 @@ function zoom(active, [x, y] = [.5, .5]) {
 
 function openPlate(item) {
   if (!viewer.open) {
-    sequence = visible.includes(item) ? visible.slice() : catalog;
+    const key = siteOf(item);
+    sequence = visible.includes(item) ? visible.slice() : key ? siteViews(key) : catalog;
     viewer.showModal();
   }
   current = item;
-  const scopeLabel = group === 'all' ? types[item.group][0] : types[group][0];
+  const scopeLabel = types[item.group][0];
   get('position').textContent = scopeLabel + ' · ' + fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length);
-  get('viewerGroup').textContent = types[item.group][0];
+  get('viewerGroup').textContent = sites[siteOf(item)]?.[0] || types[item.group][0];
   get('model').textContent = item.title;
   get('details').textContent = label(item);
   const notes = get('notes');
@@ -422,7 +527,22 @@ function closePlate() {
   viewer.close();
 }
 
+function pageTitle() {
+  return (site ? sites[site][0] + ' — ' : '') + 'Downrange — Model gallery';
+}
+
+function readFilters() {
+  const params = new URLSearchParams(location.search);
+  const requested = params.get('group') === 'shuttle' ? 'spacecraft' : params.get('group');
+  group = catalog.some(row => row.group === requested) ? requested : 'all';
+  const key = params.get('site');
+  site = group === 'facilities' && Object.hasOwn(sites, key) && siteViews(key).length ? key : '';
+  get('query').value = params.get('q') || '';
+  savedOnly = false;
+}
+
 function reset() {
+  site = '';
   group = 'all';
   get('query').value = '';
   filter({ animate: true });
@@ -505,6 +625,7 @@ function wire() {
     reset();
   };
   get('searchAll').onclick = () => {
+    site = '';
     group = 'all';
     filter({ animate: true });
   };
@@ -539,8 +660,16 @@ function wire() {
       (link || get('reset')).focus();
     }
     current = null;
-    document.title = 'Downrange — Model gallery';
+    document.title = pageTitle();
   };
+  get('allSites').onclick = e => visitSite(e, '');
+  window.addEventListener('popstate', () => {
+    const params = new URLSearchParams(location.search);
+    if ((params.get('site') || '') === site && (params.get('group') || 'all') === group &&
+        (params.get('q') || '') === get('query').value.trim()) return;
+    readFilters();
+    filter();
+  });
   window.addEventListener('hashchange', route);
   document.addEventListener('keydown', e => {
     if (e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
@@ -571,10 +700,7 @@ fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => respons
   const first = picks.map(pick).filter(Boolean);
   catalog = [...first, ...rows.filter(r => !first.includes(r))];
   saved = new Set(rows.filter(i => saved.has(i.id)).map(i => i.id));
-  const params = new URLSearchParams(location.search);
-  const requested = params.get('group') === 'shuttle' ? 'spacecraft' : params.get('group');
-  if (catalog.some(row => row.group === requested)) group = requested;
-  get('query').value = params.get('q') || '';
+  readFilters();
   wire();
   filter();
   route();

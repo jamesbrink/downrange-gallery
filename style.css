@@ -183,6 +183,25 @@ h1{font-size:clamp(50px,4.9vw,84px);letter-spacing:-.04em;line-height:.98;margin
 #groups button[aria-pressed=true] .pill-count{background:#ffc26926;color:var(--amber)}
 #groups button.empty-cat{opacity:.48}
 
+/* Locations share the thumbnail language of the model cards. */
+.site-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.site-grid h2{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24px;margin-top:16px;font-size:30px}
+.site-card .picture img{object-fit:cover}
+.site-card .card-body{position:relative;padding-right:36px}
+.site-card .card-body svg{position:absolute;right:12px;top:calc(50% - 10px);color:var(--blue)}
+.all-sites{display:inline-flex;gap:5px;align-items:center;font-size:12px;color:var(--blue);min-height:38px;margin-bottom:6px}
+.all-sites svg{width:17px;height:17px}
+.all-sites:hover{text-decoration:underline}
+#catalogtitle:focus{outline:none}
+@media(max-width:1050px){.site-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+  .site-grid{gap:12px}
+  .site-card .card-body{padding-right:21px}
+  .site-card .card-body svg{right:5px;width:15px}
+  .site-grid h2{font-size:24px}
+}
+@media(max-width:359px){.site-grid{grid-template-columns:1fr}}
+
 /* Catalog Header & Search */
 .catalog-body{padding-top:22px}
 .cataloghead{display:flex;align-items:center;justify-content:space-between;gap:14px 18px;margin-bottom:20px;flex-wrap:wrap}
