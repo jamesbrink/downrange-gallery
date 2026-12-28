@@ -3870,5 +3870,19 @@
       "Class II",
       "Four-wheel steering"
     ]
+  },
+  {
+    "id": "edwards-delivery-van",
+    "title": "Delivery Van",
+    "detail": "Ford E-250 / Edwards",
+    "group": "ground",
+    "year": "2014",
+    "revision": "db66a2b96cb07f07",
+    "blurb": "The regular-length cargo van has two seats up front. Paired doors give crews access to the load floor from the curb or from the rear.",
+    "specs": [
+      "Two seats",
+      "Swing-out cargo doors",
+      "Glazed rear doors"
+    ]
   }
 ]
