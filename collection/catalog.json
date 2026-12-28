@@ -278,7 +278,7 @@
     "detail": "VF-84 / AJ-201",
     "group": "aircraft",
     "year": "",
-    "revision": "8138d5f39fc1c559",
+    "revision": "352af032b67b27b3",
     "blurb": "The Tomcat sweeps its wings back to 68° in flight. On a crowded carrier deck, another seven degrees of sweep bring the span down to just over ten metres.",
     "specs": [
       "VF-84 AJ-201 composite",
@@ -292,7 +292,7 @@
     "detail": "71ST TFS / LANGLEY",
     "group": "aircraft",
     "year": "",
-    "revision": "9b827f4586746875",
+    "revision": "df26955c01e28853",
     "blurb": "A single broad speed brake rises from the Eagle’s spine just behind the cockpit. This single-seat aircraft wears a reconstruction of the 71st Tactical Fighter Squadron’s Langley markings.",
     "specs": [
       "FF 76-0071, estimated markings",
@@ -3771,6 +3771,104 @@
       "12 April 1961",
       "Baikonur · Site 1",
       "One orbit"
+    ]
+  },
+  {
+    "id": "f5f",
+    "title": "Northrop F-5F Tiger II",
+    "detail": "TWO-SEAT TRAINER / SANDBOX",
+    "group": "aircraft",
+    "year": "",
+    "revision": "7f3da2331ddadbbe",
+    "blurb": "The instructor sits behind the student under a separate canopy. This F-5F wears the plain grey delivery finish available for a runway start at Edwards.",
+    "specs": [
+      "Tandem seats",
+      "Twin engines",
+      "Sandbox"
+    ]
+  },
+  {
+    "id": "b52h",
+    "title": "Boeing B-52H Stratofortress",
+    "detail": "Edwards / 036",
+    "group": "aircraft",
+    "year": "",
+    "revision": "67c604666b723647",
+    "blurb": "Eight TF33 engines hang in pairs under the swept wings. Four twin-wheel trucks support the fuselage, with a small outrigger under each wing. The Edwards lineup is a sandbox arrangement.",
+    "specs": [
+      "Eight TF33 engines",
+      "Four main trucks",
+      "Wing outriggers"
+    ]
+  },
+  {
+    "id": "f16c",
+    "title": "F-16C Fighting Falcon",
+    "detail": "Edwards / 91-0383",
+    "group": "aircraft",
+    "year": "2024",
+    "revision": "5a81427d53d7ae60",
+    "blurb": "The skull on the tail identifies the 416th Flight Test Squadron. This single-seat Falcon wears the markings photographed in October 2024, here with empty rails and no external tank.",
+    "specs": [
+      "Block 50D",
+      "416th FLTS",
+      "Clean configuration"
+    ]
+  },
+  {
+    "id": "edwards-police",
+    "title": "Security Forces Patrol Truck",
+    "detail": "Ford F-150 XL / Edwards",
+    "group": "ground",
+    "year": "",
+    "revision": "66273116bca51f65",
+    "blurb": "The blue stripe rises behind the rear doors of this four-door patrol truck. A Massachusetts Air National Guard pickup supplied the reference for this Edwards sandbox vehicle.",
+    "specs": [
+      "SuperCrew",
+      "Roof light bar",
+      "Security Forces"
+    ]
+  },
+  {
+    "id": "edwards-follow-me",
+    "title": "Follow Me Truck",
+    "detail": "Ford F-150 XL / Edwards",
+    "group": "ground",
+    "year": "2017",
+    "revision": "1e08a9e9dd116c29",
+    "blurb": "Aircrews following the pickup see the guidance board above its short bed. The truck represents a Transient Alert assignment in the Edwards sandbox.",
+    "specs": [
+      "Flight line",
+      "Four seats",
+      "4×4"
+    ]
+  },
+  {
+    "id": "edwards-contractor",
+    "title": "Contractor Pickup",
+    "detail": "Ford F-150 XL / Edwards",
+    "group": "ground",
+    "year": "2017",
+    "revision": "2cd97c8252cdf884",
+    "blurb": "This short-bed pickup shares a four-door cab with the patrol and flight-line trucks. It serves as a civilian work truck in the Edwards sandbox.",
+    "specs": [
+      "SuperCrew",
+      "Short bed",
+      "Civilian"
+    ]
+  },
+  {
+    "id": "mb2",
+    "title": "MB-2 Aircraft Tug",
+    "detail": "NMC-Wollard / Edwards",
+    "group": "ground",
+    "year": "",
+    "revision": "a79b6cb284f4eadf",
+    "blurb": "The driver sits low ahead of the front axle. Steering both axles in opposite directions tightens a turn. Turning them together lets the tug crab sideways.",
+    "specs": [
+      "400MB2C2",
+      "Class II",
+      "Four-wheel steering"
     ]
   }
 ]

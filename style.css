@@ -277,36 +277,32 @@ article:hover{
 article:hover .picture img{transform:scale(1.03)}
 .portrait{background-size:100% 100%}
 .portrait img{width:auto;max-width:100%;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 6% 94%,transparent)}
+/* Keep controls and labels off the photographed model at every card width. */
+article:not(.site-card){container-type:inline-size}
 .card-badge{
-  position:absolute;
-  left:10px;
-  top:10px;
-  padding:4px 8px;
-  border-radius:4px;
-  background:rgba(8,18,29,.74);
-  backdrop-filter:blur(4px);
-  color:#edf3f8;
+  color:var(--blue);
   font-size:10px;
   letter-spacing:.09em;
-  pointer-events:none;
 }
 .star{
   position:absolute;
-  right:8px;
-  top:8px;
+  right:6px;
+  bottom:6px;
   width:38px;
   height:38px;
   border-radius:50%;
-  background:rgba(8,18,29,.52);
-  backdrop-filter:blur(4px);
-  color:#eef4f9;
+  background:transparent;
+  color:var(--steel);
   z-index:2;
+}
+@supports (width:1cqi){
+  .star{bottom:auto;top:calc(100cqi / 1.55 + 5px)}
 }
 .star svg{width:17px;height:17px}
 .star:hover{background:rgba(8,18,29,.84);color:var(--amber)}
 .star[aria-pressed=true]{background:var(--panel);color:var(--amber);box-shadow:0 0 0 1px #ffc26966}
 
-.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card-body{padding:12px 46px 14px 14px;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:5px;flex:1}
 .card h3{font-size:21px;color:var(--ink);text-wrap:balance}
 .card:hover h3{color:var(--blue)}
 .card p,.caption p{font:11.5px/1.45 Mono,monospace;letter-spacing:.025em}
@@ -473,10 +469,11 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   article{border-radius:8px}
   article:hover{transform:none}
-  .card-badge{left:6px;top:6px;padding:3px 6px;font-size:9px}
-  .star{right:5px;top:5px;width:34px;height:34px}
+  .card-badge{font-size:9px}
+  .star{right:2px;width:34px;height:34px}
+  @supports (width:1cqi){.star{top:calc(100cqi / 1.55 + 2px)}}
   .star svg{width:15px;height:15px}
-  .card-body{padding:9px 10px 11px;gap:3px}
+  .card-body{padding:9px 35px 11px 10px;gap:3px}
   .card h3{font-size:17px;line-height:1.12}
   .card p{font-size:10px;line-height:1.35}
 

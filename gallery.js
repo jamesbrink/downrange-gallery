@@ -249,13 +249,13 @@ function card(item, showGroupBadge) {
   if (portrait(item)) image.onload = () => backdrop(image);
   image.src = imagePath(item, true);
   pic.append(image);
+  const body = document.createElement('div');
   if (showGroupBadge) {
     const badge = document.createElement('span');
     badge.className = 'card-badge mono';
     badge.textContent = types[item.group][0];
-    pic.append(badge);
+    body.append(badge);
   }
-  const body = document.createElement('div');
   body.className = 'card-body';
   const h = document.createElement('h3');
   const info = document.createElement('p');
