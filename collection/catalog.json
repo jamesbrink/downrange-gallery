@@ -1385,34 +1385,6 @@
     ]
   },
   {
-    "id": "mercury-hatch-latch",
-    "title": "Hatch Latch Ratchet",
-    "detail": "MERCURY / MR-3 / ILLUSTRATIVE TOOL",
-    "group": "crew",
-    "year": "",
-    "revision": "9e39b846669f2337",
-    "blurb": "The short socket reaches the latch on Freedom 7. The game gives the technician a longer handle for a gloved grip. The tool and fastening sequence are illustrative.",
-    "specs": [
-      "White room",
-      "Freedom 7",
-      "Short socket drive"
-    ]
-  },
-  {
-    "id": "mercury-hatch-bolt",
-    "title": "Hatch Bolt Ratchet",
-    "detail": "MERCURY / MR-4 TO MA-9 / ILLUSTRATIVE TOOL",
-    "group": "crew",
-    "year": "",
-    "revision": "5b83dba2a07aa02e",
-    "blurb": "The extended socket leaves room for a gloved hand beside the hatch bolts. The tool is a reconstruction inspired by period ratchets. Its exact shape and use are estimates.",
-    "specs": [
-      "White room",
-      "Bolted hatch",
-      "Long socket drive"
-    ]
-  },
-  {
     "id": "crew-jet-pilot",
     "title": "USAF Jet Pilot",
     "detail": "K-2B SUIT / P-4B HELMET",
