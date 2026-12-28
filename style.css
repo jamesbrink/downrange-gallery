@@ -184,16 +184,21 @@ h1{font-size:clamp(50px,4.9vw,84px);letter-spacing:-.04em;line-height:.98;margin
 #groups button.empty-cat{opacity:.48}
 
 /* Locations share the thumbnail language of the model cards. */
-.site-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.site-grid{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+@media(min-width:1121px){
+  .site-grid:has(article:nth-of-type(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 .site-grid h2{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24px;margin-top:16px;font-size:30px}
 .site-card .picture img{object-fit:cover}
 .site-card .card-body{position:relative;padding-right:36px}
+.site-card p{margin-top:auto}
 .site-card .card-body svg{position:absolute;right:12px;top:calc(50% - 10px);color:var(--blue)}
 .all-sites{display:inline-flex;gap:5px;align-items:center;font-size:12px;color:var(--blue);min-height:38px;margin-bottom:6px}
 .all-sites svg{width:17px;height:17px}
 .all-sites:hover{text-decoration:underline}
 #catalogtitle:focus{outline:none}
-@media(max-width:1050px){.site-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1120px){.site-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.site-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){
   .site-grid{gap:12px}
   .site-card .card-body{padding-right:21px}
@@ -204,6 +209,7 @@ h1{font-size:clamp(50px,4.9vw,84px);letter-spacing:-.04em;line-height:.98;margin
 
 /* Catalog Header & Search */
 .catalog-body{padding-top:22px}
+#siteNote{margin:0 0 18px;color:var(--steel);font-size:15px}
 .cataloghead{display:flex;align-items:center;justify-content:space-between;gap:14px 18px;margin-bottom:20px;flex-wrap:wrap}
 .catalog-title-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .cataloghead h2{font-size:clamp(28px,2.7vw,42px);color:var(--ink)}
@@ -434,7 +440,7 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .copy{position:absolute;inset:64px 0 14px 0;max-width:none;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
   .eyebrow{font-size:10px;gap:6px;padding-right:52px}
   .eyebrow svg{width:14px;height:14px}
-  .headline{padding-right:116px}
+  .headline{padding-right:136px}
   h1,.long h1{margin:0 0 4px;font-size:clamp(26px,7vw,36px);line-height:1.02}
   .copy p{font-size:10.5px;letter-spacing:.04em;opacity:.92}
   .primary{position:absolute;right:0;top:-2px;padding:0;width:40px;height:40px;margin:0;border-radius:50%;gap:0;border-color:#fff7}

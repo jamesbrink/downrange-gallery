@@ -10,25 +10,29 @@ const types = {
   facilities: ['Facilities', 'tools']
 };
 const spotlightPicks = {
-  all: ['sca905-alt1', 'kc135q', 'baikonur-site1', 'sts-1', 'prometheus', 'lot-laz695b'],
-  aircraft: ['kc135q', 'sca905-alt1', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2', 'sh3d'],
+  all: ['sca905-alt1', 'uh1n', 'vandenberg-slc6', 'sts-1', 'prometheus', 'lot-crown-vic'],
+  aircraft: ['uh1n', 'kc135q', 'sca905-alt1', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2'],
   spacecraft: ['vostok-1', 'prometheus', 'sts-135', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
-  ground: ['lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'engine-1-usaf-750-series-pumper', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
+  ground: ['lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
   facilities: ['baikonur-site1', 'baikonur-mik-interior', 'edwards-06', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
 };
 // Published facility records carry a stable site key. Keep existing bookmarks
 // usable while older versions of the catalog are still in browser caches.
 const sites = {
+  vandenberg: ['Vandenberg Space Force Base', 'California', 'vandenberg-slc6'],
   edwards: ['Edwards Air Force Base', 'California', 'edwards-town'],
   cape: ['Cape Canaveral', 'Florida', 'lc-5-mercury-launch-pad'],
   kennedy: ['Kennedy Space Center', 'Florida', 'ksc-39a-1969'],
+  patrick: ['Patrick Air Force Base', 'Florida', 'patrick'],
   baikonur: ['Baikonur Cosmodrome', 'Kazakhstan', 'baikonur-site1']
 };
 function siteOf(item) {
   if (item.group !== 'facilities') return '';
   if (Object.hasOwn(sites, item.site)) return item.site;
+  if (item.id.startsWith('vandenberg-')) return 'vandenberg';
+  if (/^patrick(?:-|$)/.test(item.id)) return 'patrick';
   if (item.id.startsWith('edwards-')) return 'edwards';
   if (item.id.startsWith('baikonur-')) return 'baikonur';
   if (/^(ksc|slf)-/.test(item.id)) return 'kennedy';
@@ -196,7 +200,7 @@ function feature(index) {
   get('featureGroup').textContent = types[item.group][0];
   get('featureGroup').hidden = group !== 'all';
   document.querySelector('.eyebrow .sep').hidden = group !== 'all';
-  get('featureName').textContent = item.title;
+  get('featureName').textContent = item.id === 'vandenberg-slc6' ? 'Enterprise at SLC-6' : item.title;
   get('featureDetail').textContent = label(item);
   get('plate').textContent = fmt(slide + 1) + ' / ' + fmt(featured.length);
   [...get('dots').children].forEach((el, i) => el.setAttribute('aria-current', i === slide));
@@ -373,7 +377,8 @@ function scrollToCollection() {
 function matchesTokens(item, tokens) {
   if (!tokens.length) return true;
   const place = sites[siteOf(item)]?.slice(0, 2).join(' ') || '';
-  const haystack = (describe(item) + ' ' + types[item.group][0] + ' ' + place).toLowerCase().replace(/-/g, '');
+  const haystack = [describe(item), types[item.group][0], place, ...(item.specs || [])]
+    .join(' ').toLowerCase().replace(/-/g, '');
   return tokens.every(term => haystack.includes(term.replace(/-/g, '')));
 }
 
@@ -394,6 +399,7 @@ function filter({ animate = false } = {}) {
   const keys = grouped ? Object.keys(sites).filter(key => siteViews(key).length) : [];
   visible = baseForGroup.filter(item => !(grouped && siteOf(item)) && matchesTokens(item, tokens));
   get('allSites').hidden = !site;
+  get('siteNote').hidden = site !== 'vandenberg';
   get('allSites').href = siteLink('');
   if (!viewer.open) document.title = pageTitle();
 
@@ -691,7 +697,8 @@ fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => respons
     if (item.group === 'shuttle') Object.assign(item, {group: 'spacecraft', landscape: true});
   }
   const picks = [
-    'NASA 905 & Enterprise', 'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
+    'NASA 905 & Enterprise', 'Bell UH-1N Twin Huey', 'Ford LTD Crown Victoria',
+    'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
     'Agena Target Vehicle', 'NASA Barge Pegasus', 'Boeing 747-100 SCA',
     'Boeing KC-135Q Stratotanker', 'Site 1, Pad 1', 'USCSS Prometheus',
     'Mercury Astronaut', 'LC-39A', 'Gemini VIII', 'Lockheed T-33A', 'Orbiter Purge Truck'

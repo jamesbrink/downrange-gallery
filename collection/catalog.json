@@ -3884,5 +3884,243 @@
       "Swing-out cargo doors",
       "Glazed rear doors"
     ]
+  },
+  {
+    "id": "uh1n",
+    "title": "Bell UH-1N Twin Huey",
+    "detail": "Vandenberg / 69-6623",
+    "group": "aircraft",
+    "year": "2004",
+    "revision": "a11aaa91d0efeb51",
+    "blurb": "This Twin Huey was at Vandenberg in October 2004. The model pairs its tail number with three-tone camouflage seen on the 76th Helicopter Squadron’s ramp in 2007.",
+    "specs": [
+      "Tail code HV",
+      "14.63 m main rotor",
+      "Rescue hoist"
+    ]
+  },
+  {
+    "id": "lot-crown-vic",
+    "title": "Ford LTD Crown Victoria",
+    "detail": "Four-door sedan",
+    "group": "ground",
+    "year": "1985",
+    "revision": "a8c84d763023c5b7",
+    "blurb": "A vinyl half roof, wire wheel covers and whitewalls distinguish this civilian sedan. Its California plate and parking spots at Edwards and Vandenberg are fictional.",
+    "specs": [
+      "302 cu in V8",
+      "114.3 in wheelbase",
+      "Split front bench"
+    ]
+  },
+  {
+    "id": "vandenberg-slc6",
+    "title": "Space Launch Complex 6 (Point Arguello)",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "87704a524ce7e7f3",
+    "blurb": "Enterprise stood on the mount at Vandenberg for Shuttle fit checks in February 1985. The sandbox pairs the orbiter with the tank and boosters from Downrange’s STS-6 model.",
+    "specs": [
+      "Enterprise fit check",
+      "SLC-6",
+      "February 1985 configuration"
+    ]
+  },
+  {
+    "id": "vandenberg-airfield",
+    "title": "KVBG Main Apron",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "89555d592ff841de",
+    "blurb": "The main apron sits between Runway 12/30 and the airfield buildings. Downrange groups aircraft from different eras here so visitors can walk the flight line.",
+    "specs": [
+      "Mixed-era flight line",
+      "KVBG",
+      "Sandbox parking"
+    ]
+  },
+  {
+    "id": "vandenberg-tower",
+    "title": "KVBG Control Tower",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "b877b48d706d2aa5",
+    "blurb": "A catwalk surrounds the glass cab above the south end of the apron. The sandbox borrows the tower design from Patrick and adapts its exterior for Vandenberg.",
+    "specs": [
+      "South end of the apron",
+      "KVBG",
+      "Estimated design"
+    ]
+  },
+  {
+    "id": "vandenberg-hangar",
+    "title": "KVBG Hangar 1735",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "0f163f050e6749ce",
+    "blurb": "The narrow end of this long hangar faces the flight line. The model follows the mapped footprint, with an estimated roofline and twelve sliding door panels.",
+    "specs": [
+      "Main apron",
+      "85 × 48 m footprint",
+      "Estimated doors"
+    ]
+  },
+  {
+    "id": "vandenberg-ops",
+    "title": "KVBG Base Operations",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "220115b9b4097acc",
+    "blurb": "Base Operations faces the flight line from the north end of the apron. Downrange adapts the terminal layout from Patrick, with a flat roof and a diagram of the local runway.",
+    "specs": [
+      "Airfield terminal",
+      "KVBG",
+      "Sandbox placement"
+    ]
+  },
+  {
+    "id": "vandenberg-gate",
+    "title": "Vandenberg Main Gate",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "c3e9f528a8294796",
+    "blurb": "Drivers reach the Santa Maria entrance on California Boulevard. The booth, traffic island and two lanes form a fictional checkpoint for the sandbox.",
+    "specs": [
+      "Santa Maria Gate",
+      "California Boulevard",
+      "Estimated layout"
+    ]
+  },
+  {
+    "id": "vandenberg-slc2",
+    "title": "Space Launch Complex 2W",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "0c562eff91c77875",
+    "blurb": "The mobile service tower rolls away on rails, leaving a Delta II beside the blue umbilical tower. The pad combines details from several years of launch photographs.",
+    "specs": [
+      "Delta II 7920",
+      "SLC-2W",
+      "Mixed-era sandbox"
+    ]
+  },
+  {
+    "id": "vandenberg-slc3",
+    "title": "Space Launch Complex 3",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "96b6ca22cd7719cc",
+    "blurb": "This stop marks the location of SLC-3 on South Base. The sandbox shows the surrounding terrain and hardstand. The launch structures are still missing.",
+    "specs": [
+      "South Base terrain",
+      "SLC-3E",
+      "Site only"
+    ]
+  },
+  {
+    "id": "vandenberg-slc4",
+    "title": "Space Launch Complex 4E",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "a2dd951ea654f9f6",
+    "blurb": "A Falcon 9 stands on the eastern pad at Complex 4. Its erector rises north of the launch mount and the flame trench runs south.",
+    "specs": [
+      "Falcon 9",
+      "SLC-4E",
+      "Estimated pad layout"
+    ]
+  },
+  {
+    "id": "vandenberg-hif",
+    "title": "SLC-4E Integration Facility",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "cbba4b0a3da04b16",
+    "blurb": "This long hall opens toward the Falcon 9 pad. The model puts a bridge crane over the assembly floor and offices in a narrow annex alongside it.",
+    "specs": [
+      "Horizontal integration",
+      "SLC-4E",
+      "124 m model hall"
+    ]
+  },
+  {
+    "id": "vandenberg-lz4",
+    "title": "Landing Zone 4 (SLC-4W)",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "c0b42a7e5a040ab7",
+    "blurb": "An octagonal apron surrounds the circular landing target on the west side of Complex 4. The X follows an overhead photograph. The exhaust and tire marks are imagined.",
+    "specs": [
+      "Booster landing pad",
+      "LZ-4",
+      "86 m across the flats"
+    ]
+  },
+  {
+    "id": "vandenberg-arguello",
+    "title": "Point Arguello Coastline",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "458fc43efde74f23",
+    "blurb": "The Pacific meets the bluffs at the southern end of the range. Downrange uses elevation surveys for the coastline and estimates the shape of individual rocks and ledges.",
+    "specs": [
+      "Pacific coast",
+      "South Base",
+      "Point Arguello"
+    ]
+  },
+  {
+    "id": "vandenberg-12",
+    "title": "KVBG Runway 12",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "fa76248502aa22d0",
+    "blurb": "From the coastal end, the concrete runway climbs 130 feet toward the opposite threshold. The sandbox uses the full length of the strip prepared for the Shuttle.",
+    "specs": [
+      "Northwest approach",
+      "15,000 ft runway",
+      "238 ft threshold elevation"
+    ]
+  },
+  {
+    "id": "vandenberg-30",
+    "title": "KVBG Runway 30",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "739ffe62ccb8a4f5",
+    "blurb": "From the mesa, Runway 30 slopes down toward the coastal bluff. A paved overrun extends another 1,000 feet beyond each end of the runway.",
+    "specs": [
+      "Southeast approach",
+      "200 ft runway width",
+      "368 ft threshold elevation"
+    ]
   }
 ]
