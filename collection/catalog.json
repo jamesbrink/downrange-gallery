@@ -3877,7 +3877,7 @@
     "detail": "Four-door sedan",
     "group": "ground",
     "year": "1985",
-    "revision": "a8c84d763023c5b7",
+    "revision": "aee610371f5177ba",
     "blurb": "A vinyl half roof, wire wheel covers and whitewalls distinguish this civilian sedan. Its California plate and parking spots at Edwards and Vandenberg are fictional.",
     "specs": [
       "302 cu in V8",
@@ -4393,6 +4393,16 @@
     "year": "2019",
     "revision": "b1863eb24a36d1fb",
     "blurb": "The running light below the projector follows the bumper down to the carbon-fiber splitter. Two horizontal vanes divide the intake beside it.",
+    "specs": []
+  },
+  {
+    "id": "lot-crown-vic-trim",
+    "title": "Ford LTD Crown Victoria",
+    "detail": "Windshield and roof trim",
+    "group": "ground",
+    "year": "1985",
+    "revision": "6e9866d64f6fcfa9",
+    "blurb": "A narrow stainless molding follows the windshield around the front pillar. Above the doors, a wider band marks the front edge of the vinyl half roof.",
     "specs": []
   }
 ]
