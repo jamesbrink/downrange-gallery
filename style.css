@@ -315,6 +315,24 @@ article:not(.site-card){container-type:inline-size}
 .card p{color:var(--steel)}
 .caption p{color:var(--dim)}
 
+/* Showcase posters retain the full film frame at every card width. */
+.film-cover img{cursor:pointer}
+#grid.showcases{grid-template-columns:repeat(2,minmax(0,1fr))}
+.showcases .picture{aspect-ratio:1920/804;background:var(--navy)}
+.showcases .picture svg{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:54px;height:54px;padding:14px;border:1px solid #fff9;border-radius:50%;
+  background:#08121dbf;color:var(--paper);transition:background .18s,color .18s;
+}
+.showcases .card:is(:hover,:focus-visible) svg{background:var(--amber);color:var(--navy);border-color:var(--amber)}
+.showcases .card:focus-visible{outline-offset:-3px}
+.runtime{position:absolute;bottom:12px;right:12px;color:var(--paper);background:#08121ddb;border-radius:4px;padding:4px 7px;letter-spacing:.03em}
+.showcases .star{top:auto;bottom:12px;right:10px;width:42px;height:42px}
+.showcases .card-body{padding:15px 60px 16px 16px}
+.showcases .card h3{font-size:clamp(22px,2vw,30px)}
+.showcases .card p{font-size:12px}
+@media(max-width:650px){#grid.showcases{grid-template-columns:1fr}}
+
 /* Empty State */
 #empty{text-align:center;padding:56px 16px;color:var(--steel);background:var(--surface);border:1px solid var(--border);border-radius:12px}
 #emptyMsg{font-size:16px;color:var(--ink)}
@@ -346,6 +364,10 @@ body:has(dialog[open]){overflow:hidden}
 #viewer[open]{display:flex;flex-direction:column;max-height:96dvh}
 #viewer .toolbar,#viewer .caption{flex:none}
 #viewer #photo{min-height:0}
+#film{width:100%;aspect-ratio:1920/804;min-height:0;background:#000}
+#watch{margin-top:12px;min-height:42px;padding:0 14px;border-radius:999px;background:var(--amber);color:var(--navy);font-size:14px}
+#watch:hover{background:var(--paper)}
+#watch svg{width:16px;height:16px}
 .caption:has(#notes:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:24px}
 #notes{overflow:auto;max-height:20dvh;overscroll-behavior:contain;overflow-wrap:anywhere}
 #notes p{font:15px/1.45 Human,system-ui,sans-serif;letter-spacing:normal;color:var(--paper);margin:0;max-width:76ch}
@@ -493,7 +515,14 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .caption h2{font-size:22px}
   .caption p,#position{font-size:10.5px}
   #photo,#photo.vertical,#photo.zoomed{flex:1;height:auto;min-height:0}
+  #film{flex:1}
+  #watch{font-size:13px;gap:5px;padding:0 10px}
   footer{font-size:13.5px}
+}
+@media(max-height:500px) and (min-width:600px){
+  #viewer:has(#watch:not([hidden])) .caption-meta{display:grid;grid-template-columns:1fr auto;column-gap:12px}
+  #watch{grid-row:1/4;grid-column:2;align-self:center;margin:0;white-space:nowrap}
+  #viewer:has(#watch:not([hidden])) .caption:has(#notes:not([hidden])){grid-template-columns:minmax(320px,1fr) minmax(0,1fr) auto}
 }
 @media(max-width:340px){
   #grid{grid-template-columns:1fr}

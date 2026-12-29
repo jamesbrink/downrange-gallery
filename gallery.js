@@ -2,6 +2,7 @@
 const get = id => document.getElementById(id);
 const types = {
   all: ['All', 'focus'],
+  showcases: ['Showcases', 'play'],
   aircraft: ['Aircraft', 'fly'],
   spacecraft: ['Spacecraft', 'rocket'],
   crew: ['Crew', 'crew'],
@@ -9,7 +10,19 @@ const types = {
   carrier: ['Ships', 'wings'],
   facilities: ['Facilities', 'tools']
 };
+// Showcase films are alternate views of existing models. Keep the generated
+// catalog and saved model IDs independent of the available films.
+const films = {
+  f4j: { file: 'f4j-open-canopies', duration: '0:24', caption: 'Open canopies' },
+  'lot-mustang': { file: 'mustang-blue', duration: '0:20', caption: 'Blue hardtop · 1966' }
+};
+const hasFilm = item => Object.hasOwn(films, item.id);
+const belongs = (item, key) => key === 'showcases' ? hasFilm(item) : key === 'all' || item.group === key;
+const poster = item => 'films/' + films[item.id].file + '.webp';
+const coverPath = item => group === 'showcases' ? poster(item) : imagePath(item, true);
+const filmCount = n => n + (n === 1 ? ' film' : ' films');
 const spotlightPicks = {
+  showcases: Object.keys(films),
   all: ['sca905-alt1', 'uh1n', 'vandenberg-slc6', 'sts-1', 'prometheus', 'lot-crown-vic'],
   aircraft: ['uh1n', 'kc135q', 'sca905-alt1', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2'],
   spacecraft: ['vostok-1', 'prometheus', 'sts-135', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
@@ -142,7 +155,7 @@ function resolveFeatured() {
     pool = Object.values(sites).map(([, , id]) => byId(id)).filter(Boolean);
   }
   if (savedOnly) {
-    pool = catalog.filter(item => saved.has(item.id) && (group === 'all' || item.group === group)).slice(0, 6);
+    pool = catalog.filter(item => saved.has(item.id) && belongs(item, group)).slice(0, 6);
   }
   if (!pool.length) {
     const ids = spotlightPicks[group] || spotlightPicks.all;
@@ -163,7 +176,7 @@ function renderDots() {
     const b = button('', null, () => feature(index));
     b.setAttribute('aria-label', 'Spotlight ' + item.title);
     const preview = new Image();
-    preview.src = imagePath(item, true);
+    preview.src = coverPath(item);
     preview.alt = '';
     b.title = item.title;
     b.append(preview);
@@ -178,7 +191,9 @@ function feature(index) {
   if (!featured.length) return;
   slide = (index + featured.length) % featured.length;
   const item = featured[slide];
+  const film = group === 'showcases' && films[item.id];
   const canvas = document.querySelector('.canvas');
+  canvas.classList.toggle('film-cover', !!film);
   canvas.classList.toggle('tall', portrait(item));
   document.querySelector('.copy').classList.toggle('long', item.title.length > 14);
   canvas.classList.toggle('wide', item.id !== 'sts-1' && !portrait(item));
@@ -187,21 +202,25 @@ function feature(index) {
     img.parentElement.style.aspectRatio = img.naturalWidth + '/' + img.naturalHeight;
     annotate(item);
   };
-  img.src = imagePath(item);
-  img.alt = describe(item);
+  img.src = film ? poster(item) : imagePath(item);
+  img.alt = film ? item.title + ' — ' + film.caption : describe(item);
   if (img.complete && img.naturalWidth) {
     img.parentElement.style.aspectRatio = img.naturalWidth + '/' + img.naturalHeight;
     annotate(item);
   }
-  document.querySelector('.eyebrow use').setAttribute('href', 'collection/objects.svg#' + types[item.group][1]);
+  document.querySelector('.eyebrow use').setAttribute('href', film ? '#play' : 'collection/objects.svg#' + types[item.group][1]);
   get('spotlightLabel').textContent = savedOnly && saved.size
     ? 'Saved spotlight'
-    : (group === 'all' ? 'Featured spotlight' : types[group][0] + ' spotlight');
+    : film ? 'Showcase film' : (group === 'all' ? 'Featured spotlight' : types[group][0] + ' spotlight');
   get('featureGroup').textContent = types[item.group][0];
   get('featureGroup').hidden = group !== 'all';
   document.querySelector('.eyebrow .sep').hidden = group !== 'all';
   get('featureName').textContent = item.id === 'vandenberg-slc6' ? 'Enterprise at SLC-6' : item.title;
-  get('featureDetail').textContent = label(item);
+  get('featureDetail').textContent = film ? film.caption + ' · ' + film.duration : label(item);
+  const action = film ? 'Watch showcase' : 'Inspect model';
+  get('open').setAttribute('aria-label', action);
+  get('open').querySelector('span').textContent = action;
+  get('open').querySelector('use').setAttribute('href', film ? '#play' : '#expand');
   get('plate').textContent = fmt(slide + 1) + ' / ' + fmt(featured.length);
   [...get('dots').children].forEach((el, i) => el.setAttribute('aria-current', i === slide));
 }
@@ -240,6 +259,7 @@ function toggle(item) {
 }
 
 function card(item, showGroupBadge) {
+  const film = group === 'showcases' && films[item.id];
   const article = document.createElement('article');
   const link = document.createElement('a');
   link.href = '#' + item.id;
@@ -249,10 +269,22 @@ function card(item, showGroupBadge) {
   const image = new Image();
   image.loading = 'lazy';
   image.decoding = 'async';
-  image.alt = describe(item);
+  image.alt = film ? '' : describe(item);
   if (portrait(item)) image.onload = () => backdrop(image);
-  image.src = imagePath(item, true);
+  image.src = coverPath(item);
   pic.append(image);
+  if (film) {
+    link.setAttribute('aria-label', 'Watch ' + item.title + ' — ' + film.caption + ' (' + film.duration + ')');
+    link.onclick = e => {
+      if (e.button || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      e.preventDefault();
+      playShowcase(item);
+    };
+    const time = document.createElement('span');
+    time.className = 'runtime mono';
+    time.textContent = film.duration;
+    pic.append(svgIcon('#play'), time);
+  }
   const body = document.createElement('div');
   if (showGroupBadge) {
     const badge = document.createElement('span');
@@ -264,7 +296,7 @@ function card(item, showGroupBadge) {
   const h = document.createElement('h3');
   const info = document.createElement('p');
   h.textContent = item.title;
-  info.textContent = site && label(item) === sites[site][0] ? (item.specs?.[0] || label(item)) : label(item);
+  info.textContent = film ? film.caption : site && label(item) === sites[site][0] ? (item.specs?.[0] || label(item)) : label(item);
   body.append(h, info);
   link.append(pic, body);
   const star = button('', '#bookmark', () => toggle(item));
@@ -342,7 +374,7 @@ function siteGrid(keys) {
 
 function updateGroupCounts() {
   const base = savedOnly ? catalog.filter(item => saved.has(item.id)) : catalog;
-  const counts = { all: base.length };
+  const counts = { all: base.length, showcases: base.filter(hasFilm).length };
   for (const item of base) counts[item.group] = (counts[item.group] || 0) + 1;
   for (const b of get('groups').children) {
     const key = b.dataset.group;
@@ -377,7 +409,7 @@ function scrollToCollection() {
 function matchesTokens(item, tokens) {
   if (!tokens.length) return true;
   const place = sites[siteOf(item)]?.slice(0, 2).join(' ') || '';
-  const haystack = [describe(item), types[item.group][0], place, ...(item.specs || [])]
+  const haystack = [describe(item), types[item.group][0], place, films[item.id]?.caption, ...(item.specs || [])]
     .join(' ').toLowerCase().replace(/-/g, '');
   return tokens.every(term => haystack.includes(term.replace(/-/g, '')));
 }
@@ -392,7 +424,7 @@ function filter({ animate = false } = {}) {
   if (url.href !== location.href) history.replaceState(null, '', url);
   const tokens = query ? query.toLowerCase().split(/\s+/).filter(Boolean) : [];
   const baseForGroup = catalog.filter(item =>
-    (!savedOnly || saved.has(item.id)) && (group === 'all' || item.group === group) &&
+    (!savedOnly || saved.has(item.id)) && belongs(item, group) &&
     (!site || siteOf(item) === site)
   );
   const grouped = !site && !savedOnly && !query && ['all', 'facilities'].includes(group);
@@ -414,7 +446,7 @@ function filter({ animate = false } = {}) {
 
   const hasFilter = savedOnly || group !== 'all' || Boolean(query);
   get('clearFilters').hidden = !hasFilter || Boolean(site);
-  const count = group === 'facilities' ? viewCount : plural;
+  const count = group === 'showcases' ? filmCount : group === 'facilities' ? viewCount : plural;
   const tally = query ? visible.length + ' of ' + count(baseForGroup.length) : count(visible.length);
   const locations = keys.length + (keys.length === 1 ? ' location' : ' locations');
   get('total').textContent = !keys.length ? tally : group === 'facilities'
@@ -422,6 +454,7 @@ function filter({ animate = false } = {}) {
 
   const showGroupBadge = group === 'all';
   const grid = get('grid');
+  grid.classList.toggle('showcases', group === 'showcases');
   grid.replaceChildren(...visible.map(item => card(item, showGroupBadge)));
   if (keys.length) grid.append(siteGrid(keys));
   if (animate) {
@@ -445,7 +478,7 @@ function filter({ animate = false } = {}) {
       msg.textContent = 'No matches in ' + (site ? sites[site][0] : types[group][0]) + '. Found ' + plural(otherMatches) + ' across all categories.';
       searchAllBtn.hidden = false;
     } else {
-      msg.textContent = 'No matching models.';
+      msg.textContent = group === 'showcases' ? 'No matching films.' : 'No matching models.';
       searchAllBtn.hidden = true;
     }
   }
@@ -475,18 +508,69 @@ function zoom(active, [x, y] = [.5, .5]) {
   frame.scrollTo(frame.scrollWidth * x - frame.clientWidth / 2, frame.scrollHeight * y - frame.clientHeight / 2);
 }
 
-function openPlate(item) {
+function stopFilm() {
+  const video = get('film');
+  if (video.hidden) return;
+  video.pause();
+  video.hidden = true;
+  video.removeAttribute('src');
+  video.removeAttribute('poster');
+  video.load();
+}
+
+function playShowcase(item) {
+  // Stay in the click handler so mobile browsers can honor the play request.
+  history.pushState(null, '', '#' + item.id);
+  openPlate(item, true);
+  playFilm();
+}
+
+function playFilm() {
+  const video = get('film');
+  video.focus({ preventScroll: true });
+  // Leave native controls available when the browser requires another tap.
+  video.play().catch(() => {});
+}
+
+function switchView() {
+  const watch = get('film').hidden;
+  const suffix = watch === (group === 'showcases') ? '' : watch ? '/film' : '/still';
+  history.replaceState(null, '', '#' + current.id + suffix);
+  openPlate(current, watch);
+  if (watch) playFilm();
+}
+
+function openPlate(item, watch = group === 'showcases') {
+  stopFilm();
+  const film = watch && hasFilm(item) && films[item.id];
+  get('photo').hidden = get('zoom').hidden = !!film;
+  const toggleView = get('watch');
+  toggleView.hidden = !hasFilm(item);
+  if (!toggleView.hidden) {
+    toggleView.querySelector('use').setAttribute('href', film ? '#expand' : '#play');
+    toggleView.querySelector('span').textContent = film ? 'Inspect model' : 'Watch showcase · ' + films[item.id].duration;
+  }
+  if (film) {
+    const video = get('film');
+    video.poster = poster(item);
+    video.src = 'films/' + film.file + '.mp4';
+    video.hidden = false;
+  }
   if (!viewer.open) {
     const key = siteOf(item);
-    sequence = visible.includes(item) ? visible.slice() : key ? siteViews(key) : catalog;
+    // A spotlight can sit outside the current search. Keep its arrows within
+    // Showcases instead of stepping through unrelated models in the catalog.
+    sequence = visible.includes(item) ? visible.slice()
+      : group === 'showcases' && hasFilm(item) ? catalog.filter(hasFilm)
+      : key ? siteViews(key) : catalog;
     viewer.showModal();
   }
   current = item;
-  const scopeLabel = types[item.group][0];
+  const scopeLabel = group === 'showcases' && hasFilm(item) ? 'Showcases' : types[item.group][0];
   get('position').textContent = scopeLabel + ' · ' + fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length);
   get('viewerGroup').textContent = sites[siteOf(item)]?.[0] || types[item.group][0];
   get('model').textContent = item.title;
-  get('details').textContent = label(item);
+  get('details').textContent = film ? film.caption + ' · ' + film.duration : label(item);
   const notes = get('notes');
   get('blurb').textContent = item.blurb || '';
   get('specs').replaceChildren(...(item.specs || []).map(text => {
@@ -494,10 +578,10 @@ function openPlate(item) {
     li.textContent = text;
     return li;
   }));
-  notes.hidden = !item.blurb && !item.specs?.length;
+  notes.hidden = !!film || (!item.blurb && !item.specs?.length);
   notes.scrollTop = 0;
   get('photo').classList.toggle('vertical', portrait(item));
-  get('large').src = imagePath(item);
+  if (!film) get('large').src = imagePath(item);
   get('large').alt = describe(item);
   get('toast').textContent = '';
   savedState(get('save'), item);
@@ -514,10 +598,11 @@ function openPlate(item) {
 }
 
 function route() {
-  const id = canonical(location.hash.slice(1));
+  const [raw, mode] = location.hash.slice(1).split('/');
+  const id = canonical(raw);
   const item = catalog.find(v => v.id === id);
-  if (item && id !== location.hash.slice(1)) history.replaceState(null, '', '#' + id);
-  if (item) openPlate(item);
+  if (item && id !== raw) history.replaceState(null, '', '#' + id);
+  if (item) openPlate(item, mode ? mode === 'film' : group === 'showcases');
   else if (viewer.open) viewer.close();
 }
 
@@ -534,13 +619,13 @@ function closePlate() {
 }
 
 function pageTitle() {
-  return (site ? sites[site][0] + ' — ' : '') + 'Downrange — Model gallery';
+  return (site ? sites[site][0] + ' — ' : group === 'showcases' ? 'Showcases — ' : '') + 'Downrange — Model gallery';
 }
 
 function readFilters() {
   const params = new URLSearchParams(location.search);
   const requested = params.get('group') === 'shuttle' ? 'spacecraft' : params.get('group');
-  group = catalog.some(row => row.group === requested) ? requested : 'all';
+  group = catalog.some(row => belongs(row, requested)) ? requested : 'all';
   const key = params.get('site');
   site = group === 'facilities' && Object.hasOwn(sites, key) && siteViews(key).length ? key : '';
   get('query').value = params.get('q') || '';
@@ -578,11 +663,11 @@ function wire() {
   swipe(get('photo'), move);
 
   for (const [key, [name, icon]] of Object.entries(types)) {
-    if (key !== 'all' && !catalog.some(item => item.group === key)) continue;
+    if (!catalog.some(item => belongs(item, key))) continue;
     const b = document.createElement('button');
     b.type = 'button';
     b.dataset.group = key;
-    b.append(svgIcon('collection/objects.svg#' + icon));
+    b.append(svgIcon(key === 'showcases' ? '#play' : 'collection/objects.svg#' + icon));
     const text = document.createElement('span');
     text.className = 'pill-label';
     text.textContent = name;
@@ -607,7 +692,9 @@ function wire() {
   get('prev').onclick = () => feature(slide - 1);
   get('next').onclick = () => feature(slide + 1);
   get('open').onclick = get('heroImage').onclick = () => {
-    if (featured[slide]) location.hash = featured[slide].id;
+    if (!featured[slide]) return;
+    if (group === 'showcases') playShowcase(featured[slide]);
+    else location.hash = featured[slide].id;
   };
   get('query').oninput = () => filter();
   get('clearQuery').onclick = () => {
@@ -640,6 +727,7 @@ function wire() {
     reset();
   };
   get('zoom').onclick = () => zoom(!get('photo').classList.contains('zoomed'));
+  get('watch').onclick = switchView;
   get('photo').onclick = e => {
     if (get('photo').classList.contains('zoomed')) return zoom(false);
     const box = get('large').getBoundingClientRect();
@@ -661,6 +749,9 @@ function wire() {
   get('story').addEventListener('click', e => { if (e.target === get('story')) get('story').close(); });
   viewer.addEventListener('cancel', e => { e.preventDefault(); closePlate(); });
   viewer.onclose = () => {
+    // A fast history traversal can reopen the dialog before close is delivered.
+    if (viewer.open) return;
+    stopFilm();
     if (savedOnly && current && sequence !== catalog) {
       const link = get('star-' + current.id)?.closest('article')?.querySelector('.card');
       (link || get('reset')).focus();
@@ -678,7 +769,7 @@ function wire() {
   });
   window.addEventListener('hashchange', route);
   document.addEventListener('keydown', e => {
-    if (e.target.matches('input') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
+    if (e.target.matches('input, video') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
     const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (viewer.open && get('photo').classList.contains('zoomed') && e.key.startsWith('Arrow')) {
       const vertical = { ArrowUp: -1, ArrowDown: 1 }[e.key];
