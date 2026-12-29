@@ -334,7 +334,7 @@
     "detail": "NASA 844 / DRYDEN",
     "group": "aircraft",
     "year": "1997",
-    "revision": "42c5478ce84050ba",
+    "revision": "889245df155bfb43",
     "blurb": "The pilot sat ahead of the reconnaissance systems officer under separate canopies. NASA 844 appears here in its clean 1997 configuration without the LASRE experiment.",
     "specs": [
       "SR-71A",
@@ -348,7 +348,7 @@
     "detail": "AFT QUARTER / NASA 844",
     "group": "aircraft",
     "year": "1997",
-    "revision": "6b3d4f7769c4c598",
+    "revision": "c6dd4df7abf92ad0",
     "blurb": "The two fins lean inward above the J58 engines. Follow the long tail between the exhausts to the drag chute housing.",
     "specs": [
       "NASA 844",
@@ -362,7 +362,7 @@
     "detail": "DOVER / 85-0003",
     "group": "aircraft",
     "year": "2014",
-    "revision": "767108ae73723e7c",
+    "revision": "7630c6a9c094513c",
     "blurb": "Four six-wheel main trucks and four nose wheels support 85-0003. The Galaxy can kneel for loading, with the visor raised clear of the forward ramp.",
     "specs": [
       "Dover AFB",
@@ -376,7 +376,7 @@
     "detail": "AFT QUARTER / 85-0003",
     "group": "aircraft",
     "year": "2014",
-    "revision": "7c5e9ea5e7b808b0",
+    "revision": "af544bc094f1d9c8",
     "blurb": "The high tail clears the rear loading ramp. With the forward visor raised, vehicles can enter at one end of the hold and leave through the other.",
     "specs": [
       "T-tail",
@@ -544,7 +544,7 @@
     "detail": "RECOVERY TRANSPORT / FREEDOM 7",
     "group": "aircraft",
     "year": "1961",
-    "revision": "a697b0d7022fd852",
+    "revision": "22ad3b37e32164db",
     "blurb": "The Trader’s deeper cabin and row of windows distinguish it from the Tracker. A Trader carried Alan Shepard from USS Lake Champlain to Grand Bahama after Freedom 7.",
     "specs": [
       "5 May 1961",
@@ -614,7 +614,7 @@
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "197f5c71939ce31e",
+    "revision": "be905aea3657e024",
     "blurb": "Four JC-130Bs searched from Hickam for Sigma 7. Period photographs show four-blade propellers. The finish is estimated and the serial is blank because the report identifies only the group.",
     "specs": [
       "6594th Recovery Control Group",
@@ -670,7 +670,7 @@
     "detail": "NASA 905 / SHUTTLE CARRIER",
     "group": "aircraft",
     "year": "1977",
-    "revision": "03ffd90693afe102",
+    "revision": "56723ab4b5aff249",
     "blurb": "NASA 905 carried Enterprise above the 747’s short upper deck. From this angle the far wing points almost directly away from the viewer.",
     "specs": [
       "747-123",
@@ -684,7 +684,7 @@
     "detail": "AFT QUARTER / NASA 905",
     "group": "aircraft",
     "year": "1977",
-    "revision": "b597fdece3ff9374",
+    "revision": "975032bdbcc68d7f",
     "blurb": "Two small vertical fins stand at the ends of the horizontal tail. The three attachment points on the fuselage supported the orbiter.",
     "specs": [
       "NASA 905",
@@ -698,7 +698,7 @@
     "detail": "SHUTTLE CARRIER / ALT-1 MATED",
     "group": "aircraft",
     "year": "1977",
-    "revision": "0c3b4a97dba0b322",
+    "revision": "67625bf8ae3f076c",
     "blurb": "On 12 August 1977 NASA 905 carried Enterprise to its first free flight. Fred Haise and Gordon Fullerton glided the orbiter to Edwards with its tail cone fitted.",
     "specs": [
       "12 August 1977",
@@ -726,7 +726,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "bb71a1222a1b40b6",
+    "revision": "c1a02a416d217e95",
     "blurb": "The Catalina’s waist blisters sit behind the wing struts. The floats swing up to form the wingtips in flight, while retractable wheels allow runway landings.",
     "specs": [
       "Two radial engines",
@@ -4135,7 +4135,7 @@
     "detail": "CANOPIES / NASA 844",
     "group": "aircraft",
     "year": "1997",
-    "revision": "8b5af4af749cba5a",
+    "revision": "cfb5278c80d35c66",
     "blurb": "Two separate hoods break the upper contour of the forward fuselage. The pointed inlet cones sit outboard of the crew.",
     "specs": []
   },
@@ -4145,7 +4145,7 @@
     "detail": "CREW STATIONS / NASA 844",
     "group": "aircraft",
     "year": "1997",
-    "revision": "81806ca8a1f89427",
+    "revision": "c7f2ac7c62be4d48",
     "blurb": "The pilot looks through the forward windshield. Smaller panes light the reconnaissance systems officer’s separate cockpit immediately behind it.",
     "specs": []
   },
@@ -4155,7 +4155,7 @@
     "detail": "PORT INLET / NASA 844",
     "group": "aircraft",
     "year": "1997",
-    "revision": "2ef228cce1009b21",
+    "revision": "ad86fc7e6dc91168",
     "blurb": "The pointed spike moves along the axis of the inlet. This parked view shows the gap between the cone and the circular lip of the nacelle.",
     "specs": []
   },
@@ -4165,7 +4165,7 @@
     "detail": "LANDING GEAR / 85-0003",
     "group": "aircraft",
     "year": "2014",
-    "revision": "99d11daedf809ec8",
+    "revision": "62ce94f9e66ed7e4",
     "blurb": "The low view separates the nose wheels from the four main trucks beneath the wing. The cargo visor is closed.",
     "specs": []
   },
@@ -4205,7 +4205,7 @@
     "detail": "TRANSPORT CABIN / FREEDOM 7",
     "group": "aircraft",
     "year": "1961",
-    "revision": "47ec932ec1cddf8e",
+    "revision": "c3bf853808c54f26",
     "blurb": "A longer stretch of deep fuselage makes room for passengers and cargo behind the pilot seats. The cockpit and engine nacelles retain the family resemblance.",
     "specs": []
   },
@@ -4225,7 +4225,7 @@
     "detail": "PROPELLERS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "990e76486bc1abbf",
+    "revision": "9e9f29dec98fa840",
     "blurb": "The four propellers face the viewer here. The orange nose follows a period comparison aircraft.",
     "specs": []
   },
@@ -4235,7 +4235,7 @@
     "detail": "WAIST BLISTERS / RESCUE FIT",
     "group": "aircraft",
     "year": "",
-    "revision": "4268c2e04ea746d2",
+    "revision": "3b9f050db32704f3",
     "blurb": "The aft quarter reveals the bulging observation windows behind the high wing. This unarmed rescue configuration is a composite.",
     "specs": []
   },
@@ -4245,7 +4245,7 @@
     "detail": "HEAD ON / NASA 905",
     "group": "aircraft",
     "year": "1977",
-    "revision": "4b53eb16bd7b6b33",
+    "revision": "309fb7ac2ac10261",
     "blurb": "Seen head on, the two swept wings rise together. The smaller vertical surfaces farther aft belong to the tail.",
     "specs": []
   },
@@ -4290,5 +4290,45 @@
       "29 ft 3 in long",
       "14 ft 11 in span"
     ]
+  },
+  {
+    "id": "c5m-trucks",
+    "title": "Lockheed C-5M Super Galaxy",
+    "detail": "MAIN TRUCKS / 85-0003",
+    "group": "aircraft",
+    "year": "2014",
+    "revision": "df8d6a733da62738",
+    "blurb": "Two six-wheel trucks sit in tandem on each side of the cargo floor. The four main trucks carry 24 of the Galaxy’s 28 wheels.",
+    "specs": []
+  },
+  {
+    "id": "tf1-nose",
+    "title": "Grumman TF-1 Trader",
+    "detail": "FORWARD FUSELAGE / FREEDOM 7",
+    "group": "aircraft",
+    "year": "1961",
+    "revision": "18806d1e13c97567",
+    "blurb": "The Trader shares its forward fuselage with the Tracker. Behind the flight deck the body deepens to accommodate passengers and cargo. Nose fittings are estimated from a surviving Trader.",
+    "specs": []
+  },
+  {
+    "id": "pby5a-wheel",
+    "title": "Consolidated PBY-5A Catalina",
+    "detail": "MAIN WHEEL / AMPHIBIOUS GEAR",
+    "group": "aircraft",
+    "year": "",
+    "revision": "d9c94f7b76df462b",
+    "blurb": "The main wheels retract into pockets on the sides of the hull. The eight openings around each hub follow photographs of preserved Catalinas.",
+    "specs": []
+  },
+  {
+    "id": "sca905-deck",
+    "title": "NASA 905",
+    "detail": "UPPER DECK / SHUTTLE CARRIER",
+    "group": "aircraft",
+    "year": "1977",
+    "revision": "0de0e936977fd579",
+    "blurb": "The flight deck sits high above the nose. Behind it, the upper deck tapers into the fuselage ahead of the orbiter mounts.",
+    "specs": []
   }
 ]
