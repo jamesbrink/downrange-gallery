@@ -4370,5 +4370,29 @@
     "revision": "fccc2adcb5df0704",
     "blurb": "A low view shows the twin nose wheels, the open gear doors and the gap beneath the dark belly tiles. The payload bay stays closed.",
     "specs": []
+  },
+  {
+    "id": "lot-cts-v",
+    "title": "Cadillac CTS-V",
+    "detail": "Twin-turbo V8 / Edwards",
+    "group": "ground",
+    "year": "2019",
+    "revision": "536883ff9e5c08d2",
+    "blurb": "Two turbochargers replace the factory supercharger in this fictional 1,200 hp build. Find the white sedan at the Edwards Exchange and watch the boost gauge as the turbos spool up.",
+    "specs": [
+      "416 cu in V8",
+      "1,200 hp at the crank",
+      "Rear-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-cts-v-front",
+    "title": "Cadillac CTS-V",
+    "detail": "Front lighting and air intakes",
+    "group": "ground",
+    "year": "2019",
+    "revision": "b1863eb24a36d1fb",
+    "blurb": "The running light below the projector follows the bumper down to the carbon-fiber splitter. Two horizontal vanes divide the intake beside it.",
+    "specs": []
   }
 ]
