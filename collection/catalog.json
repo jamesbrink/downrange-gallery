@@ -4330,5 +4330,45 @@
     "revision": "60cf480db476b2a4",
     "blurb": "The flight deck sits high above the nose. Behind it, the upper deck tapers into the fuselage ahead of the orbiter mounts.",
     "specs": []
+  },
+  {
+    "id": "c17a-stance",
+    "title": "Boeing C-17A Globemaster III",
+    "detail": "Landing gear / 05-5139",
+    "group": "aircraft",
+    "year": "2008",
+    "revision": "5150f61d05331b77",
+    "blurb": "Each side of the cargo hold carries two groups of three wheels. The curved gear door partly covers the outer hubs.",
+    "specs": []
+  },
+  {
+    "id": "c141b-aft",
+    "title": "Lockheed C-141B Starlifter",
+    "detail": "Aft quarter / 64-0626",
+    "group": "aircraft",
+    "year": "2018",
+    "revision": "6f7afc55ec23feef",
+    "blurb": "The fuselage rises behind the landing gear to make room for the rear loading ramp. The high tail leaves the cargo entrance clear.",
+    "specs": []
+  },
+  {
+    "id": "c141b-gear",
+    "title": "Lockheed C-141B Starlifter",
+    "detail": "Main wheels / 64-0626",
+    "group": "aircraft",
+    "year": "2018",
+    "revision": "d075e5348a62a892",
+    "blurb": "Two pairs of tyres ride on a walking beam beneath each fairing. The model uses an estimated path for retraction.",
+    "specs": []
+  },
+  {
+    "id": "x37b-gear",
+    "title": "Boeing X-37B",
+    "detail": "Landing gear / OTV",
+    "group": "aircraft",
+    "year": "2012",
+    "revision": "fccc2adcb5df0704",
+    "blurb": "A low view shows the twin nose wheels, the open gear doors and the gap beneath the dark belly tiles. The payload bay stays closed.",
+    "specs": []
   }
 ]
