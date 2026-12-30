@@ -23,9 +23,9 @@ const coverPath = item => group === 'showcases' ? poster(item) : imagePath(item,
 const filmCount = n => n + (n === 1 ? ' film' : ' films');
 const spotlightPicks = {
   showcases: Object.keys(films),
-  all: ['sca905-alt1', 'uh1n', 'vandenberg-slc6', 'sts-1', 'prometheus', 'lot-crown-vic'],
-  aircraft: ['uh1n', 'kc135q', 'sca905-alt1', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2'],
-  spacecraft: ['vostok-1', 'prometheus', 'sts-135', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1-stack'],
+  all: ['sca905', 'uh1n', 'vandenberg-slc6', 'sts-1', 'prometheus', 'lot-crown-vic'],
+  aircraft: ['uh1n', 'kc135q', 'sca905', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2'],
+  spacecraft: ['vostok-1', 'prometheus', 'sts-135', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
   ground: ['lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
@@ -56,12 +56,70 @@ const siteViews = key => catalog.filter(row => siteOf(row) === key);
 const viewCount = n => n + (n === 1 ? ' view' : ' views');
 let site = '';
 
+// Resolve old links and saved views to the same model. Only alias exact IDs
+// so a new variant can never be mistaken for a retired camera angle.
+const retiredViews = {
+  'b747-100': ['b747-100-cabin'],
+  c141b: ['c141b-aft', 'c141b-gear'],
+  c17a: ['c17a-stance'],
+  c47h: ['c47h-nose'],
+  c5m: ['c5m-aft', 'c5m-stance', 'c5m-trucks'],
+  'convair-c-131b-samaritan-53-7790': ['convair-c-131b-aft-quarter-53-7790', 'c131b-props'],
+  f15a: ['f15a-profile'],
+  'grumman-s2f-1-tracker-wings-spread': ['grumman-s2f-1-tracker-deck-fold'],
+  jc130b: [
+    'jc130b-props', 'jc130b-gear', 'jc130b-nose',
+    'jc130b-cockpit', 'jc130b-engine-panel', 'jc130b-overhead',
+    'jc130b-fire', 'jc130b-radio', 'jc130b-radio-aft'
+  ],
+  'lockheed-f-104n-research-nasa-011': ['lockheed-f-104n-aft-quarter-nasa-011'],
+  nb52b: ['nb52b-launch'],
+  pby5a: ['pby5a-waist', 'pby5a-wheel'],
+  'pregnant-guppy-377pg-n1024v': ['pregnant-guppy-aft-quarter-n1024v'],
+  sa16: ['sa16-hull'],
+  sca905: ['sca905-aft', 'sca905-alt1', 'sca905-front', 'sca905-deck'],
+  sr71: ['sr71-aft', 'sr71-profile', 'sr71-hoods', 'sr71-inlet'],
+  tf1: ['tf1-cabin', 'tf1-nose'],
+  uh1n: ['uh1n-cockpit'],
+  x15a2: ['x15a2-skids'],
+  x37b: ['x37b-gear'],
+  yr13: ['yr13-cockpit'],
+  'uss-lake-champlain-cvs-39-starboard-bow': ['uss-lake-champlain-cvs-39-port-quarter'],
+  'uss-randolph-cvs-15-starboard-bow': ['uss-randolph-cvs-15-port-quarter'],
+  'ksc-slf': ['ksc-slf-1990'],
+  'chevrolet-biscayne-1959-blue-finish': ['chevrolet-biscayne-1959-white-finish'],
+  'ford-country-sedan-1957-station-wagon': [
+    'lot-country-sedan-front', 'lot-country-sedan-tail', 'lot-country-sedan-dash',
+    'lot-country-sedan-engine', 'lot-country-sedan-underbody', 'lot-country-sedan-cargo'
+  ],
+  'ford-f-100-flareside-1957-60-tow-pickup-1': ['ford-f-100-flareside-1957-60-tow-pickup-2'],
+  'ford-fairlane-1956-town-sedan': ['ford-sedan-1956-green-finish'],
+  'lot-crown-vic': ['lot-crown-vic-trim', 'lot-crown-vic-engine', 'lot-crown-vic-underbody'],
+  'm275-tractor-6-6-olive-finish': ['m275-tractor-6-6-nasa-transfer'],
+  'alt-1': ['alt-5'],
+  'aurora-7-mercury-ma-7': ['mercury-ma-7-cabin'],
+  'faith-7-mercury-ma-9': ['mercury-ma-9-cabin'],
+  'freedom-7-mercury-mr-3': ['mercury-mr-3-cabin'],
+  'friendship-7-mercury-ma-6': ['mercury-ma-6-cabin'],
+  'liberty-bell-7-mercury-mr-4': ['mercury-mr-4-cabin'],
+  'sigma-7-mercury-ma-8': ['mercury-ma-8-cabin'],
+  'sts-1': ['sts-1-stack'],
+  'sts-134': ['sts-134-stack'],
+  'sts-135': ['sts-135-stack'],
+  'sts-26': ['sts-26-stack'],
+  'sts-6': ['sts-6-stack']
+};
+const aliases = new Map();
+for (const [id, views] of Object.entries(retiredViews)) {
+  for (const view of views) aliases.set(view, id);
+}
+const canonical = id => aliases.get(id) || id;
+
 const portrait = item => item.group === 'crew' ||
   (item.group === 'spacecraft' && !item.landscape);
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
-const canonical = id => id === 'ksc-slf-1990' ? 'ksc-slf' : id;
 let saved = new Set(), toastTimer, focusPoint = null;
 try { saved = new Set((JSON.parse(localStorage.getItem('downrange.saved')) || []).map(canonical)); } catch {}
 const fmt = n => String(n).padStart(2, '0');
@@ -788,9 +846,9 @@ fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => respons
     if (item.group === 'shuttle') Object.assign(item, {group: 'spacecraft', landscape: true});
   }
   const picks = [
-    'NASA 905 & Enterprise', 'Bell UH-1N Twin Huey', 'Ford LTD Crown Victoria',
+    'Boeing 747-100 SCA', 'Bell UH-1N Twin Huey', 'Ford LTD Crown Victoria',
     'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
-    'Agena Target Vehicle', 'NASA Barge Pegasus', 'Boeing 747-100 SCA',
+    'Agena Target Vehicle', 'NASA Barge Pegasus',
     'Boeing KC-135Q Stratotanker', 'Site 1, Pad 1', 'USCSS Prometheus',
     'Mercury Astronaut', 'LC-39A', 'Gemini VIII', 'Lockheed T-33A', 'Orbiter Purge Truck'
   ];
