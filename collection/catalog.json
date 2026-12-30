@@ -5,7 +5,7 @@
     "detail": "ORBITER / STS-1",
     "group": "spacecraft",
     "year": "1981",
-    "revision": "9557c0c731bc8e14",
+    "revision": "f7945fdca644ea4e",
     "blurb": "John Young and Bob Crippen took Columbia on the first orbital Shuttle flight. Three tape recorders in the payload bay captured engineering data.",
     "specs": [
       "OV-102",
@@ -20,7 +20,7 @@
     "detail": "ORBITER / STS-6",
     "group": "spacecraft",
     "year": "1983",
-    "revision": "2656bddf2f985c42",
+    "revision": "bb97e78ad2c5df6a",
     "blurb": "Challenger’s debut included the first Shuttle spacewalk. Story Musgrave and Don Peterson tested their suits and tools in the open payload bay.",
     "specs": [
       "OV-099",
@@ -35,7 +35,7 @@
     "detail": "ORBITER / STS-26",
     "group": "spacecraft",
     "year": "1988",
-    "revision": "fe2c052f36cdb125",
+    "revision": "450a368c5d538980",
     "blurb": "Discovery returned the Shuttle fleet to flight after the loss of Challenger. Its crew deployed a satellite to relay signals between orbiting spacecraft and Earth.",
     "specs": [
       "OV-103",
@@ -50,7 +50,7 @@
     "detail": "ORBITER / STS-134",
     "group": "spacecraft",
     "year": "2011",
-    "revision": "393601d6b5cf5fa5",
+    "revision": "6ae5c7a58d758223",
     "blurb": "Endeavour delivered a particle detector to the International Space Station on its last trip to orbit. The Alpha Magnetic Spectrometer measures cosmic rays.",
     "specs": [
       "OV-105",
@@ -65,7 +65,7 @@
     "detail": "ORBITER / STS-135",
     "group": "spacecraft",
     "year": "2011",
-    "revision": "78e6a63ea785c35b",
+    "revision": "83f08192d802d7d4",
     "blurb": "Atlantis carried supplies to the International Space Station on the final Shuttle mission. The crew packed the emptied Raffaello module with cargo for the return trip.",
     "specs": [
       "OV-104",
@@ -80,7 +80,7 @@
     "detail": "ORBITER / ALT-1",
     "group": "spacecraft",
     "year": "1977",
-    "revision": "1392a85312f541a8",
+    "revision": "f9c4639116a0cc39",
     "blurb": "Enterprise separated from its 747 carrier for the first free flight over Edwards. A streamlined tail cone reduced drag on the glide to Rogers Dry Lake.",
     "specs": [
       "OV-101",
@@ -90,27 +90,12 @@
     "landscape": true
   },
   {
-    "id": "alt-5",
-    "title": "Enterprise",
-    "detail": "ORBITER / ALT-5",
-    "group": "spacecraft",
-    "year": "1977",
-    "revision": "9d621fbd8963632b",
-    "blurb": "The fifth free flight exposed Enterprise’s simulated engine bells to the airflow. Fred Haise and Gordon Fullerton landed on the concrete runway at Edwards.",
-    "specs": [
-      "OV-101",
-      "2 crew",
-      "26 October 1977"
-    ],
-    "landscape": true
-  },
-  {
     "id": "lockheed-t-33a-shooting-star-90939",
     "title": "Lockheed T-33A",
     "detail": "SHOOTING STAR / 90939",
     "group": "aircraft",
     "year": "",
-    "revision": "70e85bdca17ad45a",
+    "revision": "e86ea77360e4645c",
     "blurb": "The five digits on the fin trace this trainer to California’s High-Speed Flight Station. NASA photographed it there in June 1961.",
     "specs": [
       "USAF 49-0939",
@@ -124,7 +109,7 @@
     "detail": "DELTA DAGGER / 53372",
     "group": "aircraft",
     "year": "",
-    "revision": "4d77645d405ec91b",
+    "revision": "ce43e0b3e49b7796",
     "blurb": "The Delta Dagger’s broad triangular wing runs almost to the exhaust. A single vertical fin stands above it, with no separate horizontal tail.",
     "specs": [
       "USAF 55-3372",
@@ -138,7 +123,7 @@
     "detail": "TALON / NASA 915",
     "group": "aircraft",
     "year": "",
-    "revision": "150b19a64d5da8ba",
+    "revision": "e118072c8c2e0ae1",
     "blurb": "Photographs taken at Patrick Air Force Base in 1969 guided the paint scheme on this astronaut trainer. The two pilots sit in line under separate canopies.",
     "specs": [
       "NASA 915",
@@ -152,7 +137,7 @@
     "detail": "RECOVERY / ET-44",
     "group": "aircraft",
     "year": "",
-    "revision": "5e0771c7b8815b54",
+    "revision": "ab76d61ea9ad2845",
     "blurb": "Marine helicopter ET-44 hovered over Freedom 7 during Alan Shepard’s recovery. The hoist sits just above the wide cabin door on the right.",
     "specs": [
       "5 May 1961",
@@ -166,7 +151,7 @@
     "detail": "RESEARCH / NASA 011",
     "group": "aircraft",
     "year": "",
-    "revision": "f2903a97d1dd13d3",
+    "revision": "ddc2448c77992fea",
     "blurb": "NASA acquired three single-seat Starfighters in 1963 for research and chase flights. The nearest aircraft in an Edwards lineup that October wore 011, later changed to 811.",
     "specs": [
       "N-011NA",
@@ -175,26 +160,12 @@
     ]
   },
   {
-    "id": "lockheed-f-104n-aft-quarter-nasa-011",
-    "title": "Lockheed F-104N",
-    "detail": "AFT QUARTER / NASA 011",
-    "group": "aircraft",
-    "year": "",
-    "revision": "dae602b4c9c9b75c",
-    "blurb": "From behind, the tailplane sits high above the single exhaust. The Starfighter’s short wings end well forward of the tail.",
-    "specs": [
-      "NASA 011",
-      "T-tail",
-      "Single jet"
-    ]
-  },
-  {
     "id": "convair-c-131b-samaritan-53-7790",
     "title": "Convair C-131B",
     "detail": "SAMARITAN / 53-7790",
     "group": "aircraft",
     "year": "",
-    "revision": "4c3711a061a1d808",
+    "revision": "6268a3915d117665",
     "blurb": "Three blades turn on each engine. A photograph of 53-7790 shows the white crown over bright metal on the right side. The opposite markings are estimated.",
     "specs": [
       "USAF transport",
@@ -203,26 +174,12 @@
     ]
   },
   {
-    "id": "convair-c-131b-aft-quarter-53-7790",
-    "title": "Convair C-131B",
-    "detail": "AFT QUARTER / 53-7790",
-    "group": "aircraft",
-    "year": "",
-    "revision": "7e6c22f84746505e",
-    "blurb": "The rectangular windows stop short of the rear insignia. The fin carries 37790, the shortened form of Air Force serial 53-7790.",
-    "specs": [
-      "Convair C-131B",
-      "Low wing",
-      "Early unstriped finish"
-    ]
-  },
-  {
     "id": "pregnant-guppy-377pg-n1024v",
     "title": "Pregnant Guppy",
     "detail": "377PG / N1024V",
     "group": "aircraft",
     "year": "",
-    "revision": "f6fe8161b9b32cf7",
+    "revision": "c25dc5dee4c92f15",
     "blurb": "Aero Spacelines built the Pregnant Guppy to carry unusually bulky loads. A 1965 photograph shows a Saturn I S-IV stage going aboard at Redstone Airfield.",
     "specs": [
       "377PG",
@@ -231,26 +188,12 @@
     ]
   },
   {
-    "id": "pregnant-guppy-aft-quarter-n1024v",
-    "title": "Pregnant Guppy",
-    "detail": "AFT QUARTER / N1024V",
-    "group": "aircraft",
-    "year": "",
-    "revision": "d96316a6c3134d40",
-    "blurb": "Loading a rocket stage meant detaching the entire aft fuselage. With the tail back in place, the oversized hold tapers into a much narrower tail section.",
-    "specs": [
-      "Rear loading",
-      "Removable tail section",
-      "Four propellers"
-    ]
-  },
-  {
     "id": "grumman-s2f-1-tracker-wings-spread",
     "title": "Grumman S2F-1",
     "detail": "TRACKER / WINGS SPREAD",
     "group": "aircraft",
     "year": "",
-    "revision": "1cc685e93c722b9e",
+    "revision": "e3745be37679a2da",
     "blurb": "The four-seat Tracker shares its broad nose and folding wing layout with the Trader. Look aft of the cockpit for the different cabin profile.",
     "specs": [
       "21.23 m span",
@@ -259,26 +202,12 @@
     ]
   },
   {
-    "id": "grumman-s2f-1-tracker-deck-fold",
-    "title": "Grumman S2F-1",
-    "detail": "TRACKER / DECK FOLD",
-    "group": "aircraft",
-    "year": "",
-    "revision": "8d273b94324f25dd",
-    "blurb": "The two outer panels fold above the fuselage. The folded model occupies just over eight metres of deck width, less than half its spread span.",
-    "specs": [
-      "8.24 m folded model width",
-      "21.23 m spread span",
-      "Four seats"
-    ]
-  },
-  {
     "id": "f14a",
     "title": "Grumman F-14A Tomcat",
     "detail": "VF-84 / AJ-201",
     "group": "aircraft",
     "year": "",
-    "revision": "352af032b67b27b3",
+    "revision": "3df6c8648eaca6e0",
     "blurb": "The Tomcat sweeps its wings back to 68° in flight. On a crowded carrier deck, another seven degrees of sweep bring the span down to just over ten metres.",
     "specs": [
       "VF-84 AJ-201 composite",
@@ -292,7 +221,7 @@
     "detail": "71ST TFS / LANGLEY",
     "group": "aircraft",
     "year": "",
-    "revision": "2af3bc4b79ae7cf2",
+    "revision": "71949687d6d782ff",
     "blurb": "A reinforcing bow crosses the canopy behind the single pilot. The space aft of the seat houses equipment. The 71st Tactical Fighter Squadron markings are a reconstruction.",
     "specs": [
       "FF 76-0071, estimated markings",
@@ -306,7 +235,7 @@
     "detail": "USAAF / 44-25419",
     "group": "aircraft",
     "year": "1944",
-    "revision": "2c627f88104a8e1a",
+    "revision": "dff746b6204832b4",
     "blurb": "The pilot sits in a short central pod between two engine booms. Olive drab panels break up the bare metal ahead of the windshield, as seen in a 1944 colour photograph.",
     "specs": [
       "P-38L-5-LO",
@@ -320,7 +249,7 @@
     "detail": "USAAF / 42-39728",
     "group": "aircraft",
     "year": "1945",
-    "revision": "c7d40243b4a0d710",
+    "revision": "a46e62e5c4223f18",
     "blurb": "The Black Widow carried its search radar in the nose. A dorsal turret rises above the gloss-black crew nacelle between the twin booms.",
     "specs": [
       "P-61B-15-NO",
@@ -334,7 +263,7 @@
     "detail": "NASA 844 / DRYDEN",
     "group": "aircraft",
     "year": "1997",
-    "revision": "889245df155bfb43",
+    "revision": "4958b07d7084ad2a",
     "blurb": "The pilot sat ahead of the reconnaissance systems officer under separate canopies. NASA 844 appears here in its clean 1997 configuration without the LASRE experiment.",
     "specs": [
       "SR-71A",
@@ -343,26 +272,12 @@
     ]
   },
   {
-    "id": "sr71-aft",
-    "title": "Lockheed SR-71A Blackbird",
-    "detail": "AFT QUARTER / NASA 844",
-    "group": "aircraft",
-    "year": "1997",
-    "revision": "c6dd4df7abf92ad0",
-    "blurb": "The two fins lean inward above the J58 engines. Follow the long tail between the exhausts to the drag chute housing.",
-    "specs": [
-      "NASA 844",
-      "Twin afterburners",
-      "Clean research configuration"
-    ]
-  },
-  {
     "id": "c5m",
     "title": "Lockheed C-5M Super Galaxy",
     "detail": "DOVER / 85-0003",
     "group": "aircraft",
     "year": "2014",
-    "revision": "7630c6a9c094513c",
+    "revision": "bd2085cae518bb7d",
     "blurb": "Four six-wheel main trucks and four nose wheels support 85-0003. The Galaxy can kneel for loading, with the visor raised clear of the forward ramp.",
     "specs": [
       "Dover AFB",
@@ -371,26 +286,12 @@
     ]
   },
   {
-    "id": "c5m-aft",
-    "title": "Lockheed C-5M Super Galaxy",
-    "detail": "AFT QUARTER / 85-0003",
-    "group": "aircraft",
-    "year": "2014",
-    "revision": "af544bc094f1d9c8",
-    "blurb": "The high tail clears the rear loading ramp. With the forward visor raised, vehicles can enter at one end of the hold and leave through the other.",
-    "specs": [
-      "T-tail",
-      "Front and rear ramps",
-      "Kneeling gear"
-    ]
-  },
-  {
     "id": "nb52b",
     "title": "Boeing NB-52B",
     "detail": "NASA / 008",
     "group": "aircraft",
     "year": "",
-    "revision": "2cf3ae91eea1477e",
+    "revision": "643cbe82f4a8c54d",
     "blurb": "Four twin-wheel trucks support NASA 008. A small outrigger steadies each wing. The launch pylon sits between the fuselage and the inner engine pod on the right.",
     "specs": [
       "Eight jets",
@@ -404,7 +305,7 @@
     "detail": "56-6671 / RESEARCH",
     "group": "aircraft",
     "year": "",
-    "revision": "426e8ef2fc4e19f0",
+    "revision": "fa8566179bd6944c",
     "blurb": "This inspection pose combines extended skids and nose wheels with the pre-release tanks and dummy ramjet. Pete Knight’s X-15A-2 had shed those attachments by landing on 3 October 1967.",
     "specs": [
       "56-6671",
@@ -418,7 +319,7 @@
     "detail": "NASA 803 / LIFTING BODY",
     "group": "aircraft",
     "year": "1966",
-    "revision": "c4441b690a1440fe",
+    "revision": "b177bf9e87011f92",
     "blurb": "The M2-F2 rode beneath NASA 008 before its first glide on 12 July 1966. The twin fins distinguish 803 from its later three-fin rebuild.",
     "specs": [
       "45,000 ft release",
@@ -432,7 +333,7 @@
     "detail": "NASA 804 / LIFTING BODY",
     "group": "aircraft",
     "year": "1966",
-    "revision": "2b2635586dcc45db",
+    "revision": "c0744acfe29da143",
     "blurb": "NASA 804 rests on its wheels with the original wingtip contours. An electrical fault left the tip flaps disconnected for Bruce Peterson’s first glide.",
     "specs": [
       "22 December 1966",
@@ -446,7 +347,7 @@
     "detail": "HS-4 / NT 66",
     "group": "aircraft",
     "year": "1969",
-    "revision": "04ea2196c18a7581",
+    "revision": "1551e30185ddf726",
     "blurb": "Helicopter 66 lifted the Apollo 11 astronauts from the Pacific in a rescue net and returned them to USS Hornet. The pickup crew included a flight surgeon and a decontamination swimmer.",
     "specs": [
       "24 July 1969",
@@ -460,7 +361,7 @@
     "detail": "NASA / TOW AIRCRAFT",
     "group": "aircraft",
     "year": "1963",
-    "revision": "852f07a6b6f14ee8",
+    "revision": "ecd6b6ef99c3fe72",
     "blurb": "A C-47 towed the M2-F1 over Edwards. The model pairs three-blade propellers with the nose and windshield seen on NASA 017. The first tow aircraft’s identity remains uncertain.",
     "specs": [
       "Former R4D-5",
@@ -474,7 +375,7 @@
     "detail": "LUNAR LANDING RESEARCH VEHICLE",
     "group": "aircraft",
     "year": "1964",
-    "revision": "2dcaae216d30180a",
+    "revision": "2bbcd446c9848e73",
     "blurb": "Joe Walker flew the first lunar landing research vehicle at Edwards in October 1964. A gimballed jet supported most of its weight so the pilot could practise flying in simulated lunar gravity.",
     "specs": [
       "Open cockpit",
@@ -488,7 +389,7 @@
     "detail": "VAW-111 / RELAY",
     "group": "aircraft",
     "year": "1969",
-    "revision": "b86144bcb17be923",
+    "revision": "dc15ff034358f3e4",
     "blurb": "Three Tracers supported Apollo 11 recovery. Two helped direct air operations and a third relayed communications, the assignment shown here.",
     "specs": [
       "VAW-111",
@@ -502,7 +403,7 @@
     "detail": "377SG / N1038V",
     "group": "aircraft",
     "year": "1965",
-    "revision": "5903cea478c5af33",
+    "revision": "38be0f23f557e0d6",
     "blurb": "The original Super Guppy first flew on 31 August 1965. The enlarged fin and three-bladed propellers match photographs taken at Lancaster soon afterwards.",
     "specs": [
       "377SG",
@@ -516,7 +417,7 @@
     "detail": "N86652 / LIFTING BODY",
     "group": "aircraft",
     "year": "1963",
-    "revision": "c78ecd7a2caa3248",
+    "revision": "b7abc8dc9b7c53fe",
     "blurb": "Milt Thompson flew this wingless glider behind a C-47 on 16 August 1963. The pilot could look down through the clear panel in the nose.",
     "specs": [
       "N86652",
@@ -530,7 +431,7 @@
     "detail": "VP-5 / RECOVERY STUDY",
     "group": "aircraft",
     "year": "1961",
-    "revision": "a3485d72ad0d7358",
+    "revision": "214463cb9d2930aa",
     "blurb": "Patrol Squadron 5 supported both crewed Mercury-Redstone recoveries. This study assumes the mixed-power version and estimates the markings from a photograph of LA-8.",
     "specs": [
       "P2V-5F assumed",
@@ -544,7 +445,7 @@
     "detail": "RECOVERY TRANSPORT / FREEDOM 7",
     "group": "aircraft",
     "year": "1961",
-    "revision": "22ad3b37e32164db",
+    "revision": "c5f69afcf20acb0b",
     "blurb": "The Trader’s deeper cabin and row of windows distinguish it from the Tracker. A Trader carried Alan Shepard from USS Lake Champlain to Grand Bahama after Freedom 7.",
     "specs": [
       "5 May 1961",
@@ -558,7 +459,7 @@
     "detail": "AIR RESCUE / AURORA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "69fa06b6af8c4b9a",
+    "revision": "d54ea332ff0871c9",
     "blurb": "An Air Rescue SC-54 flew from Roosevelt Roads with a pararescue team during Scott Carpenter’s recovery. The mission record leaves the precise variant open.",
     "specs": [
       "SC-54D assumed",
@@ -572,7 +473,7 @@
     "detail": "AIR RESCUE / AURORA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "9c1370d900f8c0d1",
+    "revision": "8200578a0f8574d6",
     "blurb": "Roosevelt Roads sent an Albatross to assist with Aurora 7. The short wing and float arrangement follow the SA-16A. The recovery record leaves the variant and any water landing uncertain.",
     "specs": [
       "Short-wing SA-16A assumed",
@@ -586,7 +487,7 @@
     "detail": "HS-3 / AU-61 / AURORA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "eaa0bbe97d514b45",
+    "revision": "a7287b395ff61344",
     "blurb": "Sea King AU-61 flew from USS Intrepid to pick up Scott Carpenter after Aurora 7 splashed down. It wore the Navy’s early HSS-2 designation.",
     "specs": [
       "HS-3",
@@ -600,7 +501,7 @@
     "detail": "MARINES / YR13 / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "a9101f0294dd46a7",
+    "revision": "8b75dfcd3e432757",
     "blurb": "Photographs show Marine helicopter YR13 near USS Kearsarge during Sigma 7 recovery. Wally Schirra stayed inside the capsule as the ship hoisted it aboard.",
     "specs": [
       "3 October 1962",
@@ -628,7 +529,7 @@
     "detail": "GORDON COOPER / PATRICK AFB",
     "group": "aircraft",
     "year": "1963",
-    "revision": "c53fc37a765298ea",
+    "revision": "e532f4d654a973ff",
     "blurb": "A 1963 photograph shows Gordon Cooper’s own Bonanza at Patrick Air Force Base. It gives a clear view of the open right door but leaves the exact model uncertain.",
     "specs": [
       "P35 assumed",
@@ -642,7 +543,7 @@
     "detail": "HS-3 / 57 / GEMINI III",
     "group": "aircraft",
     "year": "1965",
-    "revision": "b0e3d93d9c0d03c3",
+    "revision": "c63cd49409e4665a",
     "blurb": "A NASA photograph catches two Sea Kings together during Gemini III recovery. Number 57 leads the pair in the game’s recovery sequence.",
     "specs": [
       "USS Intrepid",
@@ -656,7 +557,7 @@
     "detail": "HS-3 / 58 / GEMINI III",
     "group": "aircraft",
     "year": "1965",
-    "revision": "35dd950b01545b92",
+    "revision": "ece41e8a77c8f141",
     "blurb": "A separate colour photograph of 58 helps distinguish the second helicopter in the Gemini III recovery pair. Both Sea Kings flew with the same squadron aboard Intrepid.",
     "specs": [
       "SH-3A",
@@ -679,40 +580,12 @@
     ]
   },
   {
-    "id": "sca905-aft",
-    "title": "Boeing 747-100 SCA",
-    "detail": "AFT QUARTER / NASA 905",
-    "group": "aircraft",
-    "year": "1977",
-    "revision": "0ff4b1d019198fa1",
-    "blurb": "Two small vertical fins stand at the ends of the horizontal tail. The three attachment points on the fuselage supported the orbiter.",
-    "specs": [
-      "NASA 905",
-      "Four turbofans",
-      "Three orbiter mounts"
-    ]
-  },
-  {
-    "id": "sca905-alt1",
-    "title": "NASA 905 & Enterprise",
-    "detail": "SHUTTLE CARRIER / ALT-1 MATED",
-    "group": "aircraft",
-    "year": "1977",
-    "revision": "51d56c38c7ed6011",
-    "blurb": "On 12 August 1977 NASA 905 carried Enterprise to its first free flight. Fred Haise and Gordon Fullerton glided the orbiter to Edwards with its tail cone fitted.",
-    "specs": [
-      "12 August 1977",
-      "Enterprise OV-101",
-      "Tail cone fitted"
-    ]
-  },
-  {
     "id": "a6a",
     "title": "A-6A Intruder",
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "b8745b5d858dfabc",
+    "revision": "6be1b8381d38b21f",
     "blurb": "The pilot and bombardier-navigator sat side by side under the Intruder’s broad canopy. This clean aircraft takes its markings from NH 803, photographed aboard USS Kitty Hawk in April 1966.",
     "specs": [
       "VA-85",
@@ -726,7 +599,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "c1a02a416d217e95",
+    "revision": "0c9e7a8b8b984338",
     "blurb": "The Catalina’s waist blisters sit behind the wing struts. The floats swing up to form the wingtips in flight, while retractable wheels allow runway landings.",
     "specs": [
       "Two radial engines",
@@ -740,7 +613,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "7485f50464c445df",
+    "revision": "db87d8d54e4a8c08",
     "blurb": "A narrow spine links the Skycrane’s cockpit to its tail, leaving space below for a suspended load. A rear-facing operator can watch the load as the helicopter lowers it.",
     "specs": [
       "CH-54A",
@@ -754,7 +627,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "400009f9abe36b20",
+    "revision": "cc2d0adcfedf31ea",
     "blurb": "The Huey’s wide sliding doors open to a cabin between the pilots and the tail boom. The number 071 belongs to a fictional Army helicopter in the sandbox.",
     "specs": [
       "UH-1H",
@@ -768,7 +641,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "bd1b0a4f5092a2c3",
+    "revision": "1eb66b874e6f258d",
     "blurb": "The Phantom’s outer wing panels tilt up while its tailplanes slope down. This clean jet borrows the markings of VF-84’s AE 207 and other squadron aircraft photographed around 1970.",
     "specs": [
       "BuNo 155562 reference",
@@ -782,7 +655,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "68fa31467060962c",
+    "revision": "ed9d56f29451f869",
     "blurb": "The Valkyrie bends its outer wings down as it accelerates. From behind, all six exhausts line up beneath the delta wing between two vertical fins.",
     "specs": [
       "XB-70-1, 62-0001",
@@ -796,7 +669,7 @@
     "detail": "Sandbox flight line",
     "group": "aircraft",
     "year": "",
-    "revision": "92d4b3d31464d425",
+    "revision": "2d15cd477fd82586",
     "blurb": "Small fences on the swept wings help identify this Sabre’s short-span 6-3 wing. The nose intake sits between three recessed gun ports on each side.",
     "specs": [
       "F-86F-30-NA",
@@ -810,7 +683,7 @@
     "detail": "MERCURY / MR-3",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "56e83477e1d136dd",
+    "revision": "02a0bba3b4b8e9ad",
     "blurb": "Alan Shepard became the first American in space aboard Freedom 7. The capsule’s two small portholes gave him a narrower view than later Mercury pilots enjoyed.",
     "specs": [
       "5 May 1961",
@@ -824,7 +697,7 @@
     "detail": "MERCURY / MR-4",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "bef2a1021509f2a7",
+    "revision": "02492548a186efd7",
     "blurb": "Gus Grissom had a new trapezoidal window directly in front of him. After splashdown the explosive hatch opened and Liberty Bell 7 sank.",
     "specs": [
       "21 July 1961",
@@ -838,7 +711,7 @@
     "detail": "MERCURY / MA-6",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "1d6113cbd42f3dba",
+    "revision": "d888018556ac141e",
     "blurb": "A warning suggested that John Glenn’s heat shield might be loose. He kept the retrorocket pack strapped across it during reentry as a precaution.",
     "specs": [
       "20 February 1962",
@@ -852,7 +725,7 @@
     "detail": "MERCURY / MA-7",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "3c33eaca6dd6c1a1",
+    "revision": "a90b7ca48ce64de0",
     "blurb": "Scott Carpenter landed well beyond the planned recovery area. He climbed into a life raft to wait for the rescue helicopter.",
     "specs": [
       "24 May 1962",
@@ -866,7 +739,7 @@
     "detail": "MERCURY / MA-8",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "1ea6dec70facee45",
+    "revision": "d0b5e2cf5f5f36bc",
     "blurb": "Wally Schirra conserved fuel by letting Sigma 7 drift with its thrusters off for long stretches. His flight doubled Mercury’s previous orbit count for a single mission.",
     "specs": [
       "3 October 1962",
@@ -880,7 +753,7 @@
     "detail": "MERCURY / MA-9",
     "group": "spacecraft",
     "year": "1963",
-    "revision": "f4fd3c537f333418",
+    "revision": "19dbd2f2694d5846",
     "blurb": "Gordon Cooper spent more than a day in the last crewed Mercury capsule. Electrical failures near the end of the flight forced him to control reentry manually.",
     "specs": [
       "15 May 1963",
@@ -889,102 +762,12 @@
     ]
   },
   {
-    "id": "mercury-mr-3-cabin",
-    "title": "Freedom 7 Cabin",
-    "detail": "MERCURY / MR-3 / CUTAWAY",
-    "group": "spacecraft",
-    "year": "1961",
-    "revision": "07276a410f87f344",
-    "blurb": "Shepard lay back on a contoured couch with his knees bent beneath the panel. The cutaway exposes the wrist dial on his silver sleeve.",
-    "specs": [
-      "Alan Shepard",
-      "MR-3",
-      "Cabin cutaway"
-    ],
-    "landscape": true
-  },
-  {
-    "id": "mercury-mr-4-cabin",
-    "title": "Liberty Bell 7 Cabin",
-    "detail": "MERCURY / MR-4 / CUTAWAY",
-    "group": "spacecraft",
-    "year": "1961",
-    "revision": "5f6a5a4154c9cfdd",
-    "blurb": "The cutaway reveals Grissom’s shoulder harness and the chest mirror. The panel sits just above his knees, with the hand controller beside the couch.",
-    "specs": [
-      "Gus Grissom",
-      "MR-4",
-      "Cabin cutaway"
-    ],
-    "landscape": true
-  },
-  {
-    "id": "mercury-ma-6-cabin",
-    "title": "Friendship 7 Cabin",
-    "detail": "MERCURY / MA-6 / CUTAWAY",
-    "group": "spacecraft",
-    "year": "1962",
-    "revision": "5d8fbba570473738",
-    "blurb": "The cabin wall and window surround are cut away together to show John Glenn’s station. The couch supports the helmet just below the instrument panel.",
-    "specs": [
-      "John Glenn",
-      "MA-6",
-      "Cabin cutaway"
-    ],
-    "landscape": true
-  },
-  {
-    "id": "mercury-ma-7-cabin",
-    "title": "Aurora 7 Cabin",
-    "detail": "MERCURY / MA-7 / CUTAWAY",
-    "group": "spacecraft",
-    "year": "1962",
-    "revision": "ed42c9ffb43b3815",
-    "blurb": "Scott Carpenter’s hands sit below the panel, close to the side consoles. This reconstruction shows his personal harness and omits the separate chest and knee restraints on the couch.",
-    "specs": [
-      "Scott Carpenter",
-      "MA-7",
-      "Cabin cutaway"
-    ],
-    "landscape": true
-  },
-  {
-    "id": "mercury-ma-8-cabin",
-    "title": "Sigma 7 Cabin",
-    "detail": "MERCURY / MA-8 / CUTAWAY",
-    "group": "spacecraft",
-    "year": "1962",
-    "revision": "58a11e497ee658f6",
-    "blurb": "Compare the seated suit with the boarding view. The model leaves off the chest mirror here because it is hard to identify in photographs of Schirra entering the capsule.",
-    "specs": [
-      "Wally Schirra",
-      "MA-8",
-      "Cabin cutaway"
-    ],
-    "landscape": true
-  },
-  {
-    "id": "mercury-ma-9-cabin",
-    "title": "Faith 7 Cabin",
-    "detail": "MERCURY / MA-9 / CUTAWAY",
-    "group": "spacecraft",
-    "year": "1963",
-    "revision": "2a2d756e033d85e5",
-    "blurb": "The cutaway shows how Gordon Cooper’s legs fit beneath the panel during the last Mercury flight. The folds at the knees and shoulders are estimates for the seated pose.",
-    "specs": [
-      "Gordon Cooper",
-      "MA-9",
-      "Cabin cutaway"
-    ],
-    "landscape": true
-  },
-  {
     "id": "gemini-iii-gt-3-molly-brown",
     "title": "Gemini III",
     "detail": "GT-3 / MOLLY BROWN",
     "group": "spacecraft",
     "year": "1965",
-    "revision": "8b66baf9ef5379bb",
+    "revision": "637b9bcbb772b0b1",
     "blurb": "Gus Grissom and John Young fired Molly Brown’s thrusters to change its orbit. It was the first time a crew had maneuvered a spacecraft into a different orbit.",
     "specs": [
       "23 March 1965",
@@ -998,7 +781,7 @@
     "detail": "CSM-101 / COMMAND & SERVICE MODULE",
     "group": "spacecraft",
     "year": "1968",
-    "revision": "2a735ce3a1f4024f",
+    "revision": "37061016977518e6",
     "blurb": "Apollo 7 tested the Block II command and service modules in Earth orbit. Its crew broadcast live television from the cabin on the first crewed Apollo mission.",
     "specs": [
       "11 October 1968",
@@ -1012,7 +795,7 @@
     "detail": "APOLLO 15 / LUNAR MODULE",
     "group": "spacecraft",
     "year": "1971",
-    "revision": "b59a8e2687350bc3",
+    "revision": "650399ba8fcfb28e",
     "blurb": "Dave Scott and Jim Irwin landed Falcon near Hadley Rille. They unfolded the first Lunar Roving Vehicle from a bay in the descent stage.",
     "specs": [
       "30 July 1971 landing",
@@ -1021,82 +804,12 @@
     ]
   },
   {
-    "id": "sts-1-stack",
-    "title": "Columbia",
-    "detail": "LAUNCH STACK / STS-1",
-    "group": "spacecraft",
-    "year": "1981",
-    "revision": "731e28ef83dbbae3",
-    "blurb": "Columbia rose from Pad 39A with a white external tank. NASA painted the tanks on the first two flights and then left the insulating foam exposed to save weight.",
-    "specs": [
-      "12 April 1981",
-      "2 solid boosters",
-      "3 main engines"
-    ]
-  },
-  {
-    "id": "sts-6-stack",
-    "title": "Challenger",
-    "detail": "LAUNCH STACK / STS-6",
-    "group": "spacecraft",
-    "year": "1983",
-    "revision": "f11082d8bf55a031",
-    "blurb": "Challenger’s first launch introduced a lightweight external tank. It weighed about 10,000 pounds less empty than Columbia’s tank on STS-1.",
-    "specs": [
-      "4 April 1983",
-      "Pad 39A",
-      "TDRS-A payload"
-    ]
-  },
-  {
-    "id": "sts-26-stack",
-    "title": "Discovery",
-    "detail": "LAUNCH STACK / STS-26",
-    "group": "spacecraft",
-    "year": "1988",
-    "revision": "a96ea14613830aa1",
-    "blurb": "Discovery flew with redesigned solid rocket boosters. The satellite in its bay rode a separate two-stage rocket after the crew released it in orbit.",
-    "specs": [
-      "29 September 1988",
-      "Pad 39B",
-      "TDRS-C payload"
-    ]
-  },
-  {
-    "id": "sts-134-stack",
-    "title": "Endeavour",
-    "detail": "LAUNCH STACK / STS-134",
-    "group": "spacecraft",
-    "year": "2011",
-    "revision": "2f46948ee655d8d2",
-    "blurb": "Endeavour lifted a cosmic-ray detector and a carrier loaded with spare equipment into orbit. Both loads stayed aboard the International Space Station.",
-    "specs": [
-      "16 May 2011",
-      "Pad 39A",
-      "AMS-02 and ELC-3"
-    ]
-  },
-  {
-    "id": "sts-135-stack",
-    "title": "Atlantis",
-    "detail": "LAUNCH STACK / STS-135",
-    "group": "spacecraft",
-    "year": "2011",
-    "revision": "ebd481f0417fe47e",
-    "blurb": "The last pair of Shuttle boosters helped Atlantis lift a pressurized cargo module to orbit. The module rode inside the bay beneath the closed payload doors.",
-    "specs": [
-      "8 July 2011",
-      "Pad 39A",
-      "Raffaello module"
-    ]
-  },
-  {
     "id": "gemini-viii",
     "title": "Gemini VIII",
     "detail": "GT-8 / FIRST ORBITAL DOCKING",
     "group": "spacecraft",
     "year": "1966",
-    "revision": "9e1620970cd2a58d",
+    "revision": "8dcdd387d34f4f34",
     "blurb": "Neil Armstrong and Dave Scott achieved the first docking in orbit. A stuck thruster on Gemini sent the joined vehicles into a roll and forced an early return.",
     "specs": [
       "16 March 1966",
@@ -1110,7 +823,7 @@
     "detail": "GATV-5003 / GEMINI VIII",
     "group": "spacecraft",
     "year": "1966",
-    "revision": "fd8e62ab7c0d11c2",
+    "revision": "f7c797046804b8f9",
     "blurb": "An Atlas launched this uncrewed target ahead of Gemini VIII. Its docking collar received the nose of Armstrong and Scott’s spacecraft.",
     "specs": [
       "16 March 1966",
@@ -1124,7 +837,7 @@
     "detail": "AS-506 / APOLLO 11",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "1d26715713c0e010",
+    "revision": "f37684d9001a3cf3",
     "blurb": "Five F-1 engines lifted Apollo 11 from Kennedy’s Pad 39A. The third stage fired twice, first to reach Earth orbit and then to send the crew toward the Moon.",
     "specs": [
       "16 July 1969",
@@ -1138,7 +851,7 @@
     "detail": "APOLLO 11 / CSM-107",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "fe11edf3125800e3",
+    "revision": "fcebc43f0f539ebc",
     "blurb": "Michael Collins flew Columbia alone around the Moon while his crewmates explored the surface. Only the conical command module returned through Earth’s atmosphere.",
     "specs": [
       "CSM-107",
@@ -1152,7 +865,7 @@
     "detail": "APOLLO 11 / LM-5",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "ba2f9ee06973eaf3",
+    "revision": "4752b8c0df99d62d",
     "blurb": "Eagle’s descent stage doubled as a launch platform. When Armstrong and Aldrin lifted off to rejoin Columbia, the legs and ladder stayed at Tranquility Base.",
     "specs": [
       "LM-5",
@@ -1544,7 +1257,7 @@
     "detail": "CVS-39 / STARBOARD BOW",
     "group": "carrier",
     "year": "",
-    "revision": "74e30bf473745688",
+    "revision": "753f67ab99430c5c",
     "blurb": "A Marine helicopter brought Alan Shepard and Freedom 7 back to Lake Champlain. The island stands to starboard of a straight flight deck.",
     "specs": [
       "Essex class",
@@ -1553,26 +1266,12 @@
     ]
   },
   {
-    "id": "uss-lake-champlain-cvs-39-port-quarter",
-    "title": "USS Lake Champlain",
-    "detail": "CVS-39 / PORT QUARTER",
-    "group": "carrier",
-    "year": "",
-    "revision": "551380e65d903267",
-    "blurb": "Looking forward from the port quarter, the landing area runs straight toward the bow. Three aircraft lifts connect the flight deck to the hangar.",
-    "specs": [
-      "CVS-39",
-      "Straight deck",
-      "3 aircraft lifts"
-    ]
-  },
-  {
     "id": "uss-randolph-cvs-15-starboard-bow",
     "title": "USS Randolph",
     "detail": "CVS-15 / STARBOARD BOW",
     "group": "carrier",
     "year": "",
-    "revision": "47a29eeff52b55c8",
+    "revision": "fa435de472fee1b2",
     "blurb": "Randolph received Gus Grissom after the hatch blew on Liberty Bell 7. The recovery helicopter had to release the flooded capsule into the Atlantic.",
     "specs": [
       "Essex class",
@@ -1581,26 +1280,12 @@
     ]
   },
   {
-    "id": "uss-randolph-cvs-15-port-quarter",
-    "title": "USS Randolph",
-    "detail": "CVS-15 / PORT QUARTER",
-    "group": "carrier",
-    "year": "",
-    "revision": "4a0ea55101e8abcf",
-    "blurb": "The angled landing strip projects over the port side, leaving the bow clear. A deck-edge lift sits on each side of the ship.",
-    "specs": [
-      "CVS-15",
-      "Angled deck",
-      "3 aircraft lifts"
-    ]
-  },
-  {
     "id": "uss-hornet-cvs-12",
     "title": "USS Hornet",
     "detail": "CVS-12 / APOLLO 11 RECOVERY",
     "group": "carrier",
     "year": "1969",
-    "revision": "a5a3648aa7e56969",
+    "revision": "9bdcc41c818580ad",
     "blurb": "Hornet recovered Apollo 11 in the Pacific. The open lattice crane beside the island lifted Columbia aboard after the crew left the capsule.",
     "specs": [
       "24 July 1969",
@@ -1614,7 +1299,7 @@
     "detail": "DD-841 / FRIENDSHIP 7 RECOVERY",
     "group": "carrier",
     "year": "1962",
-    "revision": "9175b662633245ea",
+    "revision": "2cd005e1f2437a16",
     "blurb": "John Glenn was still inside Friendship 7 when Noa hoisted the capsule aboard. The destroyer used its aft starboard whaleboat davit for the lift.",
     "specs": [
       "20 February 1962",
@@ -1628,7 +1313,7 @@
     "detail": "CANAVERAL / TURNING BASIN",
     "group": "carrier",
     "year": "1981",
-    "revision": "3fa565fbc40a11e2",
+    "revision": "dde5b43d2f1f04f4",
     "blurb": "This sandbox harbor tug combines features of two Kennedy workboats. Tire fenders cushion the hull when the tug pushes against a barge.",
     "specs": [
       "Single screw",
@@ -1642,7 +1327,7 @@
     "detail": "EXTERNAL TANK BARGE / 266 FT",
     "group": "carrier",
     "year": "1999",
-    "revision": "ba975b4128d0c9d7",
+    "revision": "5d74af68afeb7024",
     "blurb": "Pegasus carried Shuttle external tanks from Michoud to Kennedy under a corrugated cover. This is the original hull, before NASA lengthened it for the Space Launch System.",
     "specs": [
       "1999 configuration",
@@ -1656,7 +1341,7 @@
     "detail": "1957 / FORDOR SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "0206ae7b35ceafec",
+    "revision": "b02c9c2e3f0b79ff",
     "blurb": "Ford called this four-door body the Fordor. It shares a model year with the Country Sedan wagon in the LC-5 parking lot.",
     "specs": [
       "Four doors",
@@ -1670,7 +1355,7 @@
     "detail": "BEETLE / TWO-DOOR SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "6a4b8a19ac74253a",
+    "revision": "8dd787a886142405",
     "blurb": "When the main supply runs dry, the driver can turn a tap to draw the last five litres from the same tank.",
     "specs": [
       "36 hp rear engine",
@@ -1684,7 +1369,7 @@
     "detail": "1959 / DELUXE CLUB SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "9c2c23330df36767",
+    "revision": "cb61e1df956c506f",
     "blurb": "Two colours pick out the American’s compact body. Under the hood, the valves sit beside the cylinders in the block.",
     "specs": [
       "100 in wheelbase",
@@ -1698,8 +1383,8 @@
     "detail": "1960 / REAR-ENGINE SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "ff478f06a77a8411",
-    "blurb": "Open the rear lid to find the Corvair’s air-cooled six. This version pairs it with a manual gearbox.",
+    "revision": "aa36a3ffec30bb0b",
+    "blurb": "The Corvair carries its spare wheel up front and an air-cooled flat six behind the rear seat. This four-door 700 has a three-speed manual gearbox.",
     "specs": [
       "80 hp gross",
       "Three forward speeds",
@@ -1712,7 +1397,7 @@
     "detail": "1956 / TOWN SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "8b8afb4f88c69bc8",
+    "revision": "6502f993e00a54cc",
     "blurb": "The LC-5 Town Sedan carries Ford’s six-cylinder engine. Its tank holds half a gallon less than the F-100’s.",
     "specs": [
       "223 cu in six",
@@ -1721,26 +1406,12 @@
     ]
   },
   {
-    "id": "ford-sedan-1956-green-finish",
-    "title": "Ford Sedan",
-    "detail": "1956 / GREEN FINISH",
-    "group": "ground",
-    "year": "",
-    "revision": "5d2404558daba3e0",
-    "blurb": "This green Ford shares the Town Sedan’s running gear. The finish is an interpretation of the cars parked at the Cape.",
-    "specs": [
-      "223 cu in six",
-      "17.5 US gal tank",
-      "Simulated 0–30 mph in 3.5 s"
-    ]
-  },
-  {
     "id": "chevrolet-biscayne-1959-blue-finish",
     "title": "Chevrolet Biscayne",
     "detail": "1959 / BLUE FINISH",
     "group": "ground",
     "year": "",
-    "revision": "14748a0610953404",
+    "revision": "2b133e71d9dc403d",
     "blurb": "The blue Biscayne’s Powerglide makes just one upshift on its way to highway speed.",
     "specs": [
       "235 cu in six",
@@ -1749,26 +1420,12 @@
     ]
   },
   {
-    "id": "chevrolet-biscayne-1959-white-finish",
-    "title": "Chevrolet Biscayne",
-    "detail": "1959 / WHITE FINISH",
-    "group": "ground",
-    "year": "",
-    "revision": "cc1e56e54412b2b4",
-    "blurb": "The white Biscayne gets help pulling away from a stop. Its torque converter can more than double engine torque at stall.",
-    "specs": [
-      "235 cu in six",
-      "Powerglide automatic",
-      "2.10:1 stall multiplication"
-    ]
-  },
-  {
     "id": "ford-country-sedan-1957-station-wagon",
     "title": "Ford Country Sedan",
     "detail": "1957 / STATION WAGON",
     "group": "ground",
     "year": "",
-    "revision": "f2bd388963f27c60",
+    "revision": "d2560d71ea0c559e",
     "blurb": "The stainless strip dips across the rear doors and rises over the back wheels. This six-passenger wagon has two bench seats, a split tailgate and Ford’s standard Mileage Maker six.",
     "specs": [
       "223 cu in inline six",
@@ -1782,7 +1439,7 @@
     "detail": "1960 / CARRYALL",
     "group": "ground",
     "year": "",
-    "revision": "163b0ce0626b51c5",
+    "revision": "3fc36a04ec0f0f43",
     "blurb": "A liftgate and drop-down tailgate open onto three rows of seats. This two-wheel-drive Carryall has a 115-inch wheelbase and a 235 cu in straight-six.",
     "specs": [
       "Series 10",
@@ -1796,7 +1453,7 @@
     "detail": "1957–60 / ENCLOSED BODY",
     "group": "ground",
     "year": "",
-    "revision": "1ac8b5c4b5e9140c",
+    "revision": "cb9ca90851e83a2e",
     "blurb": "An enclosed service body takes the place of the open pickup bed. The extra bodywork costs two seconds to 60 mph in the simulation.",
     "specs": [
       "223 cu in six",
@@ -1810,7 +1467,7 @@
     "detail": "1957–60 / TOW PICKUP 1",
     "group": "ground",
     "year": "",
-    "revision": "64bec343b6a0b129",
+    "revision": "f2763aca403ec137",
     "blurb": "The Flareside’s rear fenders sit outside the box, leaving a step between each fender and the cab.",
     "specs": [
       "1957–60 body",
@@ -1819,26 +1476,12 @@
     ]
   },
   {
-    "id": "ford-f-100-flareside-1957-60-tow-pickup-2",
-    "title": "Ford F-100 Flareside",
-    "detail": "1957–60 / TOW PICKUP 2",
-    "group": "ground",
-    "year": "",
-    "revision": "150a7e02ea94521a",
-    "blurb": "The second tow pickup gives a clear view of the narrow bed between the projecting rear fenders. Both LC-5 pickups use the same six-cylinder engine.",
-    "specs": [
-      "223 cu in six",
-      "18 US gal tank",
-      "Simulated 0–60 mph in 12.3 s"
-    ]
-  },
-  {
     "id": "m275-tractor-6-6-olive-finish",
     "title": "M275 Tractor",
     "detail": "6 × 6 / OLIVE FINISH",
     "group": "ground",
     "year": "",
-    "revision": "b640337e869153a2",
+    "revision": "1cc88726947daf57",
     "blurb": "The short olive tractor shows the military chassis beneath the Cape’s trailer rigs. All three axles are driven.",
     "specs": [
       "Gasoline M275",
@@ -1852,7 +1495,7 @@
     "detail": "LC-5 / MOBILE AERIAL TOWER",
     "group": "ground",
     "year": "",
-    "revision": "dfbaec56c6b7d2af",
+    "revision": "e0a2a08ea7d9ac5b",
     "blurb": "A truck-mounted boom brought a work platform up alongside the Redstone. The model borrows M275 engine data for the unidentified powerplant.",
     "specs": [
       "International R-series styling",
@@ -1866,7 +1509,7 @@
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
     "year": "",
-    "revision": "d764bddc9498ace3",
+    "revision": "4ad008fc0936b1b8",
     "blurb": "NASA’s emergency plan put two fire engines on call for the pad. The enclosed cab follows a Ward LaFrance military pumper of the period.",
     "specs": [
       "Representative 750-series body",
@@ -1880,7 +1523,7 @@
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
     "year": "",
-    "revision": "0be34e3b2cfdba2e",
+    "revision": "6bc25f76a39e1033",
     "blurb": "The second pumper carries steps that project beside the pump controls. The game includes those steps in the truck’s clearance on narrow approaches.",
     "specs": [
       "One of two LC-5 pumpers",
@@ -1894,7 +1537,7 @@
     "detail": "FIRE SUPPORT / TANKER 2",
     "group": "ground",
     "year": "",
-    "revision": "33fac36cc9d7ffe2",
+    "revision": "a97b7d0467d9e7ca",
     "blurb": "A water truck backed up both pumpers. A full tank adds more than four tons to the weight of the truck.",
     "specs": [
       "1,000 US gal model capacity",
@@ -1908,7 +1551,7 @@
     "detail": "LC-5 / LIQUID OXYGEN",
     "group": "ground",
     "year": "",
-    "revision": "cbb15eb02019ecb6",
+    "revision": "1a9d5be2e03f0a25",
     "blurb": "The countdown called for liquid oxygen topping to stop one minute before launch. Three bands hold the trailer’s white tank above the deck.",
     "specs": [
       "Model deck 26 × 8 ft",
@@ -1922,7 +1565,7 @@
     "detail": "LC-5 / 60-INCH CARBON ARC",
     "group": "ground",
     "year": "",
-    "revision": "82dd2d40a61dc242",
+    "revision": "079211a15b2fa797",
     "blurb": "Searchlights lit LC-5 during the night count. Half an hour before Liberty Bell 7 lifted off, crews shut them down to clear telemetry interference.",
     "specs": [
       "Carbon arc type assumed",
@@ -1936,7 +1579,7 @@
     "detail": "LC-5 / MOBILE STALL",
     "group": "ground",
     "year": "",
-    "revision": "17026624260952e3",
+    "revision": "b97f1f1549533d0c",
     "blurb": "A May 1961 photograph shows the emergency shower on the pad. White tubing frames an open passage so a worker can enter from either side.",
     "specs": [
       "Mobile stall",
@@ -1950,7 +1593,7 @@
     "detail": "LC-5 / SINGLE AXLE",
     "group": "ground",
     "year": "",
-    "revision": "1998e56ae130a7fe",
+    "revision": "2b77f373fc8e5046",
     "blurb": "Behind the blast screen, a small orange cylinder rests in saddles on a two-wheeled cart.",
     "specs": [
       "Single axle",
@@ -1964,7 +1607,7 @@
     "detail": "MERCURY / M275 & TRAILER",
     "group": "ground",
     "year": "",
-    "revision": "3601edef76015b78",
+    "revision": "a6f59fe807576159",
     "blurb": "A Mercury photograph shows the SP-No 1 lettering beside the parked service structure. The white trailer rides behind a military tractor.",
     "specs": [
       "M275 tractor",
@@ -1973,26 +1616,12 @@
     ]
   },
   {
-    "id": "m275-tractor-6-6-nasa-transfer",
-    "title": "M275 Tractor",
-    "detail": "6 × 6 / NASA TRANSFER",
-    "group": "ground",
-    "year": "",
-    "revision": "6126ab5bcc16c41d",
-    "blurb": "July 1961 photographs show a white M275 towing the transfer van to Pad 5. Its fifth wheel sits just ahead of the midpoint between the rear axles.",
-    "specs": [
-      "6×6 drive",
-      "50 US gal gasoline tank",
-      "Simulated 0–30 mph in 20.4 s"
-    ]
-  },
-  {
     "id": "nasa-tv-no-1-mercury-crew-transfer",
     "title": "NASA TV No 1",
     "detail": "MERCURY / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "7d1003ccd976d395",
+    "revision": "a53e017a66326e4b",
     "blurb": "Gus Grissom rode to the pad in a semitrailer. Look for the rounded front, roof unit and broad feet on the landing legs.",
     "specs": [
       "Mercury-Redstone 4",
@@ -2006,7 +1635,7 @@
     "detail": "GEMINI III / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "edfd641eb3477d86",
+    "revision": "6c112b0d9940ffe6",
     "blurb": "Gus Grissom and John Young rode to Pad 19 in this short-cab van. A split windshield slopes back beneath the tall crew compartment.",
     "specs": [
       "Gemini III · 23 March 1965",
@@ -2020,7 +1649,7 @@
     "detail": "APOLLO 7 / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "552953f7d4b57d9f",
+    "revision": "4df4076bc2070012",
     "blurb": "Apollo 7’s crew boarded through the rear door at the Manned Spacecraft Operations Building. The countdown called for the coach to leave for Pad 34 with 2 hours 46 minutes to go.",
     "specs": [
       "11 October 1968",
@@ -2034,7 +1663,7 @@
     "detail": "1967 / CAPE STUDY",
     "group": "ground",
     "year": "",
-    "revision": "dc6203e5a95ee87f",
+    "revision": "d0ef66809097e220",
     "blurb": "Four grille openings identify the front of this Cape pickup study. Chains support the lowered tailgate at the other end of the short box.",
     "specs": [
       "114 in wheelbase assumed",
@@ -2048,7 +1677,7 @@
     "detail": "APOLLO / LUNAR SURFACE",
     "group": "ground",
     "year": "",
-    "revision": "b5a93b31b88e3bac",
+    "revision": "50d7162dc95c9f17",
     "blurb": "David Scott and Jim Irwin took the first lunar rover to Hadley Rille on Apollo 15. The seated figure wears an earlier suit.",
     "specs": [
       "Apollo 15 · 1971",
@@ -2062,7 +1691,7 @@
     "detail": "M2-F1 / TOW CAR",
     "group": "ground",
     "year": "1963",
-    "revision": "e965fd523d08ab19",
+    "revision": "e2072067a657ec49",
     "blurb": "NASA towed the M2-F1 lifting body across the dry lake at Edwards with a modified Pontiac. Milt Thompson raised its nose during an April trial.",
     "specs": [
       "1963 Catalina",
@@ -2071,26 +1700,12 @@
     ]
   },
   {
-    "id": "gemini-stake-body",
-    "title": "Observation Truck Bed",
-    "detail": "GEMINI VI / STAKE BODY",
-    "group": "ground",
-    "year": "1965",
-    "revision": "9eeeeac8c013e699",
-    "blurb": "Observers watched the scrubbed Gemini VI launch attempt from a stake bed at Pad 19. Only the removable body could be identified.",
-    "specs": [
-      "12 December 1965",
-      "Estimated deck length 12 ft",
-      "NASA S65-61916"
-    ]
-  },
-  {
     "id": "kloader-25k",
     "title": "25K K-Loader",
     "detail": "USAF / CARGO TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "55ac748383ed483c",
+    "revision": "e566c79c448d8eea",
     "blurb": "The loader brings its roller deck level with the aircraft so crews can slide loaded pallets straight into the hold.",
     "specs": [
       "25,000 lb capacity class",
@@ -2104,7 +1719,7 @@
     "detail": "USAF / FLIGHT LINE",
     "group": "ground",
     "year": "",
-    "revision": "b3495424b0241909",
+    "revision": "789ea4536bfa1363",
     "blurb": "A tandem-axle tanker carries fuel to aircraft on the apron. This reconstruction combines features of early Air Force refuelers.",
     "specs": [
       "5,000 US gal tank",
@@ -2118,7 +1733,7 @@
     "detail": "STS-1 RECOVERY / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "96af8f79ed1090f3",
+    "revision": "dc553f695624053a",
     "blurb": "The open Paymover hitched its tow bar at the end opposite the chevrons. NASA also photographed a cabbed tractor at Edwards.",
     "specs": [
       "International Hough type",
@@ -2132,7 +1747,7 @@
     "detail": "USAF FIRE RESCUE / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "3ef5b8ce6fe9a7ba",
+    "revision": "4d177e8fd12843d9",
     "blurb": "The lime Oshkosh carries water turrets at roof and bumper height. Its place in the STS-1 recovery convoy is assumed.",
     "specs": [
       "USAF P-4",
@@ -2146,7 +1761,7 @@
     "detail": "FORD F-350 / NA-4184 / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "75219271d88411d6",
+    "revision": "9499992b6926064e",
     "blurb": "The Ford’s cab tucked underneath Columbia to bring an enclosed landing alongside the hatch. The NA-4184 plate is visible in recovery photographs.",
     "specs": [
       "1978–79 F-350",
@@ -2160,7 +1775,7 @@
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "5b10eadbde419410",
+    "revision": "c2e42f025f7d9e20",
     "blurb": "Red hoses mark out the purge rig in the line of white tractors at Edwards. Its boom swings out from the flatbed to serve the orbiter.",
     "specs": [
       "Mack cab-over",
@@ -2174,7 +1789,7 @@
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "3ad6b2a9d72cf3ab",
+    "revision": "ede208d7daf41559",
     "blurb": "The coolant rig supported Columbia’s thermal control systems after landing. Its trailer carries a swivelling boom with an estimated telescoping section.",
     "specs": [
       "Mack cab-over",
@@ -2188,7 +1803,7 @@
     "detail": "FORD CLUB WAGON / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "4433e949eb4bc5fb",
+    "revision": "5feae180298101e1",
     "blurb": "Two powder blue Club Wagons stand beside Columbia in NASA’s photograph of the recovery convoy. The beacon rises just above the roof.",
     "specs": [
       "Ford Club Wagon",
@@ -2202,7 +1817,7 @@
     "detail": "FORD ECONOLINE / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "eeb6229e883dd361",
+    "revision": "b30ee3e7df2f007d",
     "blurb": "Paired doors open at the side and rear of the Econoline. Its support equipment is a sandbox interpretation of a period Ford van.",
     "specs": [
       "138 in wheelbase assumed",
@@ -2216,7 +1831,7 @@
     "detail": "FORD F-SERIES / EDWARDS AFB",
     "group": "ground",
     "year": "1981",
-    "revision": "539d460ac8180998",
+    "revision": "25bfc72aee731b4c",
     "blurb": "The tall aerial on this Ford reaches well above the roof. The recovery equipment is an imagined fit for a period pickup.",
     "specs": [
       "133 in wheelbase",
@@ -2230,7 +1845,7 @@
     "detail": "KENNEDY / TRACKED TRANSPORT",
     "group": "ground",
     "year": "",
-    "revision": "7a6a09fb8073cbd6",
+    "revision": "49ea915039bd1be4",
     "blurb": "The crawler carried the Shuttle and its mobile launch platform from the Vehicle Assembly Building to the pad. Eight track belts spread the load across the crawlerway.",
     "specs": [
       "131 × 114 ft",
@@ -3666,7 +3281,7 @@
     "detail": "USAF / Aerial refueling",
     "group": "aircraft",
     "year": "",
-    "revision": "9d692b331e64ca92",
+    "revision": "92adc40c1ee23c1c",
     "blurb": "The Q carried JP-7 for the Blackbird. In the sandbox, fly the tanker, take the receiver’s controls or lie prone at the tail window and guide the boom into position.",
     "specs": [
       "Flying boom",
@@ -3680,7 +3295,7 @@
     "detail": "Baikonur / Sandbox",
     "group": "ground",
     "year": "",
-    "revision": "91c1c480f70724ad",
+    "revision": "be0ed51d8cd574cd",
     "blurb": "A GAZ-69 carried staff around the range. This open utility vehicle has a side-mounted spare and rear benches. Its parking spot near Site 1 is a sandbox choice.",
     "specs": [
       "Three forward gears",
@@ -3694,7 +3309,7 @@
     "detail": "Baikonur / Crew coach",
     "group": "ground",
     "year": "",
-    "revision": "fb2ac77dfc7def38",
+    "revision": "1fafe792b1267a0d",
     "blurb": "A converted LAZ carried the cosmonauts to the pad. This sandbox reconstruction has a rear engine and a pair of chairs for suited passengers behind the driver.",
     "specs": [
       "Five forward gears",
@@ -3708,7 +3323,7 @@
     "detail": "L36 427 / M40 coupe",
     "group": "ground",
     "year": "1969",
-    "revision": "4fc49d935355c03c",
+    "revision": "3bc9ac680bdcdc0b",
     "blurb": "The 1969 Stingray hides four headlamps in the nose. Switch the lights on to raise them, or tip the hood forward for a view of the 427. This coupe joins the staff cars in the sandbox.",
     "specs": [
       "390 hp gross at 5,400 rpm",
@@ -3722,7 +3337,7 @@
     "detail": "Fictional / Sandbox",
     "group": "spacecraft",
     "year": "",
-    "revision": "9f77ab0ae70f2114",
+    "revision": "1538594978ae115c",
     "blurb": "A fictional expedition ship at the Skid Strip. Walk up the forward ramp to the bridge and turn the four engine pods from vertical lift to forward flight.",
     "specs": [
       "Fictional spacecraft",
@@ -3737,7 +3352,7 @@
     "detail": "3KA / No. 3",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "ad17c4c515d72d3b",
+    "revision": "c19c937b1b683327",
     "blurb": "Yuri Gagarin orbited Earth inside the spherical descent module. The instrument section below carried the braking engine that brought him home.",
     "specs": [
       "12 April 1961",
@@ -3751,7 +3366,7 @@
     "detail": "TWO-SEAT TRAINER / SANDBOX",
     "group": "aircraft",
     "year": "",
-    "revision": "7f3da2331ddadbbe",
+    "revision": "546a19617ee69af0",
     "blurb": "The instructor sits behind the student under a separate canopy. This F-5F wears the plain grey delivery finish available for a runway start at Edwards.",
     "specs": [
       "Tandem seats",
@@ -3765,7 +3380,7 @@
     "detail": "Edwards / 036",
     "group": "aircraft",
     "year": "",
-    "revision": "67c604666b723647",
+    "revision": "3860afa0b97c664e",
     "blurb": "Eight TF33 engines hang in pairs under the swept wings. Four twin-wheel trucks support the fuselage, with a small outrigger under each wing. The Edwards lineup is a sandbox arrangement.",
     "specs": [
       "Eight TF33 engines",
@@ -3779,7 +3394,7 @@
     "detail": "Edwards / 91-0383",
     "group": "aircraft",
     "year": "2024",
-    "revision": "5a81427d53d7ae60",
+    "revision": "790b187a64672352",
     "blurb": "The skull on the tail identifies the 416th Flight Test Squadron. This single-seat Falcon wears the markings photographed in October 2024, here with empty rails and no external tank.",
     "specs": [
       "Block 50D",
@@ -3793,7 +3408,7 @@
     "detail": "Ford F-150 XL / Edwards",
     "group": "ground",
     "year": "",
-    "revision": "66273116bca51f65",
+    "revision": "6bdfb10f3509da51",
     "blurb": "The blue stripe rises behind the rear doors of this four-door patrol truck. A Massachusetts Air National Guard pickup supplied the reference for this Edwards sandbox vehicle.",
     "specs": [
       "SuperCrew",
@@ -3807,7 +3422,7 @@
     "detail": "Ford F-150 XL / Edwards",
     "group": "ground",
     "year": "2017",
-    "revision": "1e08a9e9dd116c29",
+    "revision": "d986549846f025a8",
     "blurb": "Aircrews following the pickup see the guidance board above its short bed. The truck represents a Transient Alert assignment in the Edwards sandbox.",
     "specs": [
       "Flight line",
@@ -3821,7 +3436,7 @@
     "detail": "Ford F-150 XL / Edwards",
     "group": "ground",
     "year": "2017",
-    "revision": "2cd97c8252cdf884",
+    "revision": "6ac45e9ee7d2bd3d",
     "blurb": "This short-bed pickup shares a four-door cab with the patrol and flight-line trucks. It serves as a civilian work truck in the Edwards sandbox.",
     "specs": [
       "SuperCrew",
@@ -3835,7 +3450,7 @@
     "detail": "NMC-Wollard / Edwards",
     "group": "ground",
     "year": "",
-    "revision": "a79b6cb284f4eadf",
+    "revision": "e7220584058a2210",
     "blurb": "The driver sits low ahead of the front axle. Steering both axles in opposite directions tightens a turn. Turning them together lets the tug crab sideways.",
     "specs": [
       "400MB2C2",
@@ -3849,7 +3464,7 @@
     "detail": "Ford E-250 / Edwards",
     "group": "ground",
     "year": "2014",
-    "revision": "1e8045e5dc4a57fb",
+    "revision": "61f4c591326a9c06",
     "blurb": "The regular-length cargo van has two seats up front. Paired doors give crews access to the load floor from the curb or from the rear.",
     "specs": [
       "Two seats",
@@ -3863,7 +3478,7 @@
     "detail": "Vandenberg / 69-6623",
     "group": "aircraft",
     "year": "2004",
-    "revision": "10a392c31969b752",
+    "revision": "253f2e4cc2423a3e",
     "blurb": "This Twin Huey was at Vandenberg in October 2004. The model pairs its tail number with three-tone camouflage seen on the 76th Helicopter Squadron’s ramp in 2007.",
     "specs": [
       "Tail code HV",
@@ -3877,7 +3492,7 @@
     "detail": "Four-door sedan",
     "group": "ground",
     "year": "1985",
-    "revision": "61572754f4534728",
+    "revision": "769625eb558dc496",
     "blurb": "A vinyl half roof, wire wheel covers and whitewalls distinguish this civilian sedan. Its California plate and parking spots at Edwards and Vandenberg are fictional.",
     "specs": [
       "302 cu in V8",
@@ -4101,7 +3716,7 @@
     "detail": "289 V8 / Luxury hardtop",
     "group": "ground",
     "year": "1966",
-    "revision": "0307e6354b486fc3",
+    "revision": "2b8ef2e159e3fb0a",
     "blurb": "Open either door and tip the front bucket forward to reach the rear bench. This Candy Apple Red hardtop pairs Parchment trim with the five-dial dashboard and a floor-mounted Cruise-O-Matic selector.",
     "specs": [
       "289 cu in V8",
@@ -4110,152 +3725,12 @@
     ]
   },
   {
-    "id": "c131b-props",
-    "title": "Convair C-131B Samaritan",
-    "detail": "PROPELLERS / 53-7790",
-    "group": "aircraft",
-    "year": "",
-    "revision": "d5cfb97b3209b170",
-    "blurb": "The forward view shows the three blades on each radial engine and the cockpit windows above the round nose.",
-    "specs": []
-  },
-  {
-    "id": "f15a-profile",
-    "title": "McDonnell Douglas F-15A Eagle",
-    "detail": "SINGLE SEAT / LANGLEY",
-    "group": "aircraft",
-    "year": "",
-    "revision": "d0c09816b26723dd",
-    "blurb": "The windscreen stays fixed when the hood lifts. The curved frame behind the pilot moves with the hood.",
-    "specs": []
-  },
-  {
-    "id": "sr71-profile",
-    "title": "Lockheed SR-71A Blackbird",
-    "detail": "CANOPIES / NASA 844",
-    "group": "aircraft",
-    "year": "1997",
-    "revision": "cfb5278c80d35c66",
-    "blurb": "Two separate hoods break the upper contour of the forward fuselage. The pointed inlet cones sit outboard of the crew.",
-    "specs": []
-  },
-  {
-    "id": "sr71-hoods",
-    "title": "Lockheed SR-71A Blackbird",
-    "detail": "CREW STATIONS / NASA 844",
-    "group": "aircraft",
-    "year": "1997",
-    "revision": "c7f2ac7c62be4d48",
-    "blurb": "The pilot looks through the forward windshield. Smaller panes light the reconnaissance systems officer’s separate cockpit immediately behind it.",
-    "specs": []
-  },
-  {
-    "id": "sr71-inlet",
-    "title": "Lockheed SR-71A Blackbird",
-    "detail": "PORT INLET / NASA 844",
-    "group": "aircraft",
-    "year": "1997",
-    "revision": "ad86fc7e6dc91168",
-    "blurb": "The pointed spike moves along the axis of the inlet. This parked view shows the gap between the cone and the circular lip of the nacelle.",
-    "specs": []
-  },
-  {
-    "id": "c5m-stance",
-    "title": "Lockheed C-5M Super Galaxy",
-    "detail": "LANDING GEAR / 85-0003",
-    "group": "aircraft",
-    "year": "2014",
-    "revision": "62ce94f9e66ed7e4",
-    "blurb": "The low view separates the nose wheels from the four main trucks beneath the wing. The cargo visor is closed.",
-    "specs": []
-  },
-  {
-    "id": "nb52b-launch",
-    "title": "Boeing NB-52B",
-    "detail": "RIGHT WING / NASA 008",
-    "group": "aircraft",
-    "year": "",
-    "revision": "a36ae5409e41fe75",
-    "blurb": "Look between the inner engine pod and the fuselage for the launch pylon. The small wheel farther out supports the long wing on the ground.",
-    "specs": []
-  },
-  {
-    "id": "x15a2-skids",
-    "title": "North American X-15A-2",
-    "detail": "INSPECTION / 56-6671",
-    "group": "aircraft",
-    "year": "1967",
-    "revision": "d72919660b095cc2",
-    "blurb": "Two rear skids and a pair of nose wheels support the rocket plane. This inspection pose retains the tanks and dummy ramjet from before release.",
-    "specs": []
-  },
-  {
-    "id": "c47h-nose",
-    "title": "Douglas C-47H",
-    "detail": "NOSE / NASA 017",
-    "group": "aircraft",
-    "year": "1963",
-    "revision": "859d14896080c075",
-    "blurb": "The tailwheel gives the parked Skytrain its nose-high stance. The flat windshield panes sit above the rounded nose.",
-    "specs": []
-  },
-  {
-    "id": "tf1-cabin",
-    "title": "Grumman TF-1 Trader",
-    "detail": "TRANSPORT CABIN / FREEDOM 7",
-    "group": "aircraft",
-    "year": "1961",
-    "revision": "c3bf853808c54f26",
-    "blurb": "A longer stretch of deep fuselage makes room for passengers and cargo behind the pilot seats. The cockpit and engine nacelles retain the family resemblance.",
-    "specs": []
-  },
-  {
-    "id": "sa16-hull",
-    "title": "Grumman SA-16 Albatross",
-    "detail": "PLANING HULL / AURORA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "1fbbe75a5cc16652",
-    "blurb": "The bottom of the boat hull steps up behind the main wheels. The outboard floats hang beneath the wing.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-props",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "PROPELLERS / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "b207febc7ff0d7a4",
-    "blurb": "Each of the four propellers has four blades. In the simulator they turn together about their individual roots as the crew feathers an engine. The orange nose follows a period comparison aircraft.",
-    "specs": []
-  },
-  {
-    "id": "pby5a-waist",
-    "title": "Consolidated PBY-5A Catalina",
-    "detail": "WAIST BLISTERS / RESCUE FIT",
-    "group": "aircraft",
-    "year": "",
-    "revision": "3b9f050db32704f3",
-    "blurb": "The aft quarter reveals the bulging observation windows behind the high wing. This unarmed rescue configuration is a composite.",
-    "specs": []
-  },
-  {
-    "id": "sca905-front",
-    "title": "Boeing 747-100 SCA",
-    "detail": "HEAD ON / NASA 905",
-    "group": "aircraft",
-    "year": "1977",
-    "revision": "17adbeaeaf0c39f8",
-    "blurb": "Seen head on, the two swept wings rise together. The smaller vertical surfaces farther aft belong to the tail.",
-    "specs": []
-  },
-  {
     "id": "c141b",
     "title": "Lockheed C-141B Starlifter",
     "detail": "Dover / 64-0626",
     "group": "aircraft",
     "year": "2018",
-    "revision": "fcbcf632c04f6914",
+    "revision": "efd40d62bd270fd4",
     "blurb": "The B gained extra fuselage sections ahead of and behind the wing. This aircraft wears the European One camouflage photographed at the Air Mobility Command Museum. Parts of the pattern are estimated.",
     "specs": [
       "Stretched fuselage",
@@ -4269,7 +3744,7 @@
     "detail": "March ARB / 05-5139",
     "group": "aircraft",
     "year": "2008",
-    "revision": "73e6b7a20e818738",
+    "revision": "a9b3631b982ffda9",
     "blurb": "Winglets turn up above the four engines. The landing gear folds into fairings along the cargo hold. Photographs of 05-5139 at Santa Rosa supplied the exterior and hold. Other C-17As supplied the flight deck.",
     "specs": [
       "452nd Air Mobility Wing",
@@ -4283,7 +3758,7 @@
     "detail": "Orbital Test Vehicle / Vandenberg",
     "group": "aircraft",
     "year": "2012",
-    "revision": "27a7245b8630f76a",
+    "revision": "7116b5f635d118d4",
     "blurb": "The uncrewed spaceplane rests on twin nose wheels and two single main wheels. Its closed bay conceals a speculative payload installation. The exterior follows OTV-1 through OTV-3.",
     "specs": [
       "Uncrewed",
@@ -4292,92 +3767,12 @@
     ]
   },
   {
-    "id": "c5m-trucks",
-    "title": "Lockheed C-5M Super Galaxy",
-    "detail": "MAIN TRUCKS / 85-0003",
-    "group": "aircraft",
-    "year": "2014",
-    "revision": "df8d6a733da62738",
-    "blurb": "Two six-wheel trucks sit in tandem on each side of the cargo floor. The four main trucks carry 24 of the Galaxy’s 28 wheels.",
-    "specs": []
-  },
-  {
-    "id": "tf1-nose",
-    "title": "Grumman TF-1 Trader",
-    "detail": "FORWARD FUSELAGE / FREEDOM 7",
-    "group": "aircraft",
-    "year": "1961",
-    "revision": "18806d1e13c97567",
-    "blurb": "The Trader shares its forward fuselage with the Tracker. Behind the flight deck the body deepens to accommodate passengers and cargo. Nose fittings are estimated from a surviving Trader.",
-    "specs": []
-  },
-  {
-    "id": "pby5a-wheel",
-    "title": "Consolidated PBY-5A Catalina",
-    "detail": "MAIN WHEEL / AMPHIBIOUS GEAR",
-    "group": "aircraft",
-    "year": "",
-    "revision": "d9c94f7b76df462b",
-    "blurb": "The main wheels retract into pockets on the sides of the hull. The eight openings around each hub follow photographs of preserved Catalinas.",
-    "specs": []
-  },
-  {
-    "id": "sca905-deck",
-    "title": "NASA 905",
-    "detail": "UPPER DECK / SHUTTLE CARRIER",
-    "group": "aircraft",
-    "year": "1977",
-    "revision": "c0a1eb23a39fbc36",
-    "blurb": "The flight deck sits high above the nose. Behind it, the upper deck tapers into the fuselage ahead of the orbiter mounts.",
-    "specs": []
-  },
-  {
-    "id": "c17a-stance",
-    "title": "Boeing C-17A Globemaster III",
-    "detail": "Landing gear / 05-5139",
-    "group": "aircraft",
-    "year": "2008",
-    "revision": "5150f61d05331b77",
-    "blurb": "Each side of the cargo hold carries two groups of three wheels. The curved gear door partly covers the outer hubs.",
-    "specs": []
-  },
-  {
-    "id": "c141b-aft",
-    "title": "Lockheed C-141B Starlifter",
-    "detail": "Aft quarter / 64-0626",
-    "group": "aircraft",
-    "year": "2018",
-    "revision": "6f7afc55ec23feef",
-    "blurb": "The fuselage rises behind the landing gear to make room for the rear loading ramp. The high tail leaves the cargo entrance clear.",
-    "specs": []
-  },
-  {
-    "id": "c141b-gear",
-    "title": "Lockheed C-141B Starlifter",
-    "detail": "Main wheels / 64-0626",
-    "group": "aircraft",
-    "year": "2018",
-    "revision": "d075e5348a62a892",
-    "blurb": "Two pairs of tyres ride on a walking beam beneath each fairing. The model uses an estimated path for retraction.",
-    "specs": []
-  },
-  {
-    "id": "x37b-gear",
-    "title": "Boeing X-37B",
-    "detail": "Landing gear / OTV",
-    "group": "aircraft",
-    "year": "2012",
-    "revision": "fccc2adcb5df0704",
-    "blurb": "A low view shows the twin nose wheels, the open gear doors and the gap beneath the dark belly tiles. The payload bay stays closed.",
-    "specs": []
-  },
-  {
     "id": "lot-cts-v",
     "title": "Cadillac CTS-V",
     "detail": "Twin-turbo V8 / Edwards",
     "group": "ground",
     "year": "2019",
-    "revision": "5149eb3414ad9f8c",
+    "revision": "9151a2bcd4d6c674",
     "blurb": "Two turbochargers replace the factory supercharger in this fictional 1,200 hp build. Find the white sedan at the Edwards Exchange and watch the boost gauge as the turbos spool up.",
     "specs": [
       "416 cu in V8",
@@ -4386,223 +3781,18 @@
     ]
   },
   {
-    "id": "lot-crown-vic-trim",
-    "title": "Ford LTD Crown Victoria",
-    "detail": "Windshield and roof trim",
-    "group": "ground",
-    "year": "1985",
-    "revision": "95284a9532cbbac4",
-    "blurb": "A narrow stainless molding follows the windshield around the front pillar. Above the doors, a wider band marks the front edge of the vinyl half roof.",
-    "specs": []
-  },
-  {
-    "id": "lot-crown-vic-engine",
-    "title": "Ford LTD Crown Victoria",
-    "detail": "Fuel-injected 302 V8",
-    "group": "ground",
-    "year": "1985",
-    "revision": "12af6422cc0a0fe5",
-    "blurb": "The round air cleaner sits above the throttle body. A ribbed hose connects its snorkel to the wide intake duct beside the radiator.",
-    "specs": []
-  },
-  {
-    "id": "lot-crown-vic-underbody",
-    "title": "Ford LTD Crown Victoria",
-    "detail": "Driveline and exhaust",
-    "group": "ground",
-    "year": "1985",
-    "revision": "6c077675d03fee17",
-    "blurb": "A single driveshaft links the four-speed automatic to the live rear axle. The two exhaust pipes join ahead of the muffler on the passenger side.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-gear",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "TANDEM MAINS / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "1dc318543ad4d305",
-    "blurb": "Two single wheels sit in tandem on each side. They rise vertically into the fairings on separate struts. The well details are estimates based on other Hercules aircraft.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-nose",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "NOSE GEAR / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "f900ab59eba80ade",
-    "blurb": "The paired nose wheels swing forward into the belly. The forward door opens during travel and closes again with the gear down. The exact 1962 installation remains uncertain.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-cockpit",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "FLIGHT DECK / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "e5357b7150124297",
-    "blurb": "Four columns of engine instruments stand between the pilots. Here the engines are stopped. This layout is an estimate because the equipment fitted to each JC-130B on the Sigma 7 search remains unknown.",
-    "specs": []
-  },
-  {
-    "id": "uh1n-cockpit",
-    "title": "Bell UH-1N Twin Huey",
-    "detail": "Pilot and engine instruments / 69-6623",
-    "group": "aircraft",
-    "year": "2004",
-    "revision": "cec183fa519236f8",
-    "blurb": "The two engine columns sit beside the pilot’s instruments. The white OFF flag shows that the attitude indicator has no power. The layout draws on photographs of several USAF Twin Hueys.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-engine-panel",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "ENGINE INSTRUMENTS / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "08624f4c7948427b",
-    "blurb": "Each engine has its own column of eight instruments, from torque at the top to oil cooler flap position at the bottom. The simulator drives the hands separately. The scale markings are estimates.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-overhead",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "OVERHEAD / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "049b2f31739854dd",
-    "blurb": "The fuel panel sits between the electrical controls and the four red starter buttons. The layout draws on Hercules family photographs and manuals. The installation on the individual search aircraft remains uncertain.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-fire",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "FIRE HANDLES / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "619e3a14519c6521",
-    "blurb": "The four handles above the red starter buttons follow the engine order from left to right. On the inspection stand, the last handle pulled selects the engine that receives extinguishing agent. The small switch between the inner handles selects one of two bottles.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-radio",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "RADIO CONTROLS / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "8b85dc0aff89078e",
-    "blurb": "The forward pedestal carries two HF sets, a navigation receiver and a TACAN channel selector. Each pilot has a separate set of volume knobs and monitor switches for radio and interphone calls. The installation and calls are illustrative.",
-    "specs": []
-  },
-  {
-    "id": "jc130b-radio-aft",
-    "title": "Lockheed JC-130B Hercules",
-    "detail": "FLAP LEVER AND RADIOS / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "4fa47e9de37b4dce",
-    "blurb": "Two direction finders and the UHF and VHF radios flank the white flap lever. On the inspection stand the crew can listen for beacon identifiers and exchange simulated calls with ground stations.",
-    "specs": []
-  },
-  {
-    "id": "lot-country-sedan-front",
-    "title": "Ford Country Sedan",
-    "detail": "Headlamp brows and grille",
-    "group": "ground",
-    "year": "1957",
-    "revision": "ac1589fca06065c2",
-    "blurb": "An ivory brow curls over each round sealed beam. Below it, the parking lights sit between the horizontal bars of the grille.",
-    "specs": []
-  },
-  {
-    "id": "lot-country-sedan-tail",
-    "title": "Ford Country Sedan",
-    "detail": "Rear fins and split tailgate",
-    "group": "ground",
-    "year": "1957",
-    "revision": "2214a7cdbfe13ce6",
-    "blurb": "A chrome ring surrounds each round taillight at the foot of the fin. Between the fins, the glass swings up and the lower gate folds down to extend the load floor.",
-    "specs": [
-      "203.5 in closed",
-      "211.3 in with tailgate down"
-    ]
-  },
-  {
-    "id": "lot-country-sedan-dash",
-    "title": "Ford Country Sedan",
-    "detail": "Driver’s instruments",
-    "group": "ground",
-    "year": "1957",
-    "revision": "309cad919753cddd",
-    "blurb": "The speedometer follows the arch above the steering column. Fuel and temperature flank the scale, and a chrome horn ring curves below the two upper spokes.",
-    "specs": [
-      "120 mph scale",
-      "Three-spoke wheel"
-    ]
-  },
-  {
-    "id": "lot-country-sedan-engine",
-    "title": "Ford Country Sedan",
-    "detail": "Mileage Maker six",
-    "group": "ground",
-    "year": "1957",
-    "revision": "19d54127fcf1cc88",
-    "blurb": "The hood tips forward over the grille. Six plug leads run along the driver’s side of the 223, opposite the carburetor and air cleaner. The routing and finishes are estimates.",
-    "specs": [
-      "223 cu in",
-      "Inline six"
-    ]
-  },
-  {
-    "id": "lot-country-sedan-underbody",
-    "title": "Ford Country Sedan",
-    "detail": "Chassis and running gear",
-    "group": "ground",
-    "year": "1957",
-    "revision": "c09a82eff5cfa79b",
-    "blurb": "The propeller shaft runs down the center of the frame to the rear axle. The wagon rides on leaf springs at the rear and coils between the front control arms.",
-    "specs": [
-      "116 in wheelbase",
-      "11 in drums"
-    ]
-  },
-  {
-    "id": "lot-country-sedan-cargo",
-    "title": "Ford Country Sedan",
-    "detail": "Cargo deck and gate supports",
-    "group": "ground",
-    "year": "1957",
-    "revision": "1967863c9723d479",
-    "blurb": "The upper window rises on slotted stays. Below it, a folding arm on each side supports the tailgate as it drops level with the load floor.",
-    "specs": [
-      "Six-passenger model",
-      "Split tailgate"
-    ]
-  },
-  {
     "id": "lot-explorer",
     "title": "Ford Explorer XLT",
     "detail": "Four-wheel drive / Vandenberg",
     "group": "ground",
     "year": "2020",
-    "revision": "80321a46b75b9ebc",
+    "revision": "7afe659bda4064a4",
     "blurb": "The Explorer seats seven in three rows. The second row has three separately folding backrests. The white operations vehicle at Vandenberg is a fictional sandbox assignment.",
     "specs": [
       "2.3 L EcoBoost",
       "10-speed automatic",
       "20 in wheels"
     ]
-  },
-  {
-    "id": "yr13-cockpit",
-    "title": "Sikorsky UH-34D Seahorse",
-    "detail": "FLIGHT DECK STUDY / YR13 / SIGMA 7",
-    "group": "aircraft",
-    "year": "1962",
-    "revision": "954f07d15b6fbcd5",
-    "blurb": "A later Marine UH-34D photograph shows the curved glare shield and projecting instruments. The layout is estimated for YR13. The pointers illustrate a possible reading.",
-    "specs": []
   },
   {
     "id": "b747-100",
@@ -4616,20 +3806,6 @@
       "Four JT9D engines",
       "59.64 m span",
       "18 wheels"
-    ]
-  },
-  {
-    "id": "b747-100-cabin",
-    "title": "Boeing 747-100",
-    "detail": "MAIN DECK / UNFURNISHED",
-    "group": "aircraft",
-    "year": "",
-    "revision": "7168ad8cac3df112",
-    "blurb": "A spiral stair leads up to the flight deck. This unfurnished sandbox airframe leaves the floor tracks visible and the main deck clear for future layouts.",
-    "specs": [
-      "Five pairs of main doors",
-      "Two lower holds",
-      "Four crew stations"
     ]
   }
 ]
