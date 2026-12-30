@@ -5,7 +5,7 @@
     "detail": "ORBITER / STS-1",
     "group": "spacecraft",
     "year": "1981",
-    "revision": "f7945fdca644ea4e",
+    "revision": "ef1d57a7bc814eb6",
     "blurb": "John Young and Bob Crippen took Columbia on the first orbital Shuttle flight. Three tape recorders in the payload bay captured engineering data.",
     "specs": [
       "OV-102",
@@ -235,7 +235,7 @@
     "detail": "USAAF / 44-25419",
     "group": "aircraft",
     "year": "1944",
-    "revision": "dff746b6204832b4",
+    "revision": "ae6dcf2499f70596",
     "blurb": "The pilot sits in a short central pod between two engine booms. Olive drab panels break up the bare metal ahead of the windshield, as seen in a 1944 colour photograph.",
     "specs": [
       "P-38L-5-LO",
@@ -263,7 +263,7 @@
     "detail": "NASA 844 / DRYDEN",
     "group": "aircraft",
     "year": "1997",
-    "revision": "4958b07d7084ad2a",
+    "revision": "03998231b84877ec",
     "blurb": "The pilot sat ahead of the reconnaissance systems officer under separate canopies. NASA 844 appears here in its clean 1997 configuration without the LASRE experiment.",
     "specs": [
       "SR-71A",
@@ -683,7 +683,7 @@
     "detail": "MERCURY / MR-3",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "02a0bba3b4b8e9ad",
+    "revision": "22012dcca7413b85",
     "blurb": "Alan Shepard became the first American in space aboard Freedom 7. The capsule’s two small portholes gave him a narrower view than later Mercury pilots enjoyed.",
     "specs": [
       "5 May 1961",
@@ -697,7 +697,7 @@
     "detail": "MERCURY / MR-4",
     "group": "spacecraft",
     "year": "1961",
-    "revision": "02492548a186efd7",
+    "revision": "d404b4f721a45290",
     "blurb": "Gus Grissom had a new trapezoidal window directly in front of him. After splashdown the explosive hatch opened and Liberty Bell 7 sank.",
     "specs": [
       "21 July 1961",
@@ -711,7 +711,7 @@
     "detail": "MERCURY / MA-6",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "d888018556ac141e",
+    "revision": "40fcc7fb5ae4b819",
     "blurb": "A warning suggested that John Glenn’s heat shield might be loose. He kept the retrorocket pack strapped across it during reentry as a precaution.",
     "specs": [
       "20 February 1962",
@@ -725,7 +725,7 @@
     "detail": "MERCURY / MA-7",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "a90b7ca48ce64de0",
+    "revision": "a77ad2db97ffcf40",
     "blurb": "Scott Carpenter landed well beyond the planned recovery area. He climbed into a life raft to wait for the rescue helicopter.",
     "specs": [
       "24 May 1962",
@@ -739,7 +739,7 @@
     "detail": "MERCURY / MA-8",
     "group": "spacecraft",
     "year": "1962",
-    "revision": "d0b5e2cf5f5f36bc",
+    "revision": "ee1d828cefc7817a",
     "blurb": "Wally Schirra conserved fuel by letting Sigma 7 drift with its thrusters off for long stretches. His flight doubled Mercury’s previous orbit count for a single mission.",
     "specs": [
       "3 October 1962",
@@ -753,7 +753,7 @@
     "detail": "MERCURY / MA-9",
     "group": "spacecraft",
     "year": "1963",
-    "revision": "19dbd2f2694d5846",
+    "revision": "aaa713ec65e97767",
     "blurb": "Gordon Cooper spent more than a day in the last crewed Mercury capsule. Electrical failures near the end of the flight forced him to control reentry manually.",
     "specs": [
       "15 May 1963",
@@ -767,7 +767,7 @@
     "detail": "GT-3 / MOLLY BROWN",
     "group": "spacecraft",
     "year": "1965",
-    "revision": "637b9bcbb772b0b1",
+    "revision": "d293123871905259",
     "blurb": "Gus Grissom and John Young fired Molly Brown’s thrusters to change its orbit. It was the first time a crew had maneuvered a spacecraft into a different orbit.",
     "specs": [
       "23 March 1965",
@@ -781,7 +781,7 @@
     "detail": "CSM-101 / COMMAND & SERVICE MODULE",
     "group": "spacecraft",
     "year": "1968",
-    "revision": "37061016977518e6",
+    "revision": "9596dc600a79dcab",
     "blurb": "Apollo 7 tested the Block II command and service modules in Earth orbit. Its crew broadcast live television from the cabin on the first crewed Apollo mission.",
     "specs": [
       "11 October 1968",
@@ -795,7 +795,7 @@
     "detail": "APOLLO 15 / LUNAR MODULE",
     "group": "spacecraft",
     "year": "1971",
-    "revision": "650399ba8fcfb28e",
+    "revision": "c5f023b22badb5bb",
     "blurb": "Dave Scott and Jim Irwin landed Falcon near Hadley Rille. They unfolded the first Lunar Roving Vehicle from a bay in the descent stage.",
     "specs": [
       "30 July 1971 landing",
@@ -809,7 +809,7 @@
     "detail": "GT-8 / FIRST ORBITAL DOCKING",
     "group": "spacecraft",
     "year": "1966",
-    "revision": "8dcdd387d34f4f34",
+    "revision": "58fb11eca0c91d56",
     "blurb": "Neil Armstrong and Dave Scott achieved the first docking in orbit. A stuck thruster on Gemini sent the joined vehicles into a roll and forced an early return.",
     "specs": [
       "16 March 1966",
@@ -851,7 +851,7 @@
     "detail": "APOLLO 11 / CSM-107",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "fcebc43f0f539ebc",
+    "revision": "039afcbe23538a51",
     "blurb": "Michael Collins flew Columbia alone around the Moon while his crewmates explored the surface. Only the conical command module returned through Earth’s atmosphere.",
     "specs": [
       "CSM-107",
@@ -865,7 +865,7 @@
     "detail": "APOLLO 11 / LM-5",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "4752b8c0df99d62d",
+    "revision": "2a7f03bd14e5c465",
     "blurb": "Eagle’s descent stage doubled as a launch platform. When Armstrong and Aldrin lifted off to rejoin Columbia, the legs and ladder stayed at Tranquility Base.",
     "specs": [
       "LM-5",
@@ -879,7 +879,7 @@
     "detail": "MERCURY / MR-3 / MARK IV",
     "group": "crew",
     "year": "1961",
-    "revision": "834cd77a38873814",
+    "revision": "59efdf9d2b4737a4",
     "blurb": "Alan Shepard wore a silver pressure suit adapted from the Navy’s Mark IV. The seals at his wrists used zippers. Compare them with the rings on the Liberty Bell 7 suit.",
     "specs": [
       "Alan Shepard",
@@ -893,7 +893,7 @@
     "detail": "MERCURY / MR-4 / MARK IV",
     "group": "crew",
     "year": "1961",
-    "revision": "572f39099fa95648",
+    "revision": "204411c262c48dce",
     "blurb": "On Gus Grissom’s suit the gloves lock onto rings at the wrists. A small mirror hangs from the parachute harness high on the chest.",
     "specs": [
       "Gus Grissom",
@@ -907,7 +907,7 @@
     "detail": "MERCURY / MA-6 / MARK IV",
     "group": "crew",
     "year": "1962",
-    "revision": "40f6f2c8f6a7d33c",
+    "revision": "e6b4cfa75ad9b542",
     "blurb": "Look for the pale bezel around the wrist gauge and the connector on the right thigh. The reconstruction borrows the shape of John Glenn’s chest mirror from the MR-4 suit.",
     "specs": [
       "John Glenn",
@@ -921,7 +921,7 @@
     "detail": "MERCURY / MA-7 / MARK IV",
     "group": "crew",
     "year": "1962",
-    "revision": "2d2b1be83fdb2405",
+    "revision": "bd6c3c3ba7934a6c",
     "blurb": "Dark palms distinguish Scott Carpenter’s gloves. A rolled rubber dam sits below the helmet ring. The harness and chest mirror follow the Friendship 7 reconstruction.",
     "specs": [
       "Scott Carpenter",
@@ -935,7 +935,7 @@
     "detail": "MERCURY / MA-8 / MARK IV",
     "group": "crew",
     "year": "1962",
-    "revision": "ef502d2b57351973",
+    "revision": "69b12ef0d9ecc9b3",
     "blurb": "Wally Schirra’s boarding suit has a rolled neck dam and a pair of helmet microphones. The chest mirror is an estimate based on the earlier Friendship 7 suit.",
     "specs": [
       "Wally Schirra",
@@ -949,7 +949,7 @@
     "detail": "MERCURY / MA-9 / MARK IV",
     "group": "crew",
     "year": "1963",
-    "revision": "2b7a7d10c1fa7209",
+    "revision": "dc37034312232e88",
     "blurb": "Gordon Cooper’s suit has a connector on the right thigh and two helmet microphones. The model retains the quick-release wrist rings used on earlier flights.",
     "specs": [
       "Gordon Cooper",
@@ -963,7 +963,7 @@
     "detail": "MARK IV PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "4545bbb51b1b0eb2",
+    "revision": "35705eef8e9f7840",
     "blurb": "The female sandbox fitting keeps the Mercury helmet ring and wrist seals in place as the suit bends at the elbows and knees.",
     "specs": [
       "Mercury Mark IV",
@@ -977,7 +977,7 @@
     "detail": "G3C PRESSURE SUIT",
     "group": "crew",
     "year": "1965",
-    "revision": "344579eed7202372",
+    "revision": "60f0b21d35a7e273",
     "blurb": "Grissom and Young wore the white G3C inside Gemini III. The chest fittings connected each astronaut to the spacecraft’s life support system.",
     "specs": [
       "Gemini III, 1965",
@@ -991,7 +991,7 @@
     "detail": "G3C PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1965",
-    "revision": "8729c58be49593d0",
+    "revision": "82eb44a9f29677d1",
     "blurb": "The white harness crosses the torso between the helmet ring and waist. This sandbox version fits the G3C to the female crew model.",
     "specs": [
       "Gemini G3C",
@@ -1005,7 +1005,7 @@
     "detail": "A7L PRESSURE SUIT",
     "group": "crew",
     "year": "1968",
-    "revision": "f11189ad02db4f33",
+    "revision": "7ce9142bb3ca7d81",
     "blurb": "Apollo 7’s crew wore the A7L with a clear bubble helmet. Look for the grouped connectors where the spacecraft supplied oxygen to the suit.",
     "specs": [
       "Apollo 7, 1968",
@@ -1019,7 +1019,7 @@
     "detail": "A7L PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1968",
-    "revision": "b9d29b00fff54626",
+    "revision": "e57e83c947d29ecf",
     "blurb": "This female sandbox fitting follows Apollo 7’s cabin suit. The close-fitting neck ring supports a clear helmet large enough to turn your head inside.",
     "specs": [
       "Apollo A7L",
@@ -1033,7 +1033,7 @@
     "detail": "SK-1 PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "fbc8c355afa1c258",
+    "revision": "04d0b5e1b45446c1",
     "blurb": "The orange cover made a Vostok pilot easier to find after ejecting from the capsule and descending under a personal parachute.",
     "specs": [
       "Vostok 1, 1961",
@@ -1047,7 +1047,7 @@
     "detail": "SK-2 PRESSURE SUIT / SANDBOX",
     "group": "crew",
     "year": "1963",
-    "revision": "d96a3e2678b8f596",
+    "revision": "4f2a91f9a301774e",
     "blurb": "Valentina Tereshkova wore the SK-2 aboard Vostok 6. The suit retained the orange outer cover of the earlier SK-1.",
     "specs": [
       "Vostok 6, 1963",
@@ -1061,7 +1061,7 @@
     "detail": "MERCURY CONTROL / HEADSET",
     "group": "crew",
     "year": "1961",
-    "revision": "01491b4048b8be59",
+    "revision": "00c3183a15f5aeda",
     "blurb": "A headset kept the controller on the voice loop while leaving both hands free for console work. The light shirt and dark tie follow Mercury Control photographs.",
     "specs": [
       "Mercury Control",
@@ -1075,7 +1075,7 @@
     "detail": "MERCURY CONTROL / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "1e0d712e4ccff890",
+    "revision": "fee8e5e74b248fee",
     "blurb": "The narrow tie and headset place this engineer at a Mercury-era console. The sandbox crew can take the same station in either fit.",
     "specs": [
       "Control room",
@@ -1089,7 +1089,7 @@
     "detail": "MERCURY / PAD CREW",
     "group": "crew",
     "year": "1961",
-    "revision": "b77ca0c535f98220",
+    "revision": "3acff52e6efc11b7",
     "blurb": "The white cap and coveralls follow photographs of the Mercury pad crew. In the game, two technicians help the pilot through the hatch before securing it with a socket drive.",
     "specs": [
       "White room",
@@ -1103,7 +1103,7 @@
     "detail": "K-2B SUIT / P-4B HELMET",
     "group": "crew",
     "year": "1961",
-    "revision": "60f19385cf0234b3",
+    "revision": "62222d1d4cedaec7",
     "blurb": "A corrugated hose runs from the oxygen mask to the pilot’s harness. The pale helmet carries a sliding visor over the mask.",
     "specs": [
       "K-2B flight suit",
@@ -1117,7 +1117,7 @@
     "detail": "K-2B SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "550a30677b1fbf6a",
+    "revision": "ea7c3917f35dd901",
     "blurb": "The sage flight suit has zippered pockets to keep loose items secure in the cockpit. An oxygen hose follows the female harness down from the mask.",
     "specs": [
       "K-2B flight suit",
@@ -1131,7 +1131,7 @@
     "detail": "APH-5 HELMET / MK-2 VEST",
     "group": "crew",
     "year": "1961",
-    "revision": "c872b69304857b81",
+    "revision": "c2aa404efc1a8beb",
     "blurb": "The recovery pilot wears a flotation vest folded close to the chest. A boom microphone leaves the face clear in the helicopter cockpit.",
     "specs": [
       "APH-5 helmet",
@@ -1145,7 +1145,7 @@
     "detail": "APH-5 HELMET / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "577e71450186b220",
+    "revision": "3db19ff9e9e62d74",
     "blurb": "The orange panels hold the folded life preserver on either side of the chest. The headset microphone curves forward from the white helmet.",
     "specs": [
       "APH-5 helmet",
@@ -1159,7 +1159,7 @@
     "detail": "ALUMINIZED PROXIMITY SUIT",
     "group": "crew",
     "year": "1961",
-    "revision": "a0a866e94d180728",
+    "revision": "1c0781ed496bbfd3",
     "blurb": "The reflective coat overlaps the trousers at the waist. Separate overboots extend the same heat-reflective finish to the feet.",
     "specs": [
       "Pad fire crew",
@@ -1173,7 +1173,7 @@
     "detail": "ALUMINIZED SUIT / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "7d8ea9b180daf469",
+    "revision": "3c4f3a90135bcdbe",
     "blurb": "This pad firefighter wears a reflective outer suit from shoulders to boots. The helmet leaves the face visible in this configuration.",
     "specs": [
       "Reflective coat",
@@ -1243,7 +1243,7 @@
     "detail": "APOLLO 11 / A7L WITH PLSS",
     "group": "crew",
     "year": "1969",
-    "revision": "74e6af030240e828",
+    "revision": "8421060455be38fd",
     "blurb": "Armstrong and Aldrin carried oxygen and cooling equipment on their backs as they explored Tranquility Base. A gold visor shielded their eyes from lunar glare.",
     "specs": [
       "Apollo 11, 1969",
@@ -1299,7 +1299,7 @@
     "detail": "DD-841 / FRIENDSHIP 7 RECOVERY",
     "group": "carrier",
     "year": "1962",
-    "revision": "2cd005e1f2437a16",
+    "revision": "38ffd6bf46d625cc",
     "blurb": "John Glenn was still inside Friendship 7 when Noa hoisted the capsule aboard. The destroyer used its aft starboard whaleboat davit for the lift.",
     "specs": [
       "20 February 1962",
@@ -1341,7 +1341,7 @@
     "detail": "1957 / FORDOR SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "b02c9c2e3f0b79ff",
+    "revision": "490c615d3007b7d2",
     "blurb": "Ford called this four-door body the Fordor. It shares a model year with the Country Sedan wagon in the LC-5 parking lot.",
     "specs": [
       "Four doors",
@@ -1355,7 +1355,7 @@
     "detail": "BEETLE / TWO-DOOR SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "8dd787a886142405",
+    "revision": "c7755916682e0fc7",
     "blurb": "When the main supply runs dry, the driver can turn a tap to draw the last five litres from the same tank.",
     "specs": [
       "36 hp rear engine",
@@ -1369,7 +1369,7 @@
     "detail": "1959 / DELUXE CLUB SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "cb61e1df956c506f",
+    "revision": "cf9d054bf1dd3791",
     "blurb": "Two colours pick out the American’s compact body. Under the hood, the valves sit beside the cylinders in the block.",
     "specs": [
       "100 in wheelbase",
@@ -1383,7 +1383,7 @@
     "detail": "1960 / REAR-ENGINE SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "aa36a3ffec30bb0b",
+    "revision": "7b6999d1c18c9bac",
     "blurb": "The Corvair carries its spare wheel up front and an air-cooled flat six behind the rear seat. This four-door 700 has a three-speed manual gearbox.",
     "specs": [
       "80 hp gross",
@@ -1425,7 +1425,7 @@
     "detail": "1957 / STATION WAGON",
     "group": "ground",
     "year": "",
-    "revision": "d2560d71ea0c559e",
+    "revision": "733ccd997e127cb7",
     "blurb": "The stainless strip dips across the rear doors and rises over the back wheels. This six-passenger wagon has two bench seats, a split tailgate and Ford’s standard Mileage Maker six.",
     "specs": [
       "223 cu in inline six",
@@ -1439,7 +1439,7 @@
     "detail": "1960 / CARRYALL",
     "group": "ground",
     "year": "",
-    "revision": "3fc36a04ec0f0f43",
+    "revision": "eed6b723c0efe93b",
     "blurb": "A liftgate and drop-down tailgate open onto three rows of seats. This two-wheel-drive Carryall has a 115-inch wheelbase and a 235 cu in straight-six.",
     "specs": [
       "Series 10",
@@ -1481,7 +1481,7 @@
     "detail": "6 × 6 / OLIVE FINISH",
     "group": "ground",
     "year": "",
-    "revision": "1cc88726947daf57",
+    "revision": "9728d74ec8c57f57",
     "blurb": "The short olive tractor shows the military chassis beneath the Cape’s trailer rigs. All three axles are driven.",
     "specs": [
       "Gasoline M275",
@@ -1523,7 +1523,7 @@
     "detail": "USAF / 750-SERIES PUMPER",
     "group": "ground",
     "year": "",
-    "revision": "6bc25f76a39e1033",
+    "revision": "adb1de3b49da75d9",
     "blurb": "The second pumper carries steps that project beside the pump controls. The game includes those steps in the truck’s clearance on narrow approaches.",
     "specs": [
       "One of two LC-5 pumpers",
@@ -1537,7 +1537,7 @@
     "detail": "FIRE SUPPORT / TANKER 2",
     "group": "ground",
     "year": "",
-    "revision": "a97b7d0467d9e7ca",
+    "revision": "e065caa0bc288b49",
     "blurb": "A water truck backed up both pumpers. A full tank adds more than four tons to the weight of the truck.",
     "specs": [
       "1,000 US gal model capacity",
@@ -1551,7 +1551,7 @@
     "detail": "LC-5 / LIQUID OXYGEN",
     "group": "ground",
     "year": "",
-    "revision": "1a9d5be2e03f0a25",
+    "revision": "71bf9d6e2485f012",
     "blurb": "The countdown called for liquid oxygen topping to stop one minute before launch. Three bands hold the trailer’s white tank above the deck.",
     "specs": [
       "Model deck 26 × 8 ft",
@@ -1621,7 +1621,7 @@
     "detail": "MERCURY / CREW TRANSFER",
     "group": "ground",
     "year": "",
-    "revision": "a53e017a66326e4b",
+    "revision": "0704b9bfe66bf92d",
     "blurb": "Gus Grissom rode to the pad in a semitrailer. Look for the rounded front, roof unit and broad feet on the landing legs.",
     "specs": [
       "Mercury-Redstone 4",
@@ -1677,7 +1677,7 @@
     "detail": "APOLLO / LUNAR SURFACE",
     "group": "ground",
     "year": "",
-    "revision": "50d7162dc95c9f17",
+    "revision": "d7e61ab84acabd6f",
     "blurb": "David Scott and Jim Irwin took the first lunar rover to Hadley Rille on Apollo 15. The seated figure wears an earlier suit.",
     "specs": [
       "Apollo 15 · 1971",
@@ -3323,7 +3323,7 @@
     "detail": "L36 427 / M40 coupe",
     "group": "ground",
     "year": "1969",
-    "revision": "3bc9ac680bdcdc0b",
+    "revision": "a2df0a5803be1676",
     "blurb": "The 1969 Stingray hides four headlamps in the nose. Switch the lights on to raise them, or tip the hood forward for a view of the 427. This coupe joins the staff cars in the sandbox.",
     "specs": [
       "390 hp gross at 5,400 rpm",
@@ -3394,7 +3394,7 @@
     "detail": "Edwards / 91-0383",
     "group": "aircraft",
     "year": "2024",
-    "revision": "790b187a64672352",
+    "revision": "ff1d3761599ed8bb",
     "blurb": "The skull on the tail identifies the 416th Flight Test Squadron. This single-seat Falcon wears the markings photographed in October 2024, here with empty rails and no external tank.",
     "specs": [
       "Block 50D",
@@ -3716,7 +3716,7 @@
     "detail": "289 V8 / Luxury hardtop",
     "group": "ground",
     "year": "1966",
-    "revision": "2b8ef2e159e3fb0a",
+    "revision": "60e7a0e39614587e",
     "blurb": "Open either door and tip the front bucket forward to reach the rear bench. This Candy Apple Red hardtop pairs Parchment trim with the five-dial dashboard and a floor-mounted Cruise-O-Matic selector.",
     "specs": [
       "289 cu in V8",
@@ -3744,7 +3744,7 @@
     "detail": "March ARB / 05-5139",
     "group": "aircraft",
     "year": "2008",
-    "revision": "a9b3631b982ffda9",
+    "revision": "1824cff8f8a244f0",
     "blurb": "Winglets turn up above the four engines. The landing gear folds into fairings along the cargo hold. Photographs of 05-5139 at Santa Rosa supplied the exterior and hold. Other C-17As supplied the flight deck.",
     "specs": [
       "452nd Air Mobility Wing",
@@ -3758,7 +3758,7 @@
     "detail": "Orbital Test Vehicle / Vandenberg",
     "group": "aircraft",
     "year": "2012",
-    "revision": "7116b5f635d118d4",
+    "revision": "b0479f8c29343833",
     "blurb": "The uncrewed spaceplane rests on twin nose wheels and two single main wheels. Its closed bay conceals a speculative payload installation. The exterior follows OTV-1 through OTV-3.",
     "specs": [
       "Uncrewed",
@@ -3772,7 +3772,7 @@
     "detail": "Twin-turbo V8 / Edwards",
     "group": "ground",
     "year": "2019",
-    "revision": "9151a2bcd4d6c674",
+    "revision": "396147062c016bd2",
     "blurb": "Two turbochargers replace the factory supercharger in this fictional 1,200 hp build. Find the white sedan at the Edwards Exchange and watch the boost gauge as the turbos spool up.",
     "specs": [
       "416 cu in V8",
