@@ -3877,7 +3877,7 @@
     "detail": "Four-door sedan",
     "group": "ground",
     "year": "1985",
-    "revision": "55e9e4f8df8fd508",
+    "revision": "14ecaff31458fba7",
     "blurb": "A vinyl half roof, wire wheel covers and whitewalls distinguish this civilian sedan. Its California plate and parking spots at Edwards and Vandenberg are fictional.",
     "specs": [
       "302 cu in V8",
@@ -4401,7 +4401,7 @@
     "detail": "Windshield and roof trim",
     "group": "ground",
     "year": "1985",
-    "revision": "3667be34787f777c",
+    "revision": "65952f2ad62e10a9",
     "blurb": "A narrow stainless molding follows the windshield around the front pillar. Above the doors, a wider band marks the front edge of the vinyl half roof.",
     "specs": []
   },
@@ -4411,7 +4411,7 @@
     "detail": "Fuel-injected 302 V8",
     "group": "ground",
     "year": "1985",
-    "revision": "da83a64d831e3b12",
+    "revision": "4de3d457e2cec4ac",
     "blurb": "The round air cleaner sits above the throttle body. A ribbed hose connects its snorkel to the wide intake duct beside the radiator.",
     "specs": []
   },
@@ -4421,7 +4421,7 @@
     "detail": "Driveline and exhaust",
     "group": "ground",
     "year": "1985",
-    "revision": "eb6e2109341c32c2",
+    "revision": "505184d270c9a350",
     "blurb": "A single driveshaft links the four-speed automatic to the live rear axle. The two exhaust pipes join ahead of the muffler on the passenger side.",
     "specs": []
   }
