@@ -3863,7 +3863,7 @@
     "detail": "Vandenberg / 69-6623",
     "group": "aircraft",
     "year": "2004",
-    "revision": "581e52aa4e7ef0a7",
+    "revision": "ee38440707d657c1",
     "blurb": "This Twin Huey was at Vandenberg in October 2004. The model pairs its tail number with three-tone camouflage seen on the 76th Helicopter Squadron’s ramp in 2007.",
     "specs": [
       "Tail code HV",
@@ -4473,6 +4473,16 @@
     "year": "2019",
     "revision": "1f212996faba2d31",
     "blurb": "Look between the front wheels for the blue oil filter and the ribbed oil pan. The shallow part of the pan clears the stabilizer bar. The casting and cooler lines are estimates.",
+    "specs": []
+  },
+  {
+    "id": "uh1n-cockpit",
+    "title": "Bell UH-1N Twin Huey",
+    "detail": "Pilot and engine instruments / 69-6623",
+    "group": "aircraft",
+    "year": "2004",
+    "revision": "dafcc853a32ca4c9",
+    "blurb": "The two engine columns sit beside the pilot’s instruments. The white OFF flag shows that the attitude indicator has no power. The layout draws on photographs of several USAF Twin Hueys.",
     "specs": []
   }
 ]
