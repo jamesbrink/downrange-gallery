@@ -614,7 +614,7 @@
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "be905aea3657e024",
+    "revision": "c6f0e4cba098afd3",
     "blurb": "Four JC-130Bs searched from Hickam for Sigma 7. Period photographs show four-blade propellers. The finish is estimated and the serial is blank because the report identifies only the group.",
     "specs": [
       "6594th Recovery Control Group",
@@ -4225,7 +4225,7 @@
     "detail": "PROPELLERS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "9e9f29dec98fa840",
+    "revision": "8140e036afee1ade",
     "blurb": "The four propellers face the viewer here. The orange nose follows a period comparison aircraft.",
     "specs": []
   },
@@ -4423,6 +4423,26 @@
     "year": "1985",
     "revision": "505184d270c9a350",
     "blurb": "A single driveshaft links the four-speed automatic to the live rear axle. The two exhaust pipes join ahead of the muffler on the passenger side.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-gear",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "TANDEM MAINS / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "e516bd25b786665c",
+    "blurb": "Two single wheels sit in tandem on each side. They rise vertically into the fairings on separate struts. The well details are estimates based on other Hercules aircraft.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-nose",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "NOSE GEAR / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "6639a79d0e2ad46b",
+    "blurb": "The paired nose wheels swing forward into the belly. The forward door opens during travel and closes again with the gear down. The exact 1962 installation remains uncertain.",
     "specs": []
   }
 ]
