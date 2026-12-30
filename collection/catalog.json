@@ -600,7 +600,7 @@
     "detail": "MARINES / YR13 / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "3a856701f28b41e4",
+    "revision": "a9101f0294dd46a7",
     "blurb": "Photographs show Marine helicopter YR13 near USS Kearsarge during Sigma 7 recovery. Wally Schirra stayed inside the capsule as the ship hoisted it aboard.",
     "specs": [
       "3 October 1962",
@@ -4692,6 +4692,16 @@
     "year": "2020",
     "revision": "4c59247527718b75",
     "blurb": "The instrument cluster sits behind the wheel. A separate screen stands above the center vents and the rotary gear selector sits between the front seats.",
+    "specs": []
+  },
+  {
+    "id": "yr13-cockpit",
+    "title": "Sikorsky UH-34D Seahorse",
+    "detail": "FLIGHT DECK STUDY / YR13 / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "954f07d15b6fbcd5",
+    "blurb": "A later Marine UH-34D photograph shows the curved glare shield and projecting instruments. The layout is estimated for YR13. The pointers illustrate a possible reading.",
     "specs": []
   }
 ]
