@@ -4386,16 +4386,6 @@
     ]
   },
   {
-    "id": "lot-cts-v-front",
-    "title": "Cadillac CTS-V",
-    "detail": "Front lighting and air intakes",
-    "group": "ground",
-    "year": "2019",
-    "revision": "cf427d5e0724fa0a",
-    "blurb": "The running light below the projector follows the bumper down to the carbon-fiber splitter. Two horizontal vanes divide the intake beside it.",
-    "specs": []
-  },
-  {
     "id": "lot-crown-vic-trim",
     "title": "Ford LTD Crown Victoria",
     "detail": "Windshield and roof trim",
@@ -4456,26 +4446,6 @@
     "specs": []
   },
   {
-    "id": "lot-cts-v-engine",
-    "title": "Cadillac CTS-V",
-    "detail": "Twin-turbo engine bay",
-    "group": "ground",
-    "year": "2019",
-    "revision": "a67e2c8d4a3349d7",
-    "blurb": "Two compressors flank the curved charge pipe at the front of the V8. A photographed 2016 conversion inspired the layout. The plumbing on this 2019 build is estimated.",
-    "specs": []
-  },
-  {
-    "id": "lot-cts-v-underbody",
-    "title": "Cadillac CTS-V",
-    "detail": "Oil pan and front suspension",
-    "group": "ground",
-    "year": "2019",
-    "revision": "227ad925b6ea66e6",
-    "blurb": "Look between the front wheels for the blue oil filter and the ribbed oil pan. The shallow part of the pan clears the stabilizer bar. The casting and cooler lines are estimates.",
-    "specs": []
-  },
-  {
     "id": "uh1n-cockpit",
     "title": "Bell UH-1N Twin Huey",
     "detail": "Pilot and engine instruments / 69-6623",
@@ -4533,26 +4503,6 @@
     "year": "1962",
     "revision": "4fa47e9de37b4dce",
     "blurb": "Two direction finders and the UHF and VHF radios flank the white flap lever. On the inspection stand the crew can listen for beacon identifiers and exchange simulated calls with ground stations.",
-    "specs": []
-  },
-  {
-    "id": "lot-cts-v-trunk",
-    "title": "Cadillac CTS-V",
-    "detail": "Open trunk and folding backrests",
-    "group": "ground",
-    "year": "2019",
-    "revision": "9889a423b46299b5",
-    "blurb": "The curved hinge arms pass through the carpet above the rear wheels. The center section of the rear seat folds separately from the two outer backrests.",
-    "specs": []
-  },
-  {
-    "id": "lot-cts-v-door",
-    "title": "Cadillac CTS-V",
-    "detail": "Rear door trim",
-    "group": "ground",
-    "year": "2019",
-    "revision": "e7331f93c109592b",
-    "blurb": "The trim panel curves around the wheel arch. A satin release sits in the carbon insert above the padded pull and the window switch.",
     "specs": []
   },
   {
