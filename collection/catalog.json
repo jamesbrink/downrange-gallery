@@ -1681,15 +1681,15 @@
   {
     "id": "rambler-american-1958-60-two-tone-sedan",
     "title": "Rambler American",
-    "detail": "1958–60 / TWO-TONE SEDAN",
+    "detail": "1959 / DELUXE CLUB SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "76351b32fc78d723",
+    "revision": "9c2c23330df36767",
     "blurb": "Two colours pick out the American’s compact body. Under the hood, the valves sit beside the cylinders in the block.",
     "specs": [
-      "1958–60 body",
+      "100 in wheelbase",
       "195.6 cu in L-head six",
-      "Simulated 0–60 mph in 13.8 s"
+      "Three-speed manual"
     ]
   },
   {
