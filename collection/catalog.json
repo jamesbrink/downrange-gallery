@@ -1397,12 +1397,12 @@
     "detail": "1956 / TOWN SEDAN",
     "group": "ground",
     "year": "",
-    "revision": "6502f993e00a54cc",
-    "blurb": "The LC-5 Town Sedan carries Ford’s six-cylinder engine. Its tank holds half a gallon less than the F-100’s.",
+    "revision": "6ea961e3de3ce499",
+    "blurb": "Follow the chrome strip down the front fender. It dips to a point on the front door, where the blue and ivory paint meet.",
     "specs": [
       "223 cu in six",
       "17.5 US gal tank",
-      "Simulated 0–60 mph in 11.8 s"
+      "115.5 in wheelbase"
     ]
   },
   {
