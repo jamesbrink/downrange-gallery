@@ -614,7 +614,7 @@
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "7030c7386d393e4f",
+    "revision": "1c33e6c107ec2cce",
     "blurb": "Four JC-130Bs searched from Hickam for Sigma 7. Period photographs show four-blade propellers. The finish is estimated and the serial is blank because the report identifies only the group.",
     "specs": [
       "6594th Recovery Control Group",
@@ -4225,7 +4225,7 @@
     "detail": "PROPELLERS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "3ec70efc6bc302fa",
+    "revision": "60eae88f9a571e79",
     "blurb": "The four propellers face the viewer here. The orange nose follows a period comparison aircraft.",
     "specs": []
   },
@@ -4431,7 +4431,7 @@
     "detail": "TANDEM MAINS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "23f918c948b814c7",
+    "revision": "9c1d5584294e174b",
     "blurb": "Two single wheels sit in tandem on each side. They rise vertically into the fairings on separate struts. The well details are estimates based on other Hercules aircraft.",
     "specs": []
   },
@@ -4441,7 +4441,7 @@
     "detail": "NOSE GEAR / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "4afdd74eef511668",
+    "revision": "b9bcd37e5909088f",
     "blurb": "The paired nose wheels swing forward into the belly. The forward door opens during travel and closes again with the gear down. The exact 1962 installation remains uncertain.",
     "specs": []
   },
@@ -4451,7 +4451,7 @@
     "detail": "FLIGHT DECK / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "42cf3637d569b6fa",
+    "revision": "ede1c62a310ab19c",
     "blurb": "Four columns of engine instruments stand between the pilots. Here the engines are stopped. This layout is an estimate because the equipment fitted to each JC-130B on the Sigma 7 search remains unknown.",
     "specs": []
   },
@@ -4491,7 +4491,7 @@
     "detail": "ENGINE INSTRUMENTS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "1cad4805aef13297",
+    "revision": "3dde94c5c7013af1",
     "blurb": "Each engine has its own column of eight instruments, from torque at the top to oil cooler flap position at the bottom. The simulator drives the hands separately. The scale markings are estimates.",
     "specs": []
   },
@@ -4501,8 +4501,38 @@
     "detail": "OVERHEAD / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "c95f9461c19a5525",
+    "revision": "24f8737d321a8b89",
     "blurb": "The fuel panel sits between the electrical controls and the four red starter buttons. The layout draws on Hercules family photographs and manuals. The installation on the individual search aircraft remains uncertain.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-fire",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "FIRE HANDLES / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "6b4ee4d4cfa73294",
+    "blurb": "The four handles above the red starter buttons follow the engine order from left to right. Pulling a handle on the inspection stand cuts fuel and blocks that engine’s starter. The handle details are estimates.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-radio",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "RADIO CONTROLS / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "207bdb3d8f91fe9b",
+    "blurb": "The forward pedestal carries two HF sets, a navigation receiver and a TACAN channel selector. The mechanical counters turn in the simulator. The radio fit and displayed settings are illustrative.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-radio-aft",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "FLAP LEVER AND RADIOS / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "42241d2bb9ff4804",
+    "blurb": "Two direction finders and the UHF and VHF radios flank the white flap lever. The lever rests at UP. The equipment layout draws on comparison aircraft.",
     "specs": []
   }
 ]
