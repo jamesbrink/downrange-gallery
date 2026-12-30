@@ -614,7 +614,7 @@
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "255948f3bfcdfbda",
+    "revision": "7030c7386d393e4f",
     "blurb": "Four JC-130Bs searched from Hickam for Sigma 7. Period photographs show four-blade propellers. The finish is estimated and the serial is blank because the report identifies only the group.",
     "specs": [
       "6594th Recovery Control Group",
@@ -4225,7 +4225,7 @@
     "detail": "PROPELLERS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "f4d6cc6a529cee70",
+    "revision": "3ec70efc6bc302fa",
     "blurb": "The four propellers face the viewer here. The orange nose follows a period comparison aircraft.",
     "specs": []
   },
@@ -4431,7 +4431,7 @@
     "detail": "TANDEM MAINS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "5d6f761a70f6ccb1",
+    "revision": "23f918c948b814c7",
     "blurb": "Two single wheels sit in tandem on each side. They rise vertically into the fairings on separate struts. The well details are estimates based on other Hercules aircraft.",
     "specs": []
   },
@@ -4441,7 +4441,7 @@
     "detail": "NOSE GEAR / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "47071057ee8343b9",
+    "revision": "4afdd74eef511668",
     "blurb": "The paired nose wheels swing forward into the belly. The forward door opens during travel and closes again with the gear down. The exact 1962 installation remains uncertain.",
     "specs": []
   },
@@ -4451,8 +4451,8 @@
     "detail": "FLIGHT DECK / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "cdd370e765a584ad",
-    "blurb": "Four columns of engine instruments stand between the pilots. The flight deck is unpowered. This layout is an estimate because the equipment fitted to each JC-130B on the Sigma 7 search remains unknown.",
+    "revision": "42cf3637d569b6fa",
+    "blurb": "Four columns of engine instruments stand between the pilots. Here the engines are stopped. This layout is an estimate because the equipment fitted to each JC-130B on the Sigma 7 search remains unknown.",
     "specs": []
   },
   {
@@ -4483,6 +4483,26 @@
     "year": "2004",
     "revision": "dafcc853a32ca4c9",
     "blurb": "The two engine columns sit beside the pilot’s instruments. The white OFF flag shows that the attitude indicator has no power. The layout draws on photographs of several USAF Twin Hueys.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-engine-panel",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "ENGINE INSTRUMENTS / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "1cad4805aef13297",
+    "blurb": "Each engine has its own column of eight instruments, from torque at the top to oil cooler flap position at the bottom. The simulator drives the hands separately. The scale markings are estimates.",
+    "specs": []
+  },
+  {
+    "id": "jc130b-overhead",
+    "title": "Lockheed JC-130B Hercules",
+    "detail": "OVERHEAD / SIGMA 7",
+    "group": "aircraft",
+    "year": "1962",
+    "revision": "c95f9461c19a5525",
+    "blurb": "The fuel panel sits between the electrical controls and the four red starter buttons. The layout draws on Hercules family photographs and manuals. The installation on the individual search aircraft remains uncertain.",
     "specs": []
   }
 ]
