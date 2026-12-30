@@ -4586,63 +4586,13 @@
     "detail": "Four-wheel drive / Vandenberg",
     "group": "ground",
     "year": "2020",
-    "revision": "7d20bdaa1a8a7cb4",
+    "revision": "36f088ab2af7e271",
     "blurb": "The Explorer seats seven in three rows. The second row has three separately folding backrests. The white operations vehicle at Vandenberg is a fictional sandbox assignment.",
     "specs": [
       "2.3 L EcoBoost",
       "10-speed automatic",
       "20 in wheels"
     ]
-  },
-  {
-    "id": "lot-explorer-rear",
-    "title": "Ford Explorer XLT",
-    "detail": "Tail lamps and liftgate",
-    "group": "ground",
-    "year": "2020",
-    "revision": "d17e65ac2d905cdf",
-    "blurb": "The rear pillars lean forward beneath the roof spoiler. The glass, wiper, plate lights and trim bar rise with the liftgate.",
-    "specs": []
-  },
-  {
-    "id": "lot-explorer-front",
-    "title": "Ford Explorer XLT",
-    "detail": "Headlamp and front wheel",
-    "group": "ground",
-    "year": "2020",
-    "revision": "f5a982941f901c28",
-    "blurb": "A light guide follows the upper edge of the headlamp above two pairs of reflectors. The front brake caliper sits behind the axle on the ten-spoke wheel.",
-    "specs": []
-  },
-  {
-    "id": "lot-explorer-engine",
-    "title": "Ford Explorer XLT",
-    "detail": "EcoBoost engine bay",
-    "group": "ground",
-    "year": "2020",
-    "revision": "68906d51c26661bf",
-    "blurb": "The turbocharged four sits lengthwise. The air cleaner sits ahead of it between the battery tray and the coolant reservoir. Hose and wiring routes are estimates.",
-    "specs": []
-  },
-  {
-    "id": "lot-explorer-underbody",
-    "title": "Ford Explorer XLT",
-    "detail": "Exhaust and front shield",
-    "group": "ground",
-    "year": "2020",
-    "revision": "3ea0cb8ab87b25d4",
-    "blurb": "The exhaust splits behind the center resonator. Each branch feeds a separate muffler beside the spare wheel well. A broad shield covers the front of the engine cradle.",
-    "specs": []
-  },
-  {
-    "id": "lot-explorer-dash",
-    "title": "Ford Explorer XLT",
-    "detail": "Dashboard and center console",
-    "group": "ground",
-    "year": "2020",
-    "revision": "4c59247527718b75",
-    "blurb": "The instrument cluster sits behind the wheel. A separate screen stands above the center vents and the rotary gear selector sits between the front seats.",
-    "specs": []
   },
   {
     "id": "yr13-cockpit",
