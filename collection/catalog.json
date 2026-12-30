@@ -4377,7 +4377,7 @@
     "detail": "Twin-turbo V8 / Edwards",
     "group": "ground",
     "year": "2019",
-    "revision": "93277f1dc1f2b639",
+    "revision": "32b40687854c9215",
     "blurb": "Two turbochargers replace the factory supercharger in this fictional 1,200 hp build. Find the white sedan at the Edwards Exchange and watch the boost gauge as the turbos spool up.",
     "specs": [
       "416 cu in V8",
@@ -4391,7 +4391,7 @@
     "detail": "Front lighting and air intakes",
     "group": "ground",
     "year": "2019",
-    "revision": "441698d5df22581a",
+    "revision": "b1156196f499e4d1",
     "blurb": "The running light below the projector follows the bumper down to the carbon-fiber splitter. Two horizontal vanes divide the intake beside it.",
     "specs": []
   },
@@ -4453,6 +4453,26 @@
     "year": "1962",
     "revision": "cdd370e765a584ad",
     "blurb": "Four columns of engine instruments stand between the pilots. The flight deck is unpowered. This layout is an estimate because the equipment fitted to each JC-130B on the Sigma 7 search remains unknown.",
+    "specs": []
+  },
+  {
+    "id": "lot-cts-v-engine",
+    "title": "Cadillac CTS-V",
+    "detail": "Twin-turbo engine bay",
+    "group": "ground",
+    "year": "2019",
+    "revision": "a925235f0395fb8f",
+    "blurb": "Two compressors flank the curved charge pipe at the front of the V8. A photographed 2016 conversion inspired the layout. The plumbing on this 2019 build is estimated.",
+    "specs": []
+  },
+  {
+    "id": "lot-cts-v-underbody",
+    "title": "Cadillac CTS-V",
+    "detail": "Oil pan and front suspension",
+    "group": "ground",
+    "year": "2019",
+    "revision": "1f212996faba2d31",
+    "blurb": "Look between the front wheels for the blue oil filter and the ribbed oil pan. The shallow part of the pan clears the stabilizer bar. The casting and cooler lines are estimates.",
     "specs": []
   }
 ]
