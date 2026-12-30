@@ -1768,12 +1768,12 @@
     "detail": "1957 / STATION WAGON",
     "group": "ground",
     "year": "",
-    "revision": "81ff11dce7d5cf20",
-    "blurb": "Despite the Sedan name, this Ford carries a long wagon roof. It takes an extra second to reach 60 mph in the game compared with the Fordor.",
+    "revision": "957c447d810c526b",
+    "blurb": "The stainless strip dips across the rear doors and rises over the back wheels. This six-passenger wagon has two bench seats, a split tailgate and Ford’s standard Mileage Maker six.",
     "specs": [
-      "1957 model year",
-      "20 US gal tank assumed",
-      "Simulated 0–60 mph in 12.5 s"
+      "223 cu in inline six",
+      "116 in wheelbase",
+      "203.5 in overall"
     ]
   },
   {
