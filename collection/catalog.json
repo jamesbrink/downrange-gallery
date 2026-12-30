@@ -1768,7 +1768,7 @@
     "detail": "1957 / STATION WAGON",
     "group": "ground",
     "year": "",
-    "revision": "80dbd0dcc85adf43",
+    "revision": "f2bd388963f27c60",
     "blurb": "The stainless strip dips across the rear doors and rises over the back wheels. This six-passenger wagon has two bench seats, a split tailgate and Ford’s standard Mileage Maker six.",
     "specs": [
       "223 cu in inline six",
@@ -4561,7 +4561,7 @@
     "detail": "Headlamp brows and grille",
     "group": "ground",
     "year": "1957",
-    "revision": "a0d8a41925fbd0a1",
+    "revision": "ac1589fca06065c2",
     "blurb": "An ivory brow curls over each round sealed beam. Below it, the parking lights sit between the horizontal bars of the grille.",
     "specs": []
   },
@@ -4571,7 +4571,7 @@
     "detail": "Rear fins and split tailgate",
     "group": "ground",
     "year": "1957",
-    "revision": "c5b59554abb8ffd3",
+    "revision": "2214a7cdbfe13ce6",
     "blurb": "A chrome ring surrounds each round taillight at the foot of the fin. Between the fins, the glass swings up and the lower gate folds down to extend the load floor.",
     "specs": [
       "203.5 in closed",
@@ -4584,11 +4584,50 @@
     "detail": "Driver’s instruments",
     "group": "ground",
     "year": "1957",
-    "revision": "80dbeda36712b24b",
+    "revision": "309cad919753cddd",
     "blurb": "The speedometer follows the arch above the steering column. Fuel and temperature flank the scale, and a chrome horn ring curves below the two upper spokes.",
     "specs": [
       "120 mph scale",
       "Three-spoke wheel"
+    ]
+  },
+  {
+    "id": "lot-country-sedan-engine",
+    "title": "Ford Country Sedan",
+    "detail": "Mileage Maker six",
+    "group": "ground",
+    "year": "1957",
+    "revision": "19d54127fcf1cc88",
+    "blurb": "The hood tips forward over the grille. Six plug leads run along the driver’s side of the 223, opposite the carburetor and air cleaner. The routing and finishes are estimates.",
+    "specs": [
+      "223 cu in",
+      "Inline six"
+    ]
+  },
+  {
+    "id": "lot-country-sedan-underbody",
+    "title": "Ford Country Sedan",
+    "detail": "Chassis and running gear",
+    "group": "ground",
+    "year": "1957",
+    "revision": "c09a82eff5cfa79b",
+    "blurb": "The propeller shaft runs down the center of the frame to the rear axle. The wagon rides on leaf springs at the rear and coils between the front control arms.",
+    "specs": [
+      "116 in wheelbase",
+      "11 in drums"
+    ]
+  },
+  {
+    "id": "lot-country-sedan-cargo",
+    "title": "Ford Country Sedan",
+    "detail": "Cargo deck and gate supports",
+    "group": "ground",
+    "year": "1957",
+    "revision": "1967863c9723d479",
+    "blurb": "The upper window rises on slotted stays. Below it, a folding arm on each side supports the tailgate as it drops level with the load floor.",
+    "specs": [
+      "Six-passenger model",
+      "Split tailgate"
     ]
   }
 ]
