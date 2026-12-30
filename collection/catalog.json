@@ -3807,5 +3807,19 @@
       "59.64 m span",
       "18 wheels"
     ]
+  },
+  {
+    "id": "lot-f100-chassis",
+    "title": "Ford F-100 Chassis Cab",
+    "detail": "1957 / Short wheelbase",
+    "group": "ground",
+    "year": "1957",
+    "revision": "2b93d89df4adaa7f",
+    "blurb": "With the bed off, you can follow the driveshaft from the cab to the rear axle. The spare rides between the frame rails behind it.",
+    "specs": [
+      "110 in wheelbase",
+      "223 cu in inline six",
+      "Rear-wheel drive"
+    ]
   }
 ]
