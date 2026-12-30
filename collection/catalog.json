@@ -1768,7 +1768,7 @@
     "detail": "1957 / STATION WAGON",
     "group": "ground",
     "year": "",
-    "revision": "957c447d810c526b",
+    "revision": "80dbd0dcc85adf43",
     "blurb": "The stainless strip dips across the rear doors and rises over the back wheels. This six-passenger wagon has two bench seats, a split tailgate and Ford’s standard Mileage Maker six.",
     "specs": [
       "223 cu in inline six",
@@ -4554,5 +4554,41 @@
     "revision": "e84e5925a1c353d5",
     "blurb": "The trim panel curves around the wheel arch. A satin release sits in the carbon insert above the padded pull and the window switch.",
     "specs": []
+  },
+  {
+    "id": "lot-country-sedan-front",
+    "title": "Ford Country Sedan",
+    "detail": "Headlamp brows and grille",
+    "group": "ground",
+    "year": "1957",
+    "revision": "a0d8a41925fbd0a1",
+    "blurb": "An ivory brow curls over each round sealed beam. Below it, the parking lights sit between the horizontal bars of the grille.",
+    "specs": []
+  },
+  {
+    "id": "lot-country-sedan-tail",
+    "title": "Ford Country Sedan",
+    "detail": "Rear fins and split tailgate",
+    "group": "ground",
+    "year": "1957",
+    "revision": "c5b59554abb8ffd3",
+    "blurb": "A chrome ring surrounds each round taillight at the foot of the fin. Between the fins, the glass swings up and the lower gate folds down to extend the load floor.",
+    "specs": [
+      "203.5 in closed",
+      "211.3 in with tailgate down"
+    ]
+  },
+  {
+    "id": "lot-country-sedan-dash",
+    "title": "Ford Country Sedan",
+    "detail": "Driver’s instruments",
+    "group": "ground",
+    "year": "1957",
+    "revision": "80dbeda36712b24b",
+    "blurb": "The speedometer follows the arch above the steering column. Fuel and temperature flank the scale, and a chrome horn ring curves below the two upper spokes.",
+    "specs": [
+      "120 mph scale",
+      "Three-spoke wheel"
+    ]
   }
 ]
