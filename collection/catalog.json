@@ -4636,7 +4636,7 @@
     "detail": "Four-wheel drive / Vandenberg",
     "group": "ground",
     "year": "2020",
-    "revision": "e1db5e395f7e938a",
+    "revision": "86d8f5420c7eae11",
     "blurb": "The Explorer seats seven in three rows. The second row has three separately folding backrests. The white operations vehicle at Vandenberg is a fictional sandbox assignment.",
     "specs": [
       "2.3 L EcoBoost",
@@ -4650,7 +4650,7 @@
     "detail": "Tail lamps and liftgate",
     "group": "ground",
     "year": "2020",
-    "revision": "706cac737d9b5c32",
+    "revision": "19394c55982edb00",
     "blurb": "The rear pillars lean forward beneath the roof spoiler. The glass, wiper, plate lights and trim bar rise with the liftgate.",
     "specs": []
   },
@@ -4660,7 +4660,7 @@
     "detail": "Headlamp and front wheel",
     "group": "ground",
     "year": "2020",
-    "revision": "d1afae38baf48d52",
+    "revision": "dc4c431954a7b4b2",
     "blurb": "A light guide follows the upper edge of the headlamp above two pairs of reflectors. The front brake caliper sits behind the axle on the ten-spoke wheel.",
     "specs": []
   },
@@ -4670,7 +4670,7 @@
     "detail": "EcoBoost engine bay",
     "group": "ground",
     "year": "2020",
-    "revision": "54f0df2c719d9b9f",
+    "revision": "6574bab0f54cafe7",
     "blurb": "The turbocharged four sits lengthwise. The air cleaner sits ahead of it between the battery tray and the coolant reservoir. Hose and wiring routes are estimates.",
     "specs": []
   },
@@ -4680,7 +4680,7 @@
     "detail": "Exhaust and front shield",
     "group": "ground",
     "year": "2020",
-    "revision": "913b9dd9d868c399",
+    "revision": "a076a36e5be6763f",
     "blurb": "The exhaust splits behind the center resonator. Each branch feeds a separate muffler beside the spare wheel well. A broad shield covers the front of the engine cradle.",
     "specs": []
   },
@@ -4690,7 +4690,7 @@
     "detail": "Dashboard and center console",
     "group": "ground",
     "year": "2020",
-    "revision": "0a6ee82c980d2590",
+    "revision": "1003a78c87c56493",
     "blurb": "The instrument cluster sits behind the wheel. A separate screen stands above the center vents and the rotary gear selector sits between the front seats.",
     "specs": []
   }
