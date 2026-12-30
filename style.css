@@ -405,6 +405,14 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
 #story p{color:var(--dim);line-height:1.58;margin-top:12px;font-size:15px}
 
 /* Responsive Layouts */
+@media(min-width:1180px){
+  #grid.misc{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(min-width:1180px) and (max-width:1560px){
+  #groups{gap:6px}
+  #groups button{padding-inline:8px;gap:5px;font-size:13px}
+  .pill-count{padding-inline:5px}
+}
 @media(min-width:1600px){
   #grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 }

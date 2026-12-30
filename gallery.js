@@ -8,7 +8,8 @@ const types = {
   crew: ['Crew', 'crew'],
   ground: ['Ground vehicles', 'drive'],
   carrier: ['Ships', 'wings'],
-  facilities: ['Facilities', 'tools']
+  facilities: ['Facilities', 'tools'],
+  misc: ['Miscellaneous', 'cargo']
 };
 // Showcase films are alternate views of existing models. Keep the generated
 // catalog and saved model IDs independent of the available films.
@@ -216,7 +217,7 @@ function resolveFeatured() {
     pool = catalog.filter(item => saved.has(item.id) && belongs(item, group)).slice(0, 6);
   }
   if (!pool.length) {
-    const ids = spotlightPicks[group] || spotlightPicks.all;
+    const ids = spotlightPicks[group] || [];
     pool = ids.map(byId).filter(Boolean);
     if (!pool.length) {
       pool = (group === 'all' ? catalog : catalog.filter(item => item.group === group)).slice(0, 6);
@@ -513,6 +514,7 @@ function filter({ animate = false } = {}) {
   const showGroupBadge = group === 'all';
   const grid = get('grid');
   grid.classList.toggle('showcases', group === 'showcases');
+  grid.classList.toggle('misc', group === 'misc');
   grid.replaceChildren(...visible.map(item => card(item, showGroupBadge)));
   if (keys.length) grid.append(siteGrid(keys));
   if (animate) {
@@ -659,6 +661,12 @@ function route() {
   const [raw, mode] = location.hash.slice(1).split('/');
   const id = canonical(raw);
   const item = catalog.find(v => v.id === id);
+  // Older saved links to the LC-5 equipment still name the ground filter.
+  if (item?.group === 'misc' && group === 'ground') {
+    group = item.group;
+    site = '';
+    filter();
+  }
   if (item && id !== raw) history.replaceState(null, '', '#' + id);
   if (item) openPlate(item, mode ? mode === 'film' : group === 'showcases');
   else if (viewer.open) viewer.close();
