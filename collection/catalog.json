@@ -614,7 +614,7 @@
     "detail": "6594TH RCG / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "1c33e6c107ec2cce",
+    "revision": "a65043fc72b299b0",
     "blurb": "Four JC-130Bs searched from Hickam for Sigma 7. Period photographs show four-blade propellers. The finish is estimated and the serial is blank because the report identifies only the group.",
     "specs": [
       "6594th Recovery Control Group",
@@ -4225,8 +4225,8 @@
     "detail": "PROPELLERS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "60eae88f9a571e79",
-    "blurb": "The four propellers face the viewer here. The orange nose follows a period comparison aircraft.",
+    "revision": "b207febc7ff0d7a4",
+    "blurb": "Each of the four propellers has four blades. In the simulator they turn together about their individual roots as the crew feathers an engine. The orange nose follows a period comparison aircraft.",
     "specs": []
   },
   {
@@ -4431,7 +4431,7 @@
     "detail": "TANDEM MAINS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "9c1d5584294e174b",
+    "revision": "1dc318543ad4d305",
     "blurb": "Two single wheels sit in tandem on each side. They rise vertically into the fairings on separate struts. The well details are estimates based on other Hercules aircraft.",
     "specs": []
   },
@@ -4441,7 +4441,7 @@
     "detail": "NOSE GEAR / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "b9bcd37e5909088f",
+    "revision": "f900ab59eba80ade",
     "blurb": "The paired nose wheels swing forward into the belly. The forward door opens during travel and closes again with the gear down. The exact 1962 installation remains uncertain.",
     "specs": []
   },
@@ -4451,7 +4451,7 @@
     "detail": "FLIGHT DECK / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "ede1c62a310ab19c",
+    "revision": "e5357b7150124297",
     "blurb": "Four columns of engine instruments stand between the pilots. Here the engines are stopped. This layout is an estimate because the equipment fitted to each JC-130B on the Sigma 7 search remains unknown.",
     "specs": []
   },
@@ -4491,7 +4491,7 @@
     "detail": "ENGINE INSTRUMENTS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "3dde94c5c7013af1",
+    "revision": "08624f4c7948427b",
     "blurb": "Each engine has its own column of eight instruments, from torque at the top to oil cooler flap position at the bottom. The simulator drives the hands separately. The scale markings are estimates.",
     "specs": []
   },
@@ -4501,7 +4501,7 @@
     "detail": "OVERHEAD / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "24f8737d321a8b89",
+    "revision": "049b2f31739854dd",
     "blurb": "The fuel panel sits between the electrical controls and the four red starter buttons. The layout draws on Hercules family photographs and manuals. The installation on the individual search aircraft remains uncertain.",
     "specs": []
   },
@@ -4511,8 +4511,8 @@
     "detail": "FIRE HANDLES / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "6b4ee4d4cfa73294",
-    "blurb": "The four handles above the red starter buttons follow the engine order from left to right. Pulling a handle on the inspection stand cuts fuel and blocks that engine’s starter. The handle details are estimates.",
+    "revision": "619e3a14519c6521",
+    "blurb": "The four handles above the red starter buttons follow the engine order from left to right. On the inspection stand, the last handle pulled selects the engine that receives extinguishing agent. The small switch between the inner handles selects one of two bottles.",
     "specs": []
   },
   {
@@ -4521,8 +4521,8 @@
     "detail": "RADIO CONTROLS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "207bdb3d8f91fe9b",
-    "blurb": "The forward pedestal carries two HF sets, a navigation receiver and a TACAN channel selector. The mechanical counters turn in the simulator. The radio fit and displayed settings are illustrative.",
+    "revision": "8b85dc0aff89078e",
+    "blurb": "The forward pedestal carries two HF sets, a navigation receiver and a TACAN channel selector. Each pilot has a separate set of volume knobs and monitor switches for radio and interphone calls. The installation and calls are illustrative.",
     "specs": []
   },
   {
@@ -4531,8 +4531,8 @@
     "detail": "FLAP LEVER AND RADIOS / SIGMA 7",
     "group": "aircraft",
     "year": "1962",
-    "revision": "42241d2bb9ff4804",
-    "blurb": "Two direction finders and the UHF and VHF radios flank the white flap lever. The lever rests at UP. The equipment layout draws on comparison aircraft.",
+    "revision": "4fa47e9de37b4dce",
+    "blurb": "Two direction finders and the UHF and VHF radios flank the white flap lever. On the inspection stand the crew can listen for beacon identifiers and exchange simulated calls with ground stations.",
     "specs": []
   },
   {
