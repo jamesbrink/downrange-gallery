@@ -1775,8 +1775,8 @@
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "c2e42f025f7d9e20",
-    "blurb": "Red hoses mark out the purge rig in the line of white tractors at Edwards. Its boom swings out from the flatbed to serve the orbiter.",
+    "revision": "20030850f8e0551f",
+    "blurb": "The purge truck blew conditioned air through Columbia after landing to clear residual vapours. Its red air lines ran along a boom behind the Mack cab.",
     "specs": [
       "Mack cab-over",
       "Model length 18.24 m",
@@ -1789,8 +1789,8 @@
     "detail": "MACK / STS-1 CONVOY / EDWARDS",
     "group": "ground",
     "year": "1981",
-    "revision": "ede208d7daf41559",
-    "blurb": "The coolant rig supported Columbia’s thermal control systems after landing. Its trailer carries a swivelling boom with an estimated telescoping section.",
+    "revision": "3815b7fff2039fe5",
+    "blurb": "The coolant rig supported Columbia’s thermal control systems after landing. The boom behind the Mack cab swivels and extends. Its telescoping travel is estimated.",
     "specs": [
       "Mack cab-over",
       "Model length 18.60 m",
@@ -3820,6 +3820,34 @@
       "110 in wheelbase",
       "223 cu in inline six",
       "Rear-wheel drive"
+    ]
+  },
+  {
+    "id": "edwards-mack-f700",
+    "title": "Mack F-700ST",
+    "detail": "DAY CAB / SANDBOX TRACTOR",
+    "group": "ground",
+    "year": "1975",
+    "revision": "7acf9be4b813e2de",
+    "blurb": "This day cab follows Mack’s December 1975 specification. It stands beside a second tractor with a detachable practice flatbed in the Skid Strip motor pool.",
+    "specs": [
+      "150 in wheelbase",
+      "Tandem drive",
+      "Model length 5.85 m"
+    ]
+  },
+  {
+    "id": "edwards-mack-flatbed",
+    "title": "Mack F-700ST with Flatbed",
+    "detail": "Skid Strip / Sandbox",
+    "group": "ground",
+    "year": "1975",
+    "revision": "93ef5e81c3151641",
+    "blurb": "The empty deck is a sandbox exercise. Lower its legs, disconnect the lines and release the jaw to drive the tractor away. The two Shuttle service trucks keep their plants attached.",
+    "specs": [
+      "Detachable deck",
+      "Model length 15.94 m",
+      "Tandem trailer axles"
     ]
   }
 ]
