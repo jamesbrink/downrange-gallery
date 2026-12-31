@@ -795,7 +795,7 @@
     "detail": "APOLLO 15 / LUNAR MODULE",
     "group": "spacecraft",
     "year": "1971",
-    "revision": "c5f023b22badb5bb",
+    "revision": "882258d12eca2983",
     "blurb": "Dave Scott and Jim Irwin landed Falcon near Hadley Rille. They unfolded the first Lunar Roving Vehicle from a bay in the descent stage.",
     "specs": [
       "30 July 1971 landing",
@@ -865,7 +865,7 @@
     "detail": "APOLLO 11 / LM-5",
     "group": "spacecraft",
     "year": "1969",
-    "revision": "2a7f03bd14e5c465",
+    "revision": "5a62278024c07152",
     "blurb": "Eagle’s descent stage doubled as a launch platform. When Armstrong and Aldrin lifted off to rejoin Columbia, the legs and ladder stayed at Tranquility Base.",
     "specs": [
       "LM-5",
@@ -3534,7 +3534,7 @@
     "detail": "APOLLO 13 / LM-7",
     "group": "spacecraft",
     "year": "1970",
-    "revision": "e7928d32c091a91f",
+    "revision": "eaedc576e21ccb84",
     "blurb": "Built to sustain two astronauts for two days on the Moon, Aquarius served as a lifeboat for all three crew members around the Moon and back toward Earth.",
     "specs": [
       "LM-7",

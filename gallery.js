@@ -174,7 +174,7 @@ function backdrop(img) {
 // Landmarks are normalized against the original renders, independent of viewport.
 const landmarks = {
   'sts-1': [['Flight deck', 32, 71, -1], ['Delta wing', 75, 64, 1]],
-  'falcon-apollo-15-lunar-module': [['Antenna', 48, 19, -1], ['Landing gear', 81, 72, 1]],
+  'falcon-apollo-15-lunar-module': [['Antenna', 44, 31, -1], ['Landing gear', 77, 81, 1]],
   'lockheed-t-33a-shooting-star-90939': [['Tip tank', 21, 73, -1], ['Canopy', 63, 46, 1]],
   'engine-1-usaf-750-series-pumper': [['Ladder', 29, 32, -1], ['Cab', 83, 53, 1]],
   'uss-lake-champlain-cvs-39-starboard-bow': [['Island', 48, 51, -1], ['Flight deck', 78, 64, 1]],
