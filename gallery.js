@@ -24,13 +24,14 @@ const coverPath = item => group === 'showcases' ? poster(item) : imagePath(item,
 const filmCount = n => n + (n === 1 ? ' film' : ' films');
 const spotlightPicks = {
   showcases: Object.keys(films),
-  all: ['sca905', 'uh1n', 'vandenberg-slc6', 'sts-1', 'prometheus', 'lot-crown-vic'],
+  all: ['sca905', 'uh1n', 'vandenberg-slc6', 'sts-1', 'voskhod-2', 'lot-crown-vic'],
   aircraft: ['uh1n', 'kc135q', 'sca905', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2'],
-  spacecraft: ['vostok-1', 'prometheus', 'sts-135', 'freedom-7-mercury-mr-3', 'apollo-7-csm-101-command-service-module', 'sts-1'],
-  crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-gemini-astronaut', 'crew-apollo-astronaut', 'crew-cosmonaut-sk1', 'crew-pad-firefighter'],
+  spacecraft: ['voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'prometheus', 'sts-135', 'sts-1'],
+  crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-voskhod-berkut', 'crew-shuttle-s1030a', 'crew-security-forces', 'crew-pad-firefighter'],
   ground: ['lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
-  facilities: ['baikonur-site1', 'baikonur-mik-interior', 'edwards-06', 'lc-5-mercury-launch-pad', 'hangar-s', 'mercury-control']
+  facilities: ['baikonur-site1', 'baikonur-mik-interior', 'patrick', 'edwards-06', 'lc-5-mercury-launch-pad', 'mercury-control'],
+  misc: ['lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
 };
 // Published facility records carry a stable site key. Keep existing bookmarks
 // usable while older versions of the catalog are still in browser caches.
@@ -508,8 +509,10 @@ function filter({ animate = false } = {}) {
   const count = group === 'showcases' ? filmCount : group === 'facilities' ? viewCount : plural;
   const tally = query ? visible.length + ' of ' + count(baseForGroup.length) : count(visible.length);
   const locations = keys.length + (keys.length === 1 ? ' location' : ' locations');
+  const siteTotal = baseForGroup.length - visible.length;
   get('total').textContent = !keys.length ? tally : group === 'facilities'
-    ? locations + ' · ' + viewCount(baseForGroup.length) : tally + ' · ' + locations;
+    ? locations + ' · ' + viewCount(baseForGroup.length)
+    : tally + ' · ' + locations + ' (' + viewCount(siteTotal) + ')';
 
   const showGroupBadge = group === 'all';
   const grid = get('grid');

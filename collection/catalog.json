@@ -5,7 +5,7 @@
     "detail": "ORBITER / STS-1",
     "group": "spacecraft",
     "year": "1981",
-    "revision": "08bd4ed56f0a21ec",
+    "revision": "751a7a7425c7f0bc",
     "blurb": "John Young and Bob Crippen took Columbia on the first orbital Shuttle flight. Three tape recorders in the payload bay captured engineering data.",
     "specs": [
       "OV-102",
@@ -767,7 +767,7 @@
     "detail": "GT-3 / MOLLY BROWN",
     "group": "spacecraft",
     "year": "1965",
-    "revision": "d293123871905259",
+    "revision": "17e670dd50cb8a7c",
     "blurb": "Gus Grissom and John Young fired Molly Brown’s thrusters to change its orbit. It was the first time a crew had maneuvered a spacecraft into a different orbit.",
     "specs": [
       "23 March 1965",
@@ -809,7 +809,7 @@
     "detail": "GT-8 / FIRST ORBITAL DOCKING",
     "group": "spacecraft",
     "year": "1966",
-    "revision": "58fb11eca0c91d56",
+    "revision": "90121853cbfa4089",
     "blurb": "Neil Armstrong and Dave Scott achieved the first docking in orbit. A stuck thruster on Gemini sent the joined vehicles into a roll and forced an early return.",
     "specs": [
       "16 March 1966",
@@ -1215,7 +1215,7 @@
     "detail": "FIRE SUPPORT CREW",
     "group": "crew",
     "year": "1961",
-    "revision": "67ddacc3fdf36ac7",
+    "revision": "e4733879f55210de",
     "blurb": "The water tender brings a mobile water supply to the pad fire crew. Its driver wears a light short-sleeved shirt and belted work trousers.",
     "specs": [
       "Water tender",
@@ -1229,7 +1229,7 @@
     "detail": "FIRE SUPPORT CREW / SANDBOX",
     "group": "crew",
     "year": "1961",
-    "revision": "3b40f32c2b0c3cba",
+    "revision": "c09c52b0777c44ae",
     "blurb": "This member of the fire crew drives the water supply truck. The short sleeves leave the elbows clear when reaching across the wheel.",
     "specs": [
       "Water tender",
@@ -1249,6 +1249,132 @@
       "Apollo 11, 1969",
       "A7L lunar suit",
       "PLSS backpack"
+    ]
+  },
+  {
+    "id": "crew-voskhod-berkut",
+    "title": "Voskhod 2 EVA Suit",
+    "detail": "BERKUT PRESSURE SUIT",
+    "group": "crew",
+    "year": "1965",
+    "revision": "8a8f3eb09d095709",
+    "blurb": "Alexei Leonov wore the white Berkut suit with a dual-layer pressure bladder and backpack oxygen supply during the first spacewalk in history.",
+    "specs": [
+      "Voskhod 2, 1965",
+      "Berkut EVA suit",
+      "Backpack oxygen supply"
+    ]
+  },
+  {
+    "id": "crew-shuttle-s1030a",
+    "title": "Shuttle Escape Suit",
+    "detail": "STS-1 / S1030A LAUNCH SUIT",
+    "group": "crew",
+    "year": "1981",
+    "revision": "20879b8e68141d38",
+    "blurb": "John Young and Bob Crippen wore gold-brown S1030A ejection escape suits derived from SR-71 high-altitude gear on the first four Space Shuttle orbital test flights.",
+    "specs": [
+      "STS-1, 1981",
+      "S1030A",
+      "Ejection escape suit"
+    ]
+  },
+  {
+    "id": "crew-security-forces",
+    "title": "Security Forces",
+    "detail": "EDWARDS AFB / SANDBOX",
+    "group": "crew",
+    "year": "2017",
+    "revision": "bed99a5e229060ae",
+    "blurb": "Air Force Security Forces personnel patrol the flight line, gates and town roadways around Edwards Air Force Base.",
+    "specs": [
+      "Security Forces",
+      "Edwards AFB",
+      "Male fit"
+    ]
+  },
+  {
+    "id": "crew-security-forces-f",
+    "title": "Security Forces",
+    "detail": "EDWARDS AFB / SANDBOX",
+    "group": "crew",
+    "year": "2017",
+    "revision": "be66aa21c6ce7153",
+    "blurb": "Air Force Security Forces patrol gear fitted to the female shared crew rig for Edwards flight-line and gate duties.",
+    "specs": [
+      "Security Forces",
+      "Edwards AFB",
+      "Female fit"
+    ]
+  },
+  {
+    "id": "crew-airlift",
+    "title": "Airlift Crew",
+    "detail": "FLIGHT SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1965",
+    "revision": "c2c96233b4fb1a2d",
+    "blurb": "Transport and tanker aircrew wear a lightweight flight suit and headset suited to multi-crew cockpits and cargo decks.",
+    "specs": [
+      "Transport flight crew",
+      "Headset",
+      "Male fit"
+    ]
+  },
+  {
+    "id": "crew-airlift-f",
+    "title": "Airlift Crew",
+    "detail": "FLIGHT SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1965",
+    "revision": "4f17cb3cb5b0ef7a",
+    "blurb": "Multi-crew transport flight suit and headset fitted to the female shared skeleton for sandbox airlift sorties.",
+    "specs": [
+      "Transport flight crew",
+      "Headset",
+      "Female fit"
+    ]
+  },
+  {
+    "id": "crew-naval-aviator",
+    "title": "Naval Aviator",
+    "detail": "FLIGHT SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1965",
+    "revision": "344fdeb90632b67a",
+    "blurb": "Carrier fighter and attack aircrew pair a sage flight suit with a survival harness, flotation vest and yellow VF-84 helmet.",
+    "specs": [
+      "Carrier aircrew",
+      "Flotation harness",
+      "Male fit"
+    ]
+  },
+  {
+    "id": "crew-naval-aviator-f",
+    "title": "Naval Aviator",
+    "detail": "FLIGHT SUIT / SANDBOX",
+    "group": "crew",
+    "year": "1965",
+    "revision": "c64b0b37cbfbb6f5",
+    "blurb": "Carrier flight suit, harness and helmet fitted to the female shared crew rig for sandbox naval aircraft.",
+    "specs": [
+      "Carrier aircrew",
+      "Flotation harness",
+      "Female fit"
+    ]
+  },
+  {
+    "id": "crew-pad-technician-f",
+    "title": "White Room Technician",
+    "detail": "MERCURY / PAD CREW / SANDBOX",
+    "group": "crew",
+    "year": "1961",
+    "revision": "0d204e87db9cd23b",
+    "blurb": "White coveralls, cap and work gloves fitted to the female shared rig for pad closeout and spacecraft preparation.",
+    "specs": [
+      "White room",
+      "White coveralls",
+      "Female fit"
     ]
   },
   {
@@ -3361,6 +3487,104 @@
     ]
   },
   {
+    "id": "gemini-iv",
+    "title": "Gemini IV",
+    "detail": "GT-4 / FIRST U.S. SPACEWALK",
+    "group": "spacecraft",
+    "year": "1965",
+    "revision": "c2a722191415cd57",
+    "blurb": "Ed White floated outside Gemini IV on a 25-foot tether while Jim McDivitt held the spacecraft steady. A handheld oxygen maneuvering unit pushed him across the orbital track.",
+    "specs": [
+      "3 June 1965",
+      "2 crew",
+      "23-minute EVA"
+    ]
+  },
+  {
+    "id": "apollo-13",
+    "title": "Saturn V",
+    "detail": "AS-508 / APOLLO 13",
+    "group": "spacecraft",
+    "year": "1970",
+    "revision": "9e4803d056830185",
+    "blurb": "AS-508 lifted Jim Lovell, Jack Swigert and Fred Haise from Pad 39A despite an early inboard S-II center engine shutdown. The remaining four engines burned longer to keep the trajectory on target.",
+    "specs": [
+      "11 April 1970",
+      "3 stages",
+      "AS-508"
+    ]
+  },
+  {
+    "id": "apollo-13-odyssey",
+    "title": "Odyssey",
+    "detail": "APOLLO 13 / CSM-109",
+    "group": "spacecraft",
+    "year": "1970",
+    "revision": "cad0e9dfccfe4443",
+    "blurb": "An oxygen tank rupture in service module bay 4 forced the crew to power down Odyssey and move into the lunar module. They restarted the command module just hours before atmospheric entry.",
+    "specs": [
+      "CSM-109",
+      "3 crew",
+      "17 April 1970 splashdown"
+    ]
+  },
+  {
+    "id": "apollo-13-aquarius",
+    "title": "Aquarius",
+    "detail": "APOLLO 13 / LM-7",
+    "group": "spacecraft",
+    "year": "1970",
+    "revision": "e7928d32c091a91f",
+    "blurb": "Built to sustain two astronauts for two days on the Moon, Aquarius served as a lifeboat for all three crew members around the Moon and back toward Earth.",
+    "specs": [
+      "LM-7",
+      "Lifeboat configuration",
+      "Descent engine burns"
+    ]
+  },
+  {
+    "id": "voskhod-2",
+    "title": "Voskhod 2",
+    "detail": "3KD / NO. 4",
+    "group": "spacecraft",
+    "year": "1965",
+    "revision": "4521a8257d1be183",
+    "blurb": "An inflatable Volga airlock mounted beside the hatch let Alexei Leonov exit into space without depressurizing the cabin while Pavel Belyayev remained inside.",
+    "specs": [
+      "18 March 1965",
+      "2 crew",
+      "Volga inflatable airlock"
+    ]
+  },
+  {
+    "id": "vostok-k",
+    "title": "Vostok-K",
+    "detail": "8K72K / VOSTOK 1 LAUNCHER",
+    "group": "spacecraft",
+    "year": "1961",
+    "revision": "530b5c41793dd9a8",
+    "blurb": "Four strap-on boosters clustered around the central core lifted Yuri Gagarin from Baikonur Site 1. The Block E upper stage placed Vostok 1 into Earth orbit.",
+    "specs": [
+      "12 April 1961",
+      "8K72K",
+      "Baikonur Site 1"
+    ]
+  },
+  {
+    "id": "voskhod-11a57",
+    "title": "Voskhod 11A57",
+    "detail": "11A57 / VOSKHOD 2 LAUNCHER",
+    "group": "spacecraft",
+    "year": "1965",
+    "revision": "6b7651017012658d",
+    "blurb": "A larger Block I upper stage replaced the Vostok-K third stage to lift the heavier multi-crew Voskhod spacecraft and its side-mounted airlock.",
+    "specs": [
+      "18 March 1965",
+      "11A57",
+      "Block I upper stage"
+    ]
+  },
+  {
     "id": "f5f",
     "title": "Northrop F-5F Tiger II",
     "detail": "TWO-SEAT TRAINER / SANDBOX",
@@ -3849,5 +4073,93 @@
       "Model length 15.94 m",
       "Tandem trailer axles"
     ]
+  },
+  {
+    "id": "patrick",
+    "title": "Patrick Air Force Base, main apron",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "208cd54862187c13",
+    "blurb": "Visit Patrick Air Force Base, main apron in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-03",
+    "title": "Patrick Air Force Base, Runway 03",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "66bc88dda499ecf0",
+    "blurb": "Visit Patrick Air Force Base, Runway 03 in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-21",
+    "title": "Patrick Air Force Base, Runway 21",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "880348d30cf936fc",
+    "blurb": "Visit Patrick Air Force Base, Runway 21 in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-11",
+    "title": "Patrick Air Force Base, Runway 11",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "721d9894e1978590",
+    "blurb": "Visit Patrick Air Force Base, Runway 11 in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-29",
+    "title": "Patrick Air Force Base, Runway 29",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "422540ada2ad8959",
+    "blurb": "Visit Patrick Air Force Base, Runway 29 in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-tower",
+    "title": "Patrick Air Force Base control tower",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "fa99a97c5c5ad694",
+    "blurb": "Visit Patrick Air Force Base control tower in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-ops",
+    "title": "Patrick Air Force Base operations",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "09b9f5ffe08cfc32",
+    "blurb": "Visit Patrick Air Force Base operations in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
+  },
+  {
+    "id": "patrick-hangars",
+    "title": "Patrick, Hangars A and B",
+    "detail": "Patrick Air Force Base / 1969-07-16",
+    "group": "facilities",
+    "site": "patrick",
+    "year": "",
+    "revision": "4fa4816b036ff6e2",
+    "blurb": "Visit Patrick, Hangars A and B in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
+    "specs": []
   }
 ]
