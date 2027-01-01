@@ -23,7 +23,7 @@ const films = {
     thumb: 'films/thumb-ctsv-showcase-web.jpg'
   },
   'lot-chevelle-sp14': {
-    file: 'chevelle-sp14-showcase-web', duration: '0:24', caption: 'USAF Security Police · 1969 · Filmed with the earlier black dash', loop: true,
+    file: 'chevelle-sp14-showcase-web', duration: '0:24', caption: 'USAF Security Police · 1969 · Rebuilt zero-gap body, teal dash & active beacons', loop: true,
     thumb: 'films/thumb-chevelle-sp14-showcase-web.jpg'
   },
   'lot-f100-chassis': {
