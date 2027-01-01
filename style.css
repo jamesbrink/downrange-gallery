@@ -388,6 +388,13 @@ body:has(dialog[open]){overflow:hidden}
 .toolbar-lead{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;min-width:0}
 #position{color:var(--amber);font-size:12px;white-space:nowrap}
 
+/* Vehicle stepper. Framing the count keeps it distinct from the photo arrows. */
+.model-pager{display:flex;align-items:center}
+.has-dossier .model-pager{border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.model-step-top{width:40px;height:40px;border-radius:5px}
+.model-step-top svg{width:17px;height:17px}
+.model-step-top:hover:not(:disabled){color:var(--amber)}
+
 /* Provenance & fly-family Lineage Strip */
 .provenance-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
 .prov-pill{
@@ -444,10 +451,22 @@ body:has(dialog[open]){overflow:hidden}
   align-items:stretch;
   gap:4px;
   overflow-x:auto;
+  scroll-padding-inline:30px;
+  overscroll-behavior-x:contain;
   scrollbar-width:none;
   min-width:0;
 }
 .dossier-tabs::-webkit-scrollbar{display:none}
+.tab-short{display:none}
+/* Fade whichever edge still has tabs or thumbnails to scroll to. */
+.dossier-tabs,.filmstrip{
+  --left:0px;
+  --right:0px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--left),#000 calc(100% - var(--right)),transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 var(--left),#000 calc(100% - var(--right)),transparent);
+}
+.dossier-tabs.fade-left,.filmstrip.fade-left{--left:26px}
+.dossier-tabs.fade-right,.filmstrip.fade-right{--right:26px}
 .dossier-tab{
   position:relative;
   min-height:44px;
@@ -484,7 +503,16 @@ body:has(dialog[open]){overflow:hidden}
 .dossier-tab[aria-selected=true] svg{color:var(--amber)}
 .dossier-tab[aria-selected=true] .tab-count{background:#ffc26924;color:var(--amber)}
 .dossier-tab[aria-selected=true] .tab-key{border-color:#ffc26966;color:var(--amber)}
-.view-counter{font-size:11px;color:#9eb4c6;white-space:nowrap;flex-shrink:0}
+.view-counter{
+  flex-shrink:0;
+  padding:5px 10px;
+  border-radius:999px;
+  background:#ffc26924;
+  color:var(--amber);
+  font-size:12px;
+  letter-spacing:.03em;
+  white-space:nowrap;
+}
 
 /* Stage Container (Plate, Day/Night Compare, or Video) */
 .viewer-stage{
@@ -653,20 +681,24 @@ body:has(dialog[open]){overflow:hidden}
 }
 .filmstrip{
   display:flex;
-  align-items:center;
+  justify-content:flex-start;
+  align-items:stretch;
   gap:8px;
   overflow-x:auto;
+  overscroll-behavior-x:contain;
   scrollbar-width:thin;
   scrollbar-color:#344756 #0a1623;
-  padding-bottom:2px;
+  padding:2px 2px 4px;
 }
+/* Cards narrow to fit every view on wide screens, then the strip scrolls. */
 .thumb-btn{
   position:relative;
-  flex:none;
-  width:136px;
+  flex:0 0 auto;
+  width:clamp(92px,calc((100% - (var(--views) - 1)*8px - var(--breaks)*8px)/var(--views)),136px);
   display:flex;
   flex-direction:column;
   align-items:stretch;
+  justify-content:flex-start;
   gap:0;
   padding:0;
   border-radius:6px;
@@ -675,13 +707,30 @@ body:has(dialog[open]){overflow:hidden}
   background:#0e1d2c;
   text-align:left;
 }
+.thumb-btn.section-start{margin-left:8px}
+.thumb-btn.is-outside:not(:hover,:focus-visible){opacity:.5}
 .thumb-btn:hover{border-color:#6d8ba3;transform:translateY(-1px)}
-.thumb-btn[aria-current=true]{border-color:var(--amber);box-shadow:0 0 0 1px #ffc26980}
+.thumb-btn[aria-current=true]{background:#122536;border-color:var(--amber);box-shadow:0 0 0 1px #ffc26980}
 .thumb-img-wrap{position:relative;width:100%;aspect-ratio:16/10;background:#142434;overflow:hidden}
 .thumb-btn img{width:100%;height:100%;object-fit:cover}
-.thumb-badge{
+.thumb-section{
   position:absolute;
   top:4px;
+  left:4px;
+  display:grid;
+  place-items:center;
+  width:18px;
+  height:18px;
+  border-radius:3px;
+  background:#08121dd0;
+  color:#d4e2ee;
+}
+.thumb-section svg{width:11px;height:11px}
+.thumb-btn[aria-current=true] .thumb-section{color:var(--amber)}
+.thumb-btn.is-film .thumb-section{inset:0;margin:auto;width:26px;height:26px;border-radius:50%;color:var(--amber)}
+.thumb-badge{
+  position:absolute;
+  bottom:4px;
   right:4px;
   padding:2px 5px;
   border-radius:3px;
@@ -692,14 +741,15 @@ body:has(dialog[open]){overflow:hidden}
   text-transform:uppercase;
 }
 .thumb-label{
-  padding:4px 6px 5px;
+  margin:4px 6px 5px;
   font:10.5px/1.2 Human,system-ui,sans-serif;
   color:#d0dee9;
-  white-space:nowrap;
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
   overflow:hidden;
-  text-overflow:ellipsis;
 }
-.thumb-btn[aria-current=true] .thumb-label{color:var(--amber);background:#122536}
+.thumb-btn[aria-current=true] .thumb-label{color:var(--amber)}
 
 #film{width:100%;aspect-ratio:1920/804;min-height:0;background:#000}
 #viewer.has-dossier #film{height:100%;aspect-ratio:auto}
@@ -878,7 +928,10 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .has-dossier #position span{display:none}
   .dossier-tabs-bar{padding:0 10px}
   .dossier-tab{min-height:40px;padding:0 10px;font-size:12.5px}
-  .view-counter{display:none}
+  .tab-long{display:none}
+  .tab-short{display:inline}
+  .view-counter{padding:5px 8px;font-size:11px}
+  .model-step-top{width:36px;height:36px}
   .stage-nav{width:36px;height:36px}
   .stage-prev{left:8px}
   .stage-next{right:8px}
@@ -900,6 +953,19 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   #viewer:has(#watch:not([hidden])) .caption-meta{display:grid;grid-template-columns:1fr auto;column-gap:12px}
   #watch{grid-row:1/4;grid-column:2;align-self:center;margin:0;white-space:nowrap}
   #viewer:has(#watch:not([hidden])) .caption:has(#notes:not([hidden])){grid-template-columns:minmax(320px,1fr) minmax(0,1fr) auto}
+}
+/* Phones on their side: give the height back to the photo. */
+@media(max-height:500px){
+  #viewer.has-dossier[open]{height:100dvh;max-height:100dvh}
+  .has-dossier .toolbar{padding-block:6px}
+  .has-dossier .provenance-bar,.thumb-label,.thumb-badge{display:none}
+  .has-dossier .actions button,.has-dossier .model-step-top{height:34px}
+  .dossier-tab{min-height:34px}
+  .filmstrip-wrap{padding-block:4px}
+  .thumb-btn{width:68px}
+  #viewer.has-dossier .caption{padding-block:6px}
+  #viewer.has-dossier #notes{max-height:54px}
+  #viewer.has-dossier :is(#details,.viewer-badge){display:none}
 }
 @media(max-width:340px){
   #grid{grid-template-columns:1fr}

@@ -11,9 +11,9 @@
 <meta property="og:description" content="Explore the flight line, launch sites and recovery fleet of Downrange through showcase films, studio renders, mechanical cutaways and in-game views.">
 <meta property="og:image" content="https://jamesbrink.online/downrange-gallery/collection/sts-1.webp">
 <link rel="icon" href="mark.svg?v=3">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 <script src="dossiers.js?v=1" defer></script>
-<script src="gallery.js?v=18" defer></script>
+<script src="gallery.js?v=19" defer></script>
 </head>
 <body>
 <header>
@@ -84,7 +84,11 @@
 <dialog id="viewer" aria-labelledby="model" tabindex="-1">
 <div class="toolbar">
 <div class="toolbar-lead">
+<div class="model-pager">
+<button type="button" id="prevModelTop" class="model-step-top" aria-label="Previous model" title="Previous model ([)" hidden><svg><use href="#left"/></svg></button>
 <div class="mono" id="position"></div>
+<button type="button" id="nextModelTop" class="model-step-top" aria-label="Next model" title="Next model (])" hidden><svg><use href="#right"/></svg></button>
+</div>
 <div id="provenanceBar" class="provenance-bar" hidden>
 <span id="scoreBadge" class="prov-pill prov-score mono" hidden></span>
 <span id="lineageBadge" class="prov-pill prov-lineage mono" hidden></span>
@@ -92,8 +96,6 @@
 </div>
 </div>
 <div class="actions">
-<button type="button" id="prevModelTop" class="model-step-top" aria-label="Previous model" title="Previous model ([)" hidden><svg><use href="#left"/></svg></button>
-<button type="button" id="nextModelTop" class="model-step-top" aria-label="Next model" title="Next model (])" hidden><svg><use href="#right"/></svg></button>
 <button type="button" id="save" aria-label="Save model"><svg><use href="#bookmark"/></svg></button>
 <button type="button" id="share" aria-label="Copy link"><svg><use href="#link"/></svg></button>
 <button type="button" id="zoom" aria-label="Zoom image"><svg><use href="collection/objects.svg#inspect"/></svg></button>
@@ -126,7 +128,7 @@
 <button type="button" id="viewNext" class="stage-nav stage-next" aria-label="Next view" hidden><svg><use href="#right"/></svg></button>
 </div>
 <div id="filmstripWrap" class="filmstrip-wrap" hidden>
-<div id="filmstrip" class="filmstrip" role="list" aria-label="Dossier views"></div>
+<div id="filmstrip" class="filmstrip" role="group" aria-label="Dossier views"></div>
 </div>
 <div class="caption"><div class="caption-meta"><span id="viewerGroup" class="viewer-badge mono"></span><h2 id="model"></h2><p id="details"></p>
 <button type="button" id="watch" hidden><svg aria-hidden="true"><use href="#play"/></svg><span></span></button></div>
@@ -144,7 +146,7 @@
 <h2 id="storyTitle">From the Cape to orbit</h2>
 <p>Downrange is a spaceflight sandbox by urandom.io Studios. The collection follows the hardware of the space program from the Cape to orbit and back, including the aircraft, crews’ vehicles and recovery ships that made each flight possible.</p>
 <p>The gallery pairs studio renders of individual models with deep-dive engineering dossiers and in-game views of facilities. Flagship hardware opens into exterior walkarounds, engine blocks, undersides, backlit cockpits, and macro material studies.</p>
-<p>Choose Showcases to watch a short film or tap a model to inspect it up close. Use arrow keys to step through views, number keys 1–5 to jump between dossier sections, and Escape to close.</p></dialog>
+<p>Choose Showcases to watch a short film or tap a model to inspect it up close. Use arrow keys to step through views, number keys 1–5 to jump between dossier sections, 0 to return to all views, and Escape to close.</p></dialog>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>

@@ -14,7 +14,10 @@ const types = {
 // Showcase films are alternate views of existing models. Keep the generated
 // catalog and saved model IDs independent of the available films.
 const films = {
-  'lot-f100-chassis': { file: 'f100-meadow-green', duration: '0:24', caption: 'Meadow Green · 1957', uhd: true },
+  'lot-f100-chassis': {
+    file: 'f100-meadow-green', duration: '0:24', caption: 'Meadow Green · 1957', uhd: true,
+    thumb: 'films/thumb-f100-meadow-green.jpg'
+  },
   f4j: { file: 'f4j-open-canopies', duration: '0:24', caption: 'Open canopies' },
   'lot-mustang': { file: 'mustang-blue', duration: '0:20', caption: 'Blue hardtop · 1966' }
 };
@@ -42,10 +45,10 @@ function getDossier(item) {
     views.push({
       id: 'showcase-film',
       category: 'film',
-      title: item.title + ' — Showcase Film',
+      title: 'Showcase Film',
       caption: f.caption + ' · ' + f.duration,
       film: f,
-      thumb: poster(item)
+      thumb: f.thumb || poster(item)
     });
   }
   const categories = DOSSIER_CATS.filter(cat => views.some(v => v.category === cat.id));
@@ -161,7 +164,7 @@ const portrait = item => item.group === 'crew' ||
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
-let activeDossier = null, activeViewIndex = 0;
+let activeDossier = null, activeViewIndex = 0, activeTab = 'all';
 let saved = new Set(), toastTimer, focusPoint = null;
 try { saved = new Set((JSON.parse(localStorage.getItem('downrange.saved')) || []).map(canonical)); } catch {}
 const fmt = n => String(n).padStart(2, '0');
@@ -509,13 +512,16 @@ function updateGroupCounts() {
   }
 }
 
-function syncScrollFades() {
-  const scroller = get('groups');
-  const shell = get('groupsShell');
-  if (!scroller || !shell) return;
+function syncFade(scroller, target = scroller) {
   const max = scroller.scrollWidth - scroller.clientWidth;
-  shell.classList.toggle('fade-left', scroller.scrollLeft > 6);
-  shell.classList.toggle('fade-right', max - scroller.scrollLeft > 6);
+  target.classList.toggle('fade-left', scroller.scrollLeft > 6);
+  target.classList.toggle('fade-right', max - scroller.scrollLeft > 6);
+}
+
+function syncScrollFades() {
+  syncFade(get('groups'), get('groupsShell'));
+  syncFade(get('dossierTabs'));
+  syncFade(get('filmstrip'));
 }
 
 function scrollToCollection() {
@@ -721,78 +727,89 @@ function renderProvenance(dossier) {
   lineageLinks.hidden = !validLinks.length;
 }
 
-function renderDossierTabs(dossier, currentView) {
+// Tabs and thumbnails are built once per vehicle. Stepping through views only
+// moves the highlight, so the strip keeps its scroll position and loaded images.
+function buildDossierNav(dossier) {
+  const { views, categories } = dossier;
+  const tabs = [
+    { id: 'all', label: 'All', short: 'All', icon: '#layers', count: views.length },
+    ...categories.map(cat => ({ ...cat, count: views.filter(v => v.category === cat.id).length }))
+  ];
   const tabsEl = get('dossierTabs');
-  tabsEl.replaceChildren();
-  dossier.categories.forEach((cat, idx) => {
-    const count = dossier.views.filter(v => v.category === cat.id).length;
+  tabsEl.replaceChildren(...tabs.map((tab, key) => {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.role = 'tab';
     btn.className = 'dossier-tab';
-    btn.dataset.category = cat.id;
-    btn.setAttribute('aria-selected', currentView.category === cat.id);
-    btn.append(svgIcon(cat.icon));
-    const lbl = document.createElement('span');
-    lbl.textContent = cat.label;
-    const cnt = document.createElement('span');
-    cnt.className = 'tab-count';
-    cnt.textContent = count;
-    const key = document.createElement('span');
-    key.className = 'tab-key';
-    key.textContent = String(idx + 1);
-    btn.append(lbl, cnt, key);
-    btn.onclick = () => selectDossierCategory(cat.id);
-    tabsEl.append(btn);
-  });
-  const activeTab = tabsEl.querySelector('[aria-selected="true"]');
-  if (activeTab) activeTab.scrollIntoView({ behavior: 'auto', inline: 'nearest', block: 'nearest' });
-}
+    btn.dataset.category = tab.id;
+    btn.append(svgIcon(tab.icon));
+    for (const [cls, text] of [['tab-long', tab.label], ['tab-short', tab.short], ['tab-count', tab.count], ['tab-key', key]]) {
+      const span = document.createElement('span');
+      span.className = cls;
+      span.textContent = text;
+      btn.append(span);
+    }
+    btn.onclick = () => selectDossierTab(tab.id);
+    return btn;
+  }));
+  tabsEl.scrollLeft = 0;
 
-function renderFilmstrip(dossier, currentView) {
   const strip = get('filmstrip');
-  const catViews = dossier.views.filter(v => v.category === currentView.category);
-  const showStrip = catViews.length > 1;
-  get('filmstripWrap').hidden = !showStrip;
-  strip.replaceChildren();
-  if (!showStrip) return;
-
-  catViews.forEach(view => {
-    const globalIdx = dossier.views.indexOf(view);
+  get('filmstripWrap').hidden = views.length < 2;
+  strip.style.setProperty('--views', views.length);
+  strip.style.setProperty('--breaks', categories.length - 1);
+  strip.replaceChildren(...views.map((view, index) => {
+    const cat = categories.find(c => c.id === view.category);
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'thumb-btn';
-    btn.setAttribute('role', 'listitem');
-    btn.setAttribute('aria-current', view === currentView);
+    btn.classList.toggle('section-start', index > 0 && views[index - 1].category !== view.category);
+    btn.classList.toggle('is-film', Boolean(view.film));
+    btn.title = view.title;
+    btn.setAttribute('aria-label', `View ${index + 1} of ${views.length}, ${cat.label}: ${view.title}`);
     const wrap = document.createElement('span');
     wrap.className = 'thumb-img-wrap';
     const img = new Image();
-    img.loading = 'lazy';
     img.decoding = 'async';
     img.alt = '';
     img.src = view.thumb || view.src;
-    wrap.append(img);
-    if (view.day && view.night) {
+    const section = document.createElement('span');
+    section.className = 'thumb-section';
+    section.append(svgIcon(cat.icon));
+    wrap.append(img, section);
+    const note = view.film ? view.film.duration : view.day && view.night ? 'Day / Night' : '';
+    if (note) {
       const tag = document.createElement('span');
       tag.className = 'thumb-badge';
-      tag.textContent = 'Day / Night';
-      wrap.append(tag);
-    } else if (view.film) {
-      const tag = document.createElement('span');
-      tag.className = 'thumb-badge';
-      tag.textContent = view.film.duration;
+      tag.textContent = note;
       wrap.append(tag);
     }
     const labelEl = document.createElement('span');
     labelEl.className = 'thumb-label';
     labelEl.textContent = view.title;
     btn.append(wrap, labelEl);
-    btn.onclick = () => selectDossierView(globalIdx, true);
-    strip.append(btn);
-  });
+    btn.onclick = () => selectDossierView(index);
+    return btn;
+  }));
+  strip.scrollLeft = 0;
+}
 
-  const activeBtn = strip.querySelector('[aria-current="true"]');
-  if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+function syncDossierNav(behavior) {
+  const tabsEl = get('dossierTabs');
+  const strip = get('filmstrip');
+  const { views } = activeDossier;
+  // A section tab follows the view into the next section. All stays put.
+  if (activeTab !== 'all') activeTab = views[activeViewIndex].category;
+  for (const tab of tabsEl.children) tab.setAttribute('aria-selected', tab.dataset.category === activeTab);
+  [...strip.children].forEach((thumb, index) => {
+    thumb.setAttribute('aria-current', index === activeViewIndex);
+    thumb.classList.toggle('is-outside', activeTab !== 'all' && views[index].category !== activeTab);
+  });
+  const activeThumb = strip.children[activeViewIndex];
+  if (strip.contains(document.activeElement)) activeThumb.focus({ preventScroll: true });
+  tabsEl.querySelector('[aria-selected="true"]').scrollIntoView({ behavior: 'auto', inline: 'nearest', block: 'nearest' });
+  activeThumb.scrollIntoView({ behavior, inline: 'center', block: 'nearest' });
+  syncScrollFades();
 }
 
 function updateDossierHash(item, view) {
@@ -806,7 +823,7 @@ function updateDossierHash(item, view) {
   history.replaceState(null, '', '#' + path);
 }
 
-function selectDossierView(index, updateUrl = true) {
+function selectDossierView(index, { opening = false } = {}) {
   if (!activeDossier || !current) return;
   const total = activeDossier.views.length;
   activeViewIndex = ((index % total) + total) % total;
@@ -851,10 +868,10 @@ function selectDossierView(index, updateUrl = true) {
     large.alt = current.title + ' — ' + view.title;
   }
 
-  renderDossierTabs(activeDossier, view);
-  renderFilmstrip(activeDossier, view);
+  const jump = opening || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  syncDossierNav(jump ? 'auto' : 'smooth');
 
-  get('viewCounter').textContent = 'Plate ' + fmt(activeViewIndex + 1) + ' / ' + fmt(total);
+  get('viewCounter').textContent = (activeViewIndex + 1) + ' / ' + total;
   get('viewPrev').hidden = get('viewNext').hidden = total < 2;
 
   get('viewTitle').textContent = view.title;
@@ -862,19 +879,20 @@ function selectDossierView(index, updateUrl = true) {
   get('viewMeta').hidden = false;
   get('notes').scrollTop = 0;
 
-  if (updateUrl) updateDossierHash(current, view);
+  if (!opening) updateDossierHash(current, view);
   document.title = current.title + ' · ' + view.title + ' — Downrange';
 }
 
-function selectDossierCategory(catId) {
+function selectDossierTab(id) {
   if (!activeDossier) return;
-  const idx = activeDossier.views.findIndex(v => v.category === catId);
-  if (idx >= 0) selectDossierView(idx, true);
+  activeTab = id;
+  // All keeps the current view. A section opens on its first view.
+  selectDossierView(id === 'all' ? activeViewIndex : activeDossier.views.findIndex(v => v.category === id));
 }
 
 function stepDossierView(delta) {
   if (!activeDossier) return;
-  selectDossierView(activeViewIndex + delta, true);
+  selectDossierView(activeViewIndex + delta);
 }
 
 function openPlate(item, opts = {}) {
@@ -941,7 +959,9 @@ function openPlate(item, opts = {}) {
       const filmIdx = dossier.views.findIndex(v => v.category === 'film');
       if (filmIdx >= 0) startIndex = filmIdx;
     }
-    selectDossierView(startIndex, false);
+    activeTab = 'all';
+    buildDossierNav(dossier);
+    selectDossierView(startIndex, { opening: true });
     return;
   }
 
@@ -1053,10 +1073,10 @@ function reset() {
   filter({ animate: true });
 }
 
-function swipe(target, step) {
+function swipe(target, step, allow = () => !target.classList.contains('zoomed')) {
   let start = null;
   target.addEventListener('touchstart', event => {
-    start = event.touches.length === 1 && !target.classList.contains('zoomed') ? event.touches[0] : null;
+    start = event.touches.length === 1 && allow(event.touches[0]) ? event.touches[0] : null;
   }, { passive: true });
   target.addEventListener('touchcancel', () => { start = null; });
   target.addEventListener('touchend', event => {
@@ -1144,6 +1164,10 @@ function wireCompare() {
 function wire() {
   swipe(document.querySelector('.canvas'), step => feature(slide + step));
   swipe(get('photo'), step => activeDossier ? stepDossierView(step) : move(step));
+  // Leave the day/night slider and the film's playback controls to their own drags.
+  swipe(get('compare'), stepDossierView, touch => !touch.target.closest('#compareFrame'));
+  swipe(get('film'), stepDossierView, touch =>
+    activeDossier && touch.clientY < get('film').getBoundingClientRect().bottom - 80);
   wirePhotoPan();
   wireCompare();
 
@@ -1163,7 +1187,9 @@ function wire() {
     get('groups').append(b);
   }
 
-  get('groups').addEventListener('scroll', syncScrollFades, { passive: true });
+  for (const id of ['groups', 'dossierTabs', 'filmstrip']) {
+    get(id).addEventListener('scroll', syncScrollFades, { passive: true });
+  }
   window.addEventListener('resize', syncScrollFades, { passive: true });
 
   const dock = get('filterDock');
@@ -1263,9 +1289,9 @@ function wire() {
       return;
     }
     if (viewer.open && activeDossier) {
-      if (/^[1-5]$/.test(e.key)) {
-        const cat = activeDossier.categories[Number(e.key) - 1];
-        if (cat) { e.preventDefault(); selectDossierCategory(cat.id); }
+      if (/^[0-5]$/.test(e.key)) {
+        const tab = get('dossierTabs').children[Number(e.key)];
+        if (tab) { e.preventDefault(); selectDossierTab(tab.dataset.category); }
         return;
       }
       if (e.key === '[') { e.preventDefault(); move(-1); return; }
