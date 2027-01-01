@@ -694,7 +694,7 @@ body:has(dialog[open]){overflow:hidden}
 .thumb-btn{
   position:relative;
   flex:0 0 auto;
-  width:clamp(92px,calc((100% - (var(--views) - 1)*8px - var(--breaks)*8px)/var(--views)),136px);
+  width:clamp(84px,calc((100% - (var(--views) - 1)*8px - var(--breaks)*8px)/var(--views)),136px);
   display:flex;
   flex-direction:column;
   align-items:stretch;

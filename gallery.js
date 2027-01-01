@@ -14,6 +14,10 @@ const types = {
 // Showcase films are alternate views of existing models. Keep the generated
 // catalog and saved model IDs independent of the available films.
 const films = {
+  'sts-1': {
+    file: 'sts1-opf-showcase-web', duration: '0:30', caption: 'OPF Bay 1 · STS-1', loop: true,
+    thumb: 'films/thumb-sts1-opf-showcase-web.jpg'
+  },
   'lot-cts-v': {
     file: 'ctsv-showcase-web', duration: '0:24', caption: 'Crystal White · 2019', loop: true,
     thumb: 'films/thumb-ctsv-showcase-web.jpg'

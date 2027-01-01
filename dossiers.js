@@ -17,7 +17,128 @@ const plate = (slug, name) => ({
   thumb: `dossiers/${slug}/thumb-${name}.webp`
 });
 
+const photo = (slug, name) => ({
+  src: `dossiers/${slug}/${name}.jpg`,
+  thumb: `dossiers/${slug}/thumb-${name}.jpg`
+});
+
 window.DOWNRANGE_DOSSIERS = {
+  'sts-1': {
+    subtitle: 'OV-102 · STS-1 · Build 156',
+    score: '7.8 / 10',
+    scoreNote: 'Blind review of build 156. Studio plates scored 8.1 and in-game views 7.5.',
+    lineage: {
+      badge: 'Space Shuttle orbiters',
+      links: [
+        { id: 'sts-6', label: 'Challenger' },
+        { id: 'sts-26', label: 'Discovery' },
+        { id: 'sts-135', label: 'Atlantis' },
+        { id: 'sts-134', label: 'Endeavour' }
+      ]
+    },
+    specs: [
+      { label: 'Mission', value: 'STS-1 · 12–14 April 1981' },
+      { label: 'Crew', value: 'Young & Crippen' },
+      { label: 'Size', value: '122 × 78 ft' },
+      { label: 'Main engines', value: '3 × RS-25' },
+      { label: 'Cabin', value: '1,523 live controls' },
+      { label: 'Review', value: '7.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'bay-overview',
+        category: 'exterior',
+        title: 'Columbia in OPF Bay 1',
+        caption: 'Payload bay doors open, radiators deployed. On launch morning, 12 April 1981, Columbia was on Pad 39A, so this hangar visit is a sandbox scene.',
+        ...photo('sts-1', 'bay-overview')
+      },
+      {
+        id: 'nose-tiles',
+        category: 'exterior',
+        title: 'Nose cap, tiles and thrusters',
+        caption: 'A reinforced carbon-carbon cap meets the black high-temperature tiles. Forward thrusters fire through the ports behind it. The crew hatch hangs open to port.',
+        ...photo('sts-1', 'nose-tiles')
+      },
+      {
+        id: 'payload-bay',
+        category: 'exterior',
+        title: 'Open payload bay and radiators',
+        caption: 'Silver radiators line the open doors. STS-1 carried no satellite. The white boxes are the Development Flight Instrumentation that recorded the flight.',
+        ...photo('sts-1', 'payload-bay')
+      },
+      {
+        id: 'cutaway',
+        category: 'engine',
+        title: 'Columbia in section',
+        caption: 'Two decks of cabin, the 60-foot payload bay and the main engines, cut just off center. Propellant tanks and internal frames are not modeled.',
+        ...photo('sts-1', 'cutaway')
+      },
+      {
+        id: 'engine-cluster',
+        category: 'engine',
+        title: 'Three main engines, two OMS engines',
+        caption: 'The three large bells belong to the RS-25 main engines. The smaller pair beside the top one made the burns into orbit and home again. The body flap sits below.',
+        ...photo('sts-1', 'engine-cluster')
+      },
+      {
+        id: 'cutaway-engine',
+        category: 'engine',
+        title: 'Inside a main engine',
+        caption: 'The same cut through the upper RS-25. Follow the copper-colored chamber to the throat, then out through the nozzle. Reinforcing bands wrap the next bell.',
+        ...photo('sts-1', 'cutaway-engine')
+      },
+      {
+        id: 'cutaway-cabin',
+        category: 'cockpit',
+        title: 'Flight deck above, middeck below',
+        caption: 'Young and Crippen flew from the upper deck. Lockers line the middeck under it, and the airlock at the back leads to the payload bay.',
+        ...photo('sts-1', 'cutaway-cabin')
+      },
+      {
+        id: 'flight-deck',
+        category: 'cockpit',
+        title: 'Forward flight deck',
+        caption: 'The view between the two ejection seats: three green displays, twin attitude indicators and a hand controller for each pilot.',
+        ...photo('sts-1', 'flight-deck')
+      },
+      {
+        id: 'commander',
+        category: 'cockpit',
+        title: 'Commander’s station',
+        caption: 'John Young’s seat on the left. A sighting reticle glows in the window above the attitude indicator and the ascent trajectory display.',
+        ...photo('sts-1', 'commander')
+      },
+      {
+        id: 'c3',
+        category: 'cockpit',
+        title: 'Center console, Panel C3',
+        caption: 'Autopilot keys on the left, booster and tank separation switches on the right. The layout follows a Rockwell drawing and an October 1980 NASA photograph.',
+        ...photo('sts-1', 'c3')
+      },
+      {
+        id: 'r1-r2',
+        category: 'cockpit',
+        title: 'Power and APU consoles, R1 and R2',
+        caption: 'The pilot’s right-hand panels. R1 on top handles electrical power and the cryogenic tanks. R2 below runs the auxiliary power units, hydraulics and main engine power.',
+        ...photo('sts-1', 'r1-r2')
+      },
+      {
+        id: 'overhead',
+        category: 'cockpit',
+        title: 'Overhead Panels O6, O7 and O8',
+        caption: 'Computers and star trackers on the left, aft thrusters in the middle, orbital maneuvering engines and forward thrusters on the right.',
+        ...photo('sts-1', 'overhead')
+      },
+      {
+        id: 'breakers',
+        category: 'cockpit',
+        title: 'Overhead breakers, O14 to O16',
+        caption: 'One panel for each main electrical bus. Across the whole cabin, all 424 circuit breakers identified for Columbia are fitted.',
+        ...photo('sts-1', 'breakers')
+      }
+    ]
+  },
+
   'lot-cts-v': {
     subtitle: '2019 Cadillac CTS-V · Edwards sandbox conversion',
     specs: [
