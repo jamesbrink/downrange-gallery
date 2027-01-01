@@ -18,6 +18,59 @@ const plate = (slug, name) => ({
 });
 
 window.DOWNRANGE_DOSSIERS = {
+  'lot-cts-v': {
+    subtitle: '2019 Cadillac CTS-V · Edwards sandbox conversion',
+    specs: [
+      { label: 'Engine', value: '416 cu in twin-turbo V8' },
+      { label: 'Output', value: '1,200 hp at the crank (estimated)' },
+      { label: 'Drivetrain', value: 'Eight-speed automatic · rear-wheel drive' },
+      { label: 'Finish', value: 'Crystal White Tricoat' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Crystal White at Edwards',
+        caption: 'A mesh grille, vertical running lights and a vented hood give little away about the twin turbos underneath. This fictional sedan lives at the Edwards Exchange in Downrange.',
+        ...plate('lot-cts-v', 'front')
+      },
+      {
+        id: 'rear',
+        category: 'exterior',
+        title: 'Spoiler and quad exhausts',
+        caption: 'The low decklid spoiler spans the gap between the vertical taillights. Two pairs of exhaust tips flank the rear diffuser.',
+        ...plate('lot-cts-v', 'rear')
+      },
+      {
+        id: 'twin-turbo',
+        category: 'engine',
+        title: 'A turbocharger on each bank',
+        caption: 'Twin top-mounted turbos replace the factory supercharger. The 1,200 hp figure is an estimated crankshaft target for this sandbox build.',
+        ...plate('lot-cts-v', 'twin-turbo')
+      },
+      {
+        id: 'brakes',
+        category: 'engine',
+        title: 'Dark Gold Brembos',
+        caption: 'A gold front caliper shows through the spokes of the 19-inch After Midnight wheel. The V badge sits just behind the wheel arch.',
+        ...plate('lot-cts-v', 'brakes')
+      },
+      {
+        id: 'driver',
+        category: 'cockpit',
+        title: 'From the driver’s seat',
+        caption: 'The tachometer occupies the center of the cluster. Look through the left side of the steering wheel for the boost readout.',
+        ...plate('lot-cts-v', 'driver')
+      },
+      {
+        id: 'cockpit',
+        category: 'cockpit',
+        title: 'Across the sill',
+        caption: 'The open driver’s door frames the front bucket, leather wheel and console shifter for the eight-speed automatic.',
+        ...plate('lot-cts-v', 'cockpit')
+      }
+    ]
+  },
   'lot-f100-chassis': {
     subtitle: '1957 Short-Wheelbase Chassis Cab · Pass 32 Cycles Archive',
     score: '9.6 / 10',

@@ -14,6 +14,10 @@ const types = {
 // Showcase films are alternate views of existing models. Keep the generated
 // catalog and saved model IDs independent of the available films.
 const films = {
+  'lot-cts-v': {
+    file: 'ctsv-showcase-web', duration: '0:24', caption: 'Crystal White · 2019', loop: true,
+    thumb: 'films/thumb-ctsv-showcase-web.jpg'
+  },
   'lot-f100-chassis': {
     file: 'f100-meadow-green', duration: '0:24', caption: 'Meadow Green · 1957', uhd: true,
     thumb: 'films/thumb-f100-meadow-green.jpg'
@@ -649,6 +653,7 @@ function stopFilm() {
   const video = get('film');
   if (video.hidden) return;
   video.pause();
+  video.loop = false;
   video.hidden = true;
   video.removeAttribute('src');
   video.removeAttribute('poster');
@@ -842,6 +847,7 @@ function selectDossierView(index, { opening = false } = {}) {
   if (isFilm) {
     const video = get('film');
     video.poster = poster(current);
+    video.loop = Boolean(view.film.loop);
     video.src = filmPath(view.film);
     video.hidden = false;
   } else if (isCompare) {
