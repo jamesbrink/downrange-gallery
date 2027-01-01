@@ -17,22 +17,53 @@ const films = {
   f4j: { file: 'f4j-open-canopies', duration: '0:24', caption: 'Open canopies' },
   'lot-mustang': { file: 'mustang-blue', duration: '0:20', caption: 'Blue hardtop · 1966' }
 };
+const DOSSIERS = window.DOWNRANGE_DOSSIERS || {};
+const DOSSIER_CATS = window.DOSSIER_CATEGORIES || [];
+
 const hasFilm = item => Object.hasOwn(films, item.id);
 const belongs = (item, key) => key === 'showcases' ? hasFilm(item) : key === 'all' || item.group === key;
 const poster = item => 'films/' + films[item.id].file + '.webp';
 const coverPath = item => group === 'showcases' ? poster(item) : imagePath(item, true);
 const filmCount = n => n + (n === 1 ? ' film' : ' films');
+
+function getDossier(item) {
+  if (!item) return null;
+  const base = DOSSIERS[item.id];
+  if (!base) return null;
+  const views = base.views.slice();
+  if (hasFilm(item) && !views.some(v => v.category === 'film')) {
+    const f = films[item.id];
+    views.push({
+      id: 'showcase-film',
+      category: 'film',
+      title: item.title + ' — Showcase Film',
+      caption: f.caption + ' · ' + f.duration,
+      film: f,
+      thumb: poster(item)
+    });
+  }
+  const categories = DOSSIER_CATS.filter(cat => views.some(v => v.category === cat.id));
+  return { ...base, views, categories };
+}
+
+const hasDossier = item => Boolean(item && DOSSIERS[item.id]);
+const dossierViewCount = item => {
+  const d = getDossier(item);
+  return d ? d.views.length : 0;
+};
+
 const spotlightPicks = {
   showcases: Object.keys(films),
-  all: ['sca905', 'uh1n', 'vandenberg-slc6', 'sts-1', 'voskhod-2', 'lot-crown-vic'],
-  aircraft: ['uh1n', 'kc135q', 'sca905', 'lockheed-t-33a-shooting-star-90939', 'nb52b', 'x15a2'],
-  spacecraft: ['voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'prometheus', 'sts-135', 'sts-1'],
+  all: ['gemini-iii-gt-3-molly-brown', 'lot-f100-chassis', 'x29a', 'sts-1', 'sca905', 'nb52b'],
+  aircraft: ['x29a', 'nb52b', 'uh1n', 'kc135q', 'sca905', 'x15a2'],
+  spacecraft: ['gemini-iii-gt-3-molly-brown', 'voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'sts-135', 'sts-1'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-voskhod-berkut', 'crew-shuttle-s1030a', 'crew-security-forces', 'crew-pad-firefighter'],
-  ground: ['lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'lunar-roving-vehicle-apollo-lunar-surface', 'ksc-crawler'],
+  ground: ['lot-f100-chassis', 'lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'ksc-crawler'],
   carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
   facilities: ['baikonur-site1', 'baikonur-mik-interior', 'patrick', 'edwards-06', 'lc-5-mercury-launch-pad', 'mercury-control'],
   misc: ['lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
 };
+
 // Published facility records carry a stable site key. Keep existing bookmarks
 // usable while older versions of the catalog are still in browser caches.
 const sites = {
@@ -58,9 +89,11 @@ const siteViews = key => catalog.filter(row => siteOf(row) === key);
 const viewCount = n => n + (n === 1 ? ' view' : ' views');
 let site = '';
 
-// Resolve old links and saved views to the same model. Only alias exact IDs
-// so a new variant can never be mistaken for a retired camera angle.
+// Resolve old links, short dossier slugs, and saved views to the same model.
 const retiredViews = {
+  'lot-f100-chassis': ['f100-chassis', 'f100'],
+  'gemini-iii-gt-3-molly-brown': ['gemini-iii', 'gt3', 'molly-brown'],
+  x29a: ['x-29a', 'grumman-x29a'],
   'b747-100': ['b747-100-cabin'],
   c141b: ['c141b-aft', 'c141b-gear'],
   c17a: ['c17a-stance'],
@@ -122,6 +155,7 @@ const portrait = item => item.group === 'crew' ||
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
+let activeDossier = null, activeViewIndex = 0;
 let saved = new Set(), toastTimer, focusPoint = null;
 try { saved = new Set((JSON.parse(localStorage.getItem('downrange.saved')) || []).map(canonical)); } catch {}
 const fmt = n => String(n).padStart(2, '0');
@@ -252,6 +286,7 @@ function feature(index) {
   slide = (index + featured.length) % featured.length;
   const item = featured[slide];
   const film = group === 'showcases' && films[item.id];
+  const dViews = dossierViewCount(item);
   const canvas = document.querySelector('.canvas');
   canvas.classList.toggle('film-cover', !!film);
   canvas.classList.toggle('tall', portrait(item));
@@ -271,16 +306,20 @@ function feature(index) {
   document.querySelector('.eyebrow use').setAttribute('href', film ? '#play' : 'collection/objects.svg#' + types[item.group][1]);
   get('spotlightLabel').textContent = savedOnly && saved.size
     ? 'Saved spotlight'
-    : film ? 'Showcase film' : (group === 'all' ? 'Featured spotlight' : types[group][0] + ' spotlight');
+    : film ? 'Showcase film'
+    : dViews ? 'Deep-dive dossier'
+    : (group === 'all' ? 'Featured spotlight' : types[group][0] + ' spotlight');
   get('featureGroup').textContent = types[item.group][0];
   get('featureGroup').hidden = group !== 'all';
   document.querySelector('.eyebrow .sep').hidden = group !== 'all';
   get('featureName').textContent = item.id === 'vandenberg-slc6' ? 'Enterprise at SLC-6' : item.title;
   get('featureDetail').textContent = film ? film.caption + ' · ' + film.duration : label(item);
-  const action = film ? 'Watch showcase' : 'Inspect model';
-  get('open').setAttribute('aria-label', action);
-  get('open').querySelector('span').textContent = action;
-  get('open').querySelector('use').setAttribute('href', film ? '#play' : '#expand');
+  const action = film ? 'Watch showcase' : dViews ? 'Deep Dive · ' + dViews + ' views' : 'Inspect model';
+  const openBtn = get('open');
+  openBtn.classList.toggle('is-dossier', !film && dViews > 0);
+  openBtn.setAttribute('aria-label', action);
+  openBtn.querySelector('span').textContent = action;
+  openBtn.querySelector('use').setAttribute('href', film ? '#play' : dViews ? '#layers' : '#expand');
   get('plate').textContent = fmt(slide + 1) + ' / ' + fmt(featured.length);
   [...get('dots').children].forEach((el, i) => el.setAttribute('aria-current', i === slide));
 }
@@ -320,7 +359,9 @@ function toggle(item) {
 
 function card(item, showGroupBadge) {
   const film = group === 'showcases' && films[item.id];
+  const dViews = !film ? dossierViewCount(item) : 0;
   const article = document.createElement('article');
+  if (dViews) article.className = 'has-dossier-card';
   const link = document.createElement('a');
   link.href = '#' + item.id;
   link.className = 'card';
@@ -346,13 +387,24 @@ function card(item, showGroupBadge) {
     pic.append(svgIcon('#play'), time);
   }
   const body = document.createElement('div');
-  if (showGroupBadge) {
-    const badge = document.createElement('span');
-    badge.className = 'card-badge mono';
-    badge.textContent = types[item.group][0];
-    body.append(badge);
-  }
   body.className = 'card-body';
+  if (showGroupBadge || dViews) {
+    const metaRow = document.createElement('div');
+    metaRow.className = 'card-meta-row';
+    if (showGroupBadge) {
+      const badge = document.createElement('span');
+      badge.className = 'card-badge mono';
+      badge.textContent = types[item.group][0];
+      metaRow.append(badge);
+    }
+    if (dViews) {
+      const pill = document.createElement('span');
+      pill.className = 'dossier-pill mono';
+      pill.append(svgIcon('#layers'), document.createTextNode('Deep Dive · ' + dViews + ' views'));
+      metaRow.append(pill);
+    }
+    body.append(metaRow);
+  }
   const h = document.createElement('h3');
   const info = document.createElement('p');
   h.textContent = item.title;
@@ -460,7 +512,6 @@ function scrollToCollection() {
   const rect = section.getBoundingClientRect();
   const targetY = window.scrollY + rect.top;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Scroll cleanly to the top of #collection if user is above it OR scrolled deep past its header.
   if (rect.top > 12 || rect.top < -90) {
     window.scrollTo({ top: Math.max(0, targetY), behavior: reduce ? 'auto' : 'smooth' });
   }
@@ -469,7 +520,9 @@ function scrollToCollection() {
 function matchesTokens(item, tokens) {
   if (!tokens.length) return true;
   const place = sites[siteOf(item)]?.slice(0, 2).join(' ') || '';
-  const haystack = [describe(item), types[item.group][0], place, films[item.id]?.caption, ...(item.specs || [])]
+  const d = getDossier(item);
+  const dText = d ? [d.subtitle, d.lineage?.badge, ...d.specs.map(s => s.label + ' ' + s.value), ...d.views.map(v => v.title)].join(' ') : '';
+  const haystack = [describe(item), types[item.group][0], place, films[item.id]?.caption, ...(item.specs || []), dText]
     .join(' ').toLowerCase().replace(/-/g, '');
   return tokens.every(term => haystack.includes(term.replace(/-/g, '')));
 }
@@ -564,11 +617,14 @@ function selectGroup(key, triggerButton) {
 }
 
 function zoom(active, [x, y] = [.5, .5]) {
-  get('photo').classList.toggle('zoomed', active);
+  const frame = get('photo');
+  frame.classList.toggle('zoomed', active);
+  frame.classList.remove('dragging');
   get('zoom').setAttribute('aria-pressed', active);
   get('zoom').setAttribute('aria-label', active ? 'Fit image' : 'Zoom image');
-  const frame = get('photo');
-  frame.scrollTo(frame.scrollWidth * x - frame.clientWidth / 2, frame.scrollHeight * y - frame.clientHeight / 2);
+  if (active) {
+    frame.scrollTo(frame.scrollWidth * x - frame.clientWidth / 2, frame.scrollHeight * y - frame.clientHeight / 2);
+  }
 }
 
 function stopFilm() {
@@ -582,16 +638,14 @@ function stopFilm() {
 }
 
 function playShowcase(item) {
-  // Stay in the click handler so mobile browsers can honor the play request.
   history.pushState(null, '', '#' + item.id);
-  openPlate(item, true);
+  openPlate(item, { watch: true });
   playFilm();
 }
 
 function playFilm() {
   const video = get('film');
   video.focus({ preventScroll: true });
-  // Leave native controls available when the browser requires another tap.
   video.play().catch(() => {});
 }
 
@@ -599,12 +653,293 @@ function switchView() {
   const watch = get('film').hidden;
   const suffix = watch === (group === 'showcases') ? '' : watch ? '/film' : '/still';
   history.replaceState(null, '', '#' + current.id + suffix);
-  openPlate(current, watch);
+  openPlate(current, { watch });
   if (watch) playFilm();
 }
 
-function openPlate(item, watch = group === 'showcases') {
+/* Interactive Day ↔ Night Split Controls */
+function setCompareSplit(pct) {
+  const clamped = Math.max(0, Math.min(100, Math.round(pct)));
+  get('compareFrame').style.setProperty('--split', clamped + '%');
+  get('compareSlider').value = String(clamped);
+  for (const btn of document.querySelectorAll('.compare-controls button')) {
+    const target = Number(btn.dataset.split);
+    const active = (target === 100 && clamped >= 95) ||
+      (target === 0 && clamped <= 5) ||
+      (target === 50 && clamped > 5 && clamped < 95);
+    btn.setAttribute('aria-pressed', active);
+  }
+}
+
+function renderProvenance(dossier) {
+  const bar = get('provenanceBar');
+  const scoreBadge = get('scoreBadge');
+  const lineageBadge = get('lineageBadge');
+  const lineageLinks = get('lineageLinks');
+
+  if (!dossier) {
+    bar.hidden = true;
+    return;
+  }
+  bar.hidden = false;
+  if (dossier.score && dossier.score !== 'fly-family') {
+    scoreBadge.textContent = 'Blind Review · ' + dossier.score;
+    scoreBadge.title = dossier.scoreNote || '';
+    scoreBadge.hidden = false;
+  } else {
+    scoreBadge.hidden = true;
+  }
+
+  if (dossier.lineage?.badge) {
+    lineageBadge.replaceChildren(svgIcon('#branch'), document.createTextNode(dossier.lineage.badge));
+    lineageBadge.title = dossier.scoreNote || '';
+    lineageBadge.hidden = false;
+  } else {
+    lineageBadge.hidden = true;
+  }
+
+  const validLinks = (dossier.lineage?.links || []).filter(l => catalog.some(c => c.id === l.id));
+  lineageLinks.replaceChildren(...validLinks.map(l => {
+    const a = document.createElement('a');
+    a.className = 'lineage-link';
+    a.href = '#' + l.id;
+    a.textContent = '→ ' + l.label;
+    return a;
+  }));
+  lineageLinks.hidden = !validLinks.length;
+}
+
+function renderDossierTabs(dossier, currentView) {
+  const tabsEl = get('dossierTabs');
+  tabsEl.replaceChildren();
+  dossier.categories.forEach((cat, idx) => {
+    const count = dossier.views.filter(v => v.category === cat.id).length;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.role = 'tab';
+    btn.className = 'dossier-tab';
+    btn.dataset.category = cat.id;
+    btn.setAttribute('aria-selected', currentView.category === cat.id);
+    btn.append(svgIcon(cat.icon));
+    const lbl = document.createElement('span');
+    lbl.textContent = cat.label;
+    const cnt = document.createElement('span');
+    cnt.className = 'tab-count';
+    cnt.textContent = count;
+    const key = document.createElement('span');
+    key.className = 'tab-key';
+    key.textContent = String(idx + 1);
+    btn.append(lbl, cnt, key);
+    btn.onclick = () => selectDossierCategory(cat.id);
+    tabsEl.append(btn);
+  });
+  const activeTab = tabsEl.querySelector('[aria-selected="true"]');
+  if (activeTab) activeTab.scrollIntoView({ behavior: 'auto', inline: 'nearest', block: 'nearest' });
+}
+
+function renderFilmstrip(dossier, currentView) {
+  const strip = get('filmstrip');
+  const catViews = dossier.views.filter(v => v.category === currentView.category);
+  const showStrip = catViews.length > 1;
+  get('filmstripWrap').hidden = !showStrip;
+  strip.replaceChildren();
+  if (!showStrip) return;
+
+  catViews.forEach(view => {
+    const globalIdx = dossier.views.indexOf(view);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'thumb-btn';
+    btn.setAttribute('role', 'listitem');
+    btn.setAttribute('aria-current', view === currentView);
+    const wrap = document.createElement('span');
+    wrap.className = 'thumb-img-wrap';
+    const img = new Image();
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.alt = '';
+    img.src = view.thumb || view.src;
+    wrap.append(img);
+    if (view.day && view.night) {
+      const tag = document.createElement('span');
+      tag.className = 'thumb-badge';
+      tag.textContent = 'Day / Night';
+      wrap.append(tag);
+    } else if (view.film) {
+      const tag = document.createElement('span');
+      tag.className = 'thumb-badge';
+      tag.textContent = view.film.duration;
+      wrap.append(tag);
+    }
+    const labelEl = document.createElement('span');
+    labelEl.className = 'thumb-label';
+    labelEl.textContent = view.title;
+    btn.append(wrap, labelEl);
+    btn.onclick = () => selectDossierView(globalIdx, true);
+    strip.append(btn);
+  });
+
+  const activeBtn = strip.querySelector('[aria-current="true"]');
+  if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+}
+
+function updateDossierHash(item, view) {
+  if (!item || !view) return;
+  const firstOfCat = activeDossier.views.find(v => v.category === view.category);
+  const path = view === firstOfCat && view === activeDossier.views[0]
+    ? item.id
+    : view === firstOfCat
+      ? `${item.id}/${view.category}`
+      : `${item.id}/${view.category}/${view.id}`;
+  history.replaceState(null, '', '#' + path);
+}
+
+function selectDossierView(index, updateUrl = true) {
+  if (!activeDossier || !current) return;
+  const total = activeDossier.views.length;
+  activeViewIndex = ((index % total) + total) % total;
+  const view = activeDossier.views[activeViewIndex];
+
   stopFilm();
+  zoom(false);
+
+  const isCompare = Boolean(view.day && view.night);
+  const isFilm = Boolean(view.film);
+
+  get('photo').hidden = isCompare || isFilm;
+  get('compare').hidden = !isCompare;
+  get('zoom').hidden = isCompare || isFilm;
+
+  if (isFilm) {
+    const video = get('film');
+    video.poster = poster(current);
+    video.src = 'films/' + view.film.file + '.mp4';
+    video.hidden = false;
+  } else if (isCompare) {
+    const dayImg = get('compareDay');
+    const nightImg = get('compareNight');
+    const frame = get('compareFrame');
+    dayImg.onload = () => {
+      if (dayImg.naturalWidth && dayImg.naturalHeight) {
+        frame.style.aspectRatio = dayImg.naturalWidth + '/' + dayImg.naturalHeight;
+      }
+    };
+    dayImg.src = view.day;
+    dayImg.alt = view.title + ' (Daylight)';
+    nightImg.src = view.night;
+    nightImg.alt = view.title + ' (Night backlit)';
+    if (dayImg.complete && dayImg.naturalWidth) {
+      frame.style.aspectRatio = dayImg.naturalWidth + '/' + dayImg.naturalHeight;
+    }
+    setCompareSplit(50);
+  } else {
+    get('photo').classList.remove('vertical');
+    const large = get('large');
+    large.src = view.src;
+    large.alt = current.title + ' — ' + view.title;
+  }
+
+  renderDossierTabs(activeDossier, view);
+  renderFilmstrip(activeDossier, view);
+
+  get('viewCounter').textContent = 'Plate ' + fmt(activeViewIndex + 1) + ' / ' + fmt(total);
+  get('viewPrev').hidden = get('viewNext').hidden = total < 2;
+
+  get('viewTitle').textContent = view.title;
+  get('viewCaption').textContent = view.caption || '';
+  get('viewMeta').hidden = false;
+  get('notes').scrollTop = 0;
+
+  if (updateUrl) updateDossierHash(current, view);
+  document.title = current.title + ' · ' + view.title + ' — Downrange';
+}
+
+function selectDossierCategory(catId) {
+  if (!activeDossier) return;
+  const idx = activeDossier.views.findIndex(v => v.category === catId);
+  if (idx >= 0) selectDossierView(idx, true);
+}
+
+function stepDossierView(delta) {
+  if (!activeDossier) return;
+  selectDossierView(activeViewIndex + delta, true);
+}
+
+function openPlate(item, opts = {}) {
+  const { watch = group === 'showcases', category = '', viewId = '' } = opts;
+  stopFilm();
+  const dossier = getDossier(item);
+  activeDossier = dossier;
+  viewer.classList.toggle('has-dossier', Boolean(dossier));
+
+  if (!viewer.open) {
+    const key = siteOf(item);
+    sequence = visible.includes(item) ? visible.slice()
+      : group === 'showcases' && hasFilm(item) ? catalog.filter(hasFilm)
+      : key ? siteViews(key) : catalog;
+    viewer.showModal();
+    viewer.focus({ preventScroll: true });
+  }
+  current = item;
+
+  const scopeLabel = group === 'showcases' && hasFilm(item) ? 'Showcases' : types[item.group][0];
+  get('position').textContent = scopeLabel + ' · ' + fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length);
+  get('viewerGroup').textContent = dossier ? 'Deep-Dive Dossier · ' + types[item.group][0] : (sites[siteOf(item)]?.[0] || types[item.group][0]);
+  get('model').textContent = item.title;
+  get('toast').textContent = '';
+  savedState(get('save'), item);
+
+  const multiModel = sequence.length >= 2;
+  get('forward').disabled = get('back').disabled = !multiModel;
+  get('prevModelTop').hidden = get('nextModelTop').hidden = !dossier;
+  get('prevModelTop').disabled = get('nextModelTop').disabled = !multiModel;
+
+  if (dossier) {
+    get('watch').hidden = true;
+    get('dossierTabsBar').hidden = false;
+    get('details').textContent = dossier.subtitle || label(item);
+    get('blurb').textContent = '';
+    get('specs').replaceChildren();
+    renderProvenance(dossier);
+
+    const specList = get('dossierSpecs');
+    specList.replaceChildren(...(dossier.specs || []).map(s => {
+      const wrap = document.createElement('div');
+      wrap.className = 'dossier-spec-item';
+      const dt = document.createElement('dt');
+      dt.textContent = s.label;
+      const dd = document.createElement('dd');
+      dd.textContent = s.value;
+      wrap.append(dt, dd);
+      return wrap;
+    }));
+    specList.hidden = !(dossier.specs && dossier.specs.length);
+    get('notes').hidden = false;
+
+    let startIndex = 0;
+    if (viewId) {
+      const byId = dossier.views.findIndex(v => v.id === viewId);
+      if (byId >= 0) startIndex = byId;
+    } else if (category) {
+      const byCat = dossier.views.findIndex(v => v.category === category);
+      if (byCat >= 0) startIndex = byCat;
+    } else if (watch && hasFilm(item)) {
+      const filmIdx = dossier.views.findIndex(v => v.category === 'film');
+      if (filmIdx >= 0) startIndex = filmIdx;
+    }
+    selectDossierView(startIndex, false);
+    return;
+  }
+
+  // Standard single-plate / showcase-film inspection mode
+  renderProvenance(null);
+  get('dossierTabsBar').hidden = true;
+  get('filmstripWrap').hidden = true;
+  get('compare').hidden = true;
+  get('viewPrev').hidden = get('viewNext').hidden = true;
+  get('viewMeta').hidden = true;
+  get('dossierSpecs').hidden = true;
+
   const film = watch && hasFilm(item) && films[item.id];
   get('photo').hidden = get('zoom').hidden = !!film;
   const toggleView = get('watch');
@@ -619,20 +954,6 @@ function openPlate(item, watch = group === 'showcases') {
     video.src = 'films/' + film.file + '.mp4';
     video.hidden = false;
   }
-  if (!viewer.open) {
-    const key = siteOf(item);
-    // A spotlight can sit outside the current search. Keep its arrows within
-    // Showcases instead of stepping through unrelated models in the catalog.
-    sequence = visible.includes(item) ? visible.slice()
-      : group === 'showcases' && hasFilm(item) ? catalog.filter(hasFilm)
-      : key ? siteViews(key) : catalog;
-    viewer.showModal();
-  }
-  current = item;
-  const scopeLabel = group === 'showcases' && hasFilm(item) ? 'Showcases' : types[item.group][0];
-  get('position').textContent = scopeLabel + ' · ' + fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length);
-  get('viewerGroup').textContent = sites[siteOf(item)]?.[0] || types[item.group][0];
-  get('model').textContent = item.title;
   get('details').textContent = film ? film.caption + ' · ' + film.duration : label(item);
   const notes = get('notes');
   get('blurb').textContent = item.blurb || '';
@@ -646,8 +967,6 @@ function openPlate(item, watch = group === 'showcases') {
   get('photo').classList.toggle('vertical', portrait(item));
   if (!film) get('large').src = imagePath(item);
   get('large').alt = describe(item);
-  get('toast').textContent = '';
-  savedState(get('save'), item);
   zoom(false);
   if (focusPoint) {
     const point = focusPoint;
@@ -656,23 +975,35 @@ function openPlate(item, watch = group === 'showcases') {
       if (viewer.open && current === item) zoom(true, point);
     }).catch(() => {});
   }
-  get('forward').disabled = get('back').disabled = sequence.length < 2;
   document.title = item.title + ' — Downrange';
 }
 
 function route() {
-  const [raw, mode] = location.hash.slice(1).split('/');
+  const parts = location.hash.slice(1).split('/').filter(Boolean);
+  const [raw = '', seg1 = '', seg2 = ''] = parts;
   const id = canonical(raw);
   const item = catalog.find(v => v.id === id);
-  // Older saved links to the LC-5 equipment still name the ground filter.
   if (item?.group === 'misc' && group === 'ground') {
     group = item.group;
     site = '';
     filter();
   }
-  if (item && id !== raw) history.replaceState(null, '', '#' + id);
-  if (item) openPlate(item, mode ? mode === 'film' : group === 'showcases');
-  else if (viewer.open) viewer.close();
+  if (item && id !== raw) {
+    const suffix = [seg1, seg2].filter(Boolean).join('/');
+    history.replaceState(null, '', '#' + id + (suffix ? '/' + suffix : ''));
+  }
+  if (item) {
+    if (hasDossier(item)) {
+      const catIds = new Set(DOSSIER_CATS.map(c => c.id));
+      const category = catIds.has(seg1) ? seg1 : '';
+      const viewId = category ? seg2 : seg1;
+      openPlate(item, { watch: seg1 === 'film', category, viewId });
+    } else {
+      openPlate(item, { watch: seg1 ? seg1 === 'film' : group === 'showcases' });
+    }
+  } else if (viewer.open) {
+    viewer.close();
+  }
 }
 
 function move(step) {
@@ -727,9 +1058,80 @@ function swipe(target, step) {
   }, { passive: false });
 }
 
+function wirePhotoPan() {
+  const photo = get('photo');
+  let drag = null;
+  let didDrag = false;
+
+  photo.addEventListener('pointerdown', e => {
+    if (!photo.classList.contains('zoomed') || e.button !== 0) return;
+    drag = { x: e.clientX, y: e.clientY, left: photo.scrollLeft, top: photo.scrollTop };
+    didDrag = false;
+    photo.classList.add('dragging');
+    photo.setPointerCapture(e.pointerId);
+  });
+  photo.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x;
+    const dy = e.clientY - drag.y;
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) didDrag = true;
+    photo.scrollLeft = drag.left - dx;
+    photo.scrollTop = drag.top - dy;
+  });
+  const endDrag = () => {
+    drag = null;
+    photo.classList.remove('dragging');
+  };
+  photo.addEventListener('pointerup', endDrag);
+  photo.addEventListener('pointercancel', endDrag);
+
+  photo.onclick = e => {
+    if (didDrag) { didDrag = false; return; }
+    if (photo.classList.contains('zoomed')) return zoom(false);
+    const box = get('large').getBoundingClientRect();
+    const ratio = get('large').naturalWidth / get('large').naturalHeight;
+    const w = Math.min(box.width, box.height * ratio), h = w / ratio;
+    zoom(true, [.5 + (e.clientX - box.x - box.width / 2) / w, .5 + (e.clientY - box.y - box.height / 2) / h]);
+  };
+}
+
+function wireCompare() {
+  const frame = get('compareFrame');
+  const slider = get('compareSlider');
+  let dragging = false;
+
+  const updateFromClientX = clientX => {
+    const rect = frame.getBoundingClientRect();
+    if (!rect.width) return;
+    const pct = ((clientX - rect.left) / rect.width) * 100;
+    setCompareSplit(pct);
+  };
+
+  slider.addEventListener('input', () => setCompareSplit(Number(slider.value)));
+  frame.addEventListener('pointerdown', e => {
+    if (e.target === slider) return;
+    dragging = true;
+    frame.setPointerCapture(e.pointerId);
+    updateFromClientX(e.clientX);
+  });
+  frame.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    updateFromClientX(e.clientX);
+  });
+  const stop = () => { dragging = false; };
+  frame.addEventListener('pointerup', stop);
+  frame.addEventListener('pointercancel', stop);
+
+  for (const btn of document.querySelectorAll('.compare-controls button')) {
+    btn.onclick = () => setCompareSplit(Number(btn.dataset.split));
+  }
+}
+
 function wire() {
   swipe(document.querySelector('.canvas'), step => feature(slide + step));
-  swipe(get('photo'), move);
+  swipe(get('photo'), step => activeDossier ? stepDossierView(step) : move(step));
+  wirePhotoPan();
+  wireCompare();
 
   for (const [key, [name, icon]] of Object.entries(types)) {
     if (!catalog.some(item => belongs(item, key))) continue;
@@ -797,13 +1199,6 @@ function wire() {
   };
   get('zoom').onclick = () => zoom(!get('photo').classList.contains('zoomed'));
   get('watch').onclick = switchView;
-  get('photo').onclick = e => {
-    if (get('photo').classList.contains('zoomed')) return zoom(false);
-    const box = get('large').getBoundingClientRect();
-    const ratio = get('large').naturalWidth / get('large').naturalHeight;
-    const w = Math.min(box.width, box.height * ratio), h = w / ratio;
-    zoom(true, [.5 + (e.clientX - box.x - box.width / 2) / w, .5 + (e.clientY - box.y - box.height / 2) / h]);
-  };
   get('save').onclick = () => toggle(current);
   get('share').onclick = async () => {
     clearTimeout(toastTimer);
@@ -811,16 +1206,19 @@ function wire() {
     catch { get('toast').textContent = location.href; }
     toastTimer = setTimeout(() => { get('toast').textContent = ''; }, 3300);
   };
-  get('back').onclick = () => move(-1);
-  get('forward').onclick = () => move(1);
+  get('back').onclick = get('prevModelTop').onclick = () => move(-1);
+  get('forward').onclick = get('nextModelTop').onclick = () => move(1);
+  get('viewPrev').onclick = () => stepDossierView(-1);
+  get('viewNext').onclick = () => stepDossierView(1);
   get('close').onclick = closePlate;
   viewer.addEventListener('click', e => { if (e.target === viewer) closePlate(); });
   get('story').addEventListener('click', e => { if (e.target === get('story')) get('story').close(); });
   viewer.addEventListener('cancel', e => { e.preventDefault(); closePlate(); });
   viewer.onclose = () => {
-    // A fast history traversal can reopen the dialog before close is delivered.
     if (viewer.open) return;
     stopFilm();
+    activeDossier = null;
+    viewer.classList.remove('has-dossier');
     if (savedOnly && current && sequence !== catalog) {
       const link = get('star-' + current.id)?.closest('article')?.querySelector('.card');
       (link || get('reset')).focus();
@@ -838,7 +1236,11 @@ function wire() {
   });
   window.addEventListener('hashchange', route);
   document.addEventListener('keydown', e => {
-    if (e.target.matches('input, video') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
+    if (e.target.matches('input[type="search"], video') || e.metaKey || e.ctrlKey || e.altKey || get('story').open) return;
+    if (e.target.matches('input[type="range"]')) {
+      if (e.key === 'Escape') closePlate();
+      return;
+    }
     const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (viewer.open && get('photo').classList.contains('zoomed') && e.key.startsWith('Arrow')) {
       const vertical = { ArrowUp: -1, ArrowDown: 1 }[e.key];
@@ -846,7 +1248,21 @@ function wire() {
       get('photo').scrollBy((step || 0) * 80, (vertical || 0) * 80);
       return;
     }
-    if (step) { e.preventDefault(); if (viewer.open) move(step); else feature(slide + step); }
+    if (viewer.open && activeDossier) {
+      if (/^[1-5]$/.test(e.key)) {
+        const cat = activeDossier.categories[Number(e.key) - 1];
+        if (cat) { e.preventDefault(); selectDossierCategory(cat.id); }
+        return;
+      }
+      if (e.key === '[') { e.preventDefault(); move(-1); return; }
+      if (e.key === ']') { e.preventDefault(); move(1); return; }
+      if (step) { e.preventDefault(); stepDossierView(step); return; }
+    } else if (step) {
+      e.preventDefault();
+      if (viewer.open) move(step);
+      else feature(slide + step);
+      return;
+    }
     if (!viewer.open && e.key === '/') { e.preventDefault(); get('query').focus(); }
   });
 }
@@ -854,9 +1270,10 @@ function wire() {
 fetch('collection/catalog.json', { cache: 'no-cache' }).then(response => response.json()).then(rows => {
   // Old catalogs can outlive a deployment in intermediary caches.
   for (const item of rows) {
-    if (item.group === 'shuttle') Object.assign(item, {group: 'spacecraft', landscape: true});
+    if (item.group === 'shuttle') Object.assign(item, { group: 'spacecraft', landscape: true });
   }
   const picks = [
+    'Ford F-100 Chassis Cab', 'Gemini III', 'Grumman X-29A', 'Boeing NB-52B',
     'Boeing 747-100 SCA', 'Bell UH-1N Twin Huey', 'Ford LTD Crown Victoria',
     'Columbia', 'KSC Harbor Tug', 'Oshkosh P-4 Crash Truck',
     'Agena Target Vehicle', 'NASA Barge Pegasus',

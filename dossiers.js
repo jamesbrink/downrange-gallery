@@ -1,0 +1,371 @@
+'use strict';
+
+// Structured Deep-Dive dossier registry for high-detail Downrange hardware.
+// Each dossier attaches to an existing catalog item ID and supplies categorized
+// exterior, mechanical/cutaway, cockpit, macro, and film views plus verified
+// engineering provenance and fly-family lineage links.
+window.DOSSIER_CATEGORIES = [
+  { id: 'exterior', label: 'Exterior', short: 'Exterior', icon: 'collection/objects.svg#camera' },
+  { id: 'engine', label: 'Engine & Mechanical', short: 'Mechanical', icon: 'collection/objects.svg#engine' },
+  { id: 'cockpit', label: 'Cockpit & Interior', short: 'Cockpit', icon: 'collection/objects.svg#seat' },
+  { id: 'macro', label: 'Macro Details', short: 'Macro', icon: 'collection/objects.svg#inspect' },
+  { id: 'film', label: 'Showcase Film', short: 'Film', icon: '#play' }
+];
+
+const plate = (slug, name) => ({
+  src: `dossiers/${slug}/${name}.webp`,
+  thumb: `dossiers/${slug}/thumb-${name}.webp`
+});
+
+window.DOWNRANGE_DOSSIERS = {
+  'lot-f100-chassis': {
+    subtitle: '1957 Short-Wheelbase Chassis Cab · Pass 32 Cycles Archive',
+    score: '9.6 / 10',
+    scoreNote: 'Blind photorealism review (9.9 / 10 macro cowl & tire)',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Flareside Tow' },
+        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Body' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '110 in (short frame)' },
+      { label: 'Powerplant', value: '223 cu in Mileage Maker I-6' },
+      { label: 'Transmission', value: '3-speed column manual' },
+      { label: 'Rear Axle', value: 'Ford 9-inch · leaf springs' },
+      { label: 'Review', value: '9.6 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'hero-white',
+        category: 'exterior',
+        title: 'Hero White Studio Three-Quarter',
+        caption: 'Short-wheelbase 1957 F-100 cab ahead of the exposed C-channel ladder frame, twin-beam grille slots, and steel wheels.',
+        ...plate('lot-f100-chassis', 'hero-white')
+      },
+      {
+        id: 'hood-open-front',
+        category: 'exterior',
+        title: 'Raised Clamshell Hood & Engine Bay',
+        caption: 'Full-width hood lifted on stamped steel hinges to reveal the radiator core support, horn, and Ford blue 223 inline-six.',
+        ...plate('lot-f100-chassis', 'hood-open-front')
+      },
+      {
+        id: 'engine-223-block',
+        category: 'engine',
+        title: '223 Mileage Maker Inline-Six Block',
+        caption: 'Overhead-valve iron block with cast "FIRING ORDER 1-5-3-6-2-4" intake manifold, oil-bath air cleaner, radiator hoses, battery, and brake master cylinder.',
+        ...plate('lot-f100-chassis', 'engine-223-block')
+      },
+      {
+        id: 'ladder-frame-rear',
+        category: 'engine',
+        title: 'Bare Ladder Frame & 7-Rib Cab Back',
+        caption: 'Exposed frame rails behind the stamped seven-rib rear cab wall, showing driveshaft angle, spare carrier, and rear leaf packs.',
+        ...plate('lot-f100-chassis', 'ladder-frame-rear')
+      },
+      {
+        id: 'underside-planform',
+        category: 'engine',
+        title: 'Complete Underside Running Gear',
+        caption: 'Full bottom planform tracing the blue bellhousing, single exhaust with muffler, tubular crossmembers, driveshaft, and frame-mounted spare wheel.',
+        ...plate('lot-f100-chassis', 'underside-planform')
+      },
+      {
+        id: 'front-ibeam-axle',
+        category: 'engine',
+        title: 'Forged Front I-Beam Axle & Oil Pan',
+        caption: 'Solid dropped I-beam front axle, U-bolt spring plates, stacked leaf springs, shock mounts, and stamped steel oil pan with drain plug.',
+        ...plate('lot-f100-chassis', 'front-ibeam-axle')
+      },
+      {
+        id: 'rear-9inch-axle',
+        category: 'engine',
+        title: 'Ford 9-Inch Rear Axle & Brake Lines',
+        caption: 'Differential carrier housing, brass T-fitting with rigid steel brake tubing, angled hydraulic dampers, and drum backing plates.',
+        ...plate('lot-f100-chassis', 'rear-9inch-axle')
+      },
+      {
+        id: 'dash-cluster',
+        category: 'cockpit',
+        title: '1957 Instrument Cluster & Odometer Drums',
+        caption: 'Recessed speedometer dial with mechanical odometer drums, fuel and temperature gauges, red GEN/OIL jewel lamps, and painted steel dash brow.',
+        ...plate('lot-f100-chassis', 'dash-cluster')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station & Three-Spoke Wheel',
+        caption: 'Ribbed steering wheel with Ford gear-and-lightning horn crest, cowl vent pull handle, treaded pedals, and ignition cylinder.',
+        ...plate('lot-f100-chassis', 'driver-station')
+      },
+      {
+        id: 'cab-panorama',
+        category: 'cockpit',
+        title: 'Full Cab Interior & Heater Plenum',
+        caption: 'Across-the-cab view taking in the painted dash, glovebox latch, under-dash fresh-air heater housing, defroster ducting, and vinyl bench.',
+        ...plate('lot-f100-chassis', 'cab-panorama')
+      },
+      {
+        id: 'cowl-vent',
+        category: 'macro',
+        title: 'Wrap-Around Windshield & 28-Slot Cowl Vent',
+        caption: 'Macro study (9.9 / 10) of the rubber windshield weatherstrip, corner molding seam, wiper spindles, and stamped 28-slot fresh-air cowl grille.',
+        ...plate('lot-f100-chassis', 'cowl-vent')
+      },
+      {
+        id: 'firestone-wheel',
+        category: 'macro',
+        title: 'Firestone Bias-Ply Tire & Lug Studs',
+        caption: 'Macro study (9.9 / 10) showing raised Firestone sidewall lettering, zig-zag tread sipes, brass valve stem, painted steel wheel, and lug hardware.',
+        ...plate('lot-f100-chassis', 'firestone-wheel')
+      }
+    ]
+  },
+
+  'gemini-iii-gt-3-molly-brown': {
+    subtitle: 'GT-3 "Molly Brown" & Titan II GLV-3 · Revision 31 Cycles Archive',
+    score: '9.0 / 10',
+    scoreNote: 'Blind photorealism review across exterior, engines & cockpit',
+    lineage: {
+      badge: 'Gemini Program Lineage',
+      links: [
+        { id: 'gemini-iv', label: 'Gemini IV' },
+        { id: 'gemini-viii', label: 'Gemini VIII' },
+        { id: 'lc-19-gemini-erector-stand', label: 'LC-19 Stand' }
+      ]
+    },
+    specs: [
+      { label: 'Mission', value: 'GT-3 · 23 March 1965' },
+      { label: 'Crew', value: 'V. I. Grissom & J. W. Young' },
+      { label: 'Launch Vehicle', value: 'Titan II GLV-3 (2× LR87-AJ-7)' },
+      { label: 'Hull Skin', value: 'Corrugated René 41 shingles' },
+      { label: 'Review', value: '9.0 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'spacecraft-quarter',
+        category: 'exterior',
+        title: 'Spacecraft Reentry & Adapter Module',
+        caption: 'Full Gemini III orbital configuration pairing the blackened René 41 reentry cabin with the white-painted radiator and retrograde equipment adapter.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'spacecraft-quarter')
+      },
+      {
+        id: 'glv3-stack',
+        category: 'exterior',
+        title: 'Full Titan II GLV-3 Launch Stack',
+        caption: 'Complete 109-foot orbital launch stack showing both hypergolic booster stages, interstage truss bands, and Molly Brown perched atop Stage II.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'glv3-stack')
+      },
+      {
+        id: 'open-hatches',
+        category: 'exterior',
+        title: 'Open Twin Clamshell Crew Hatches',
+        caption: 'Both hinged crew hatches raised open to expose the dual ejection seat headrests, cockpit sills, and mechanical latch linkages.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'open-hatches')
+      },
+      {
+        id: 'aft-gold-foil',
+        category: 'engine',
+        title: '16-Gore Sewn Gold Aft Foil Curtain',
+        caption: 'Tail-on mechanical view of the stitched 16-gore gold thermal radiation shield, retro-adapter ring, and OAMS maneuvering thruster ports.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'aft-gold-foil')
+      },
+      {
+        id: 'lr87-engines',
+        category: 'engine',
+        title: 'Twin LR87-AJ-7 Engines & Braided Plumbing',
+        caption: 'Stage I Aerojet LR87-AJ-7 twin chamber bells with heat-tinted regenerative cooling bands, turbopump exhaust ducts, gimbal struts, and flex lines.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'lr87-engines')
+      },
+      {
+        id: 'left-hatch-data-plate',
+        category: 'cockpit',
+        title: 'Left Hatch Sill, Data Plate & Sea Urchin',
+        caption: 'Looking down into the commander’s station past the riveted MAC ST. LOUIS builder data plate, side console switchgear, and Sea Urchin experiment handle.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'left-hatch-data-plate')
+      },
+      {
+        id: 'commander-panel',
+        category: 'cockpit',
+        title: 'Commander’s Instrument Panel & Console',
+        caption: 'Grissom’s left-seat panel featuring the attitude director ball, abort handle, event and mission clocks, OAMS gauges, and center console.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'commander-panel')
+      },
+      {
+        id: 'pilot-mdi-panel',
+        category: 'cockpit',
+        title: 'Pilot’s IBM MDI Computer Panel',
+        caption: 'John Young’s right-hand panel carrying the IBM Manual Data Insertion unit, digital readout windows, environmental controls, and breaker array.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'pilot-mdi-panel')
+      },
+      {
+        id: 'vycor-window',
+        category: 'macro',
+        title: 'Multi-Pane Vycor Window & Crew Nameplate',
+        caption: 'Macro close-up through the tinted Vycor optical panes revealing V.I. GRISSOM and the NASA meatball patch inside the cabin, framed by riveted shingles.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'vycor-window')
+      },
+      {
+        id: 'center-pedestal',
+        category: 'macro',
+        title: 'Center Pedestal Switches & Knurled Toggles',
+        caption: 'Extreme close-up of guarded toggle switches, knurled selector caps, white-engraved legends, and recessed indicator bezels on the center pedestal.',
+        ...plate('gemini-iii-gt-3-molly-brown', 'center-pedestal')
+      }
+    ]
+  },
+
+  x29a: {
+    subtitle: 'Grumman X-29A Ship #1 (82-0003 / NASA 003) · Forward-Swept Wing Demonstrator',
+    score: '7.6 / 10',
+    scoreNote: 'Blind photorealism review · Includes Day ↔ Night cockpit study',
+    lineage: {
+      badge: 'Dryden X-Plane Lineage',
+      links: [
+        { id: 'x15a2', label: 'X-15A-2' },
+        { id: 'nb52b', label: 'NB-52B Mothership' }
+      ]
+    },
+    specs: [
+      { label: 'Serial', value: 'USAF 82-0003 · NASA 003' },
+      { label: 'Wingspan', value: '27 ft 2 in (−33.7° sweep)' },
+      { label: 'Length', value: '48 ft 1 in (with nose boom)' },
+      { label: 'Powerplant', value: 'GE F404-GE-400 (16,000 lbf)' },
+      { label: 'Review', value: '7.6 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Starboard Front Three-Quarter',
+        caption: 'Ship #1 on the ramp in DARPA / NASA / USAF Dryden markings, highlighting the close-coupled canards, F-5A nose, and forward-swept carbon-epoxy wing.',
+        ...plate('x29a', 'front-quarter')
+      },
+      {
+        id: 'top-planform',
+        category: 'exterior',
+        title: 'Forward-Swept Wing Planform',
+        caption: 'Overhead planform revealing the 33.7-degree forward sweep, aeroelastically tailored composite wing skins, aft strakes, and flight-test nose boom.',
+        ...plate('x29a', 'top-planform')
+      },
+      {
+        id: 'port-profile',
+        category: 'exterior',
+        title: 'Port Side Profile',
+        caption: 'Full side elevation tracing the F-5A forward fuselage spline into the area-ruled midbody, dorsal spine, and tall vertical stabilizer.',
+        ...plate('x29a', 'port-profile')
+      },
+      {
+        id: 'inflight-underside',
+        category: 'exterior',
+        title: 'In-Flight Clean Underside',
+        caption: 'Gear-retracted belly view showing flush wheel doors, twin strake flaps, and clean intake lower lip geometry.',
+        ...plate('x29a', 'inflight-underside')
+      },
+      {
+        id: 'main-gear',
+        category: 'engine',
+        title: 'F-16-Derived Main Landing Gear Bay',
+        caption: 'Close mechanical inspection of the articulated F-16 main gear strut, folding drag brace, scissor links, hydraulic flex hoses, and main gear door.',
+        ...plate('x29a', 'main-gear')
+      },
+      {
+        id: 'f404-nozzle',
+        category: 'engine',
+        title: 'GE F404-GE-400 Variable Exhaust Nozzle',
+        caption: 'Aft view of the convergent-divergent turkey-feather nozzle petals flanked by the twin pitch-control strake flaps.',
+        ...plate('x29a', 'f404-nozzle')
+      },
+      {
+        id: 'cockpit-day-night',
+        category: 'cockpit',
+        title: 'Flight Test Cockpit — Day ↔ Night Backlighting',
+        caption: 'Interactive comparison of the X-29A instrument panel in daylight and night flood/integral backlighting: ALPHA, YAW RATE, ALT, SCSS switches, L ENGINE, and EPU.',
+        day: 'dossiers/x29a/cockpit-day.webp',
+        night: 'dossiers/x29a/cockpit-night.webp',
+        src: 'dossiers/x29a/cockpit-day.webp',
+        thumb: 'dossiers/x29a/thumb-cockpit-day.webp'
+      },
+      {
+        id: 'forward-fuselage',
+        category: 'macro',
+        title: 'Canopy, Martin-Baker Seat & Flush Stencils',
+        caption: 'Close-up of the forward fuselage skin joints, frameless acrylic canopy reflection, Martin-Baker GRQ7A headbox, and crisp rescue stencils.',
+        ...plate('x29a', 'forward-fuselage')
+      }
+    ]
+  },
+
+  nb52b: {
+    subtitle: 'Boeing NB-52B "Balls 8" (USAF 52-0008 / NASA 008) · Launch Mothership',
+    score: 'fly-family',
+    scoreNote: 'Shared wing, fuselage & cockpit lineage linked to Boeing B-52H',
+    lineage: {
+      badge: 'fly-family · Base B-52H ↔ NB-52B',
+      links: [
+        { id: 'b52h', label: 'Boeing B-52H Base' },
+        { id: 'x15a2', label: 'X-15A-2 Payload' }
+      ]
+    },
+    specs: [
+      { label: 'Serial', value: 'USAF 52-0008 · NASA 008' },
+      { label: 'Wingspan', value: '185 ft 0 in' },
+      { label: 'Powerplant', value: '8× P&W J57-P-19W turbojets' },
+      { label: 'Modification', value: 'Starboard X-15 pylon & flap notch' },
+      { label: 'Lineage', value: 'fly-family linked to B-52H' }
+    ],
+    views: [
+      {
+        id: 'starboard-front',
+        category: 'exterior',
+        title: 'Starboard Front Three-Quarter ("Balls 8")',
+        caption: 'NASA 008 on the Edwards dry lake apron with fluorescent orange Dryden trim bands, tall early vertical tail, and starboard X-15 launch pylon.',
+        ...plate('nb52b', 'starboard-front')
+      },
+      {
+        id: 'starboard-aft-notch',
+        category: 'exterior',
+        title: 'Starboard Aft Quarter & X-15 Flap Notch',
+        caption: 'Aft view detailing the bespoke inboard trailing-edge flap notch carved out to clear the vertical stabilizer of the X-15 rocket plane.',
+        ...plate('nb52b', 'starboard-aft-notch')
+      },
+      {
+        id: 'tall-fin',
+        category: 'exterior',
+        title: 'Early 48-Foot NASA 008 Fin in Grazing Light',
+        caption: 'Raking light across the original tall B-52B vertical stabilizer, yellow NASA fin stripe, serial stencil 52-0008, and rudder hinge line.',
+        ...plate('nb52b', 'tall-fin')
+      },
+      {
+        id: 'inflight-underside',
+        category: 'exterior',
+        title: 'In-Flight Underside & Four Twin Pods',
+        caption: 'Airborne ventral view showing all four paired J57 engine nacelles, external wing tanks, and the asymmetric starboard pylon fairing.',
+        ...plate('nb52b', 'inflight-underside')
+      },
+      {
+        id: 'j57-pylon',
+        category: 'engine',
+        title: 'Starboard J57 Twin Pod & X-15 Launch Pylon',
+        caption: 'Close look at the inboard twin-pod J57 intakes, aerodynamic pylon strake, and heavy structural X-15 suspension hooks.',
+        ...plate('nb52b', 'j57-pylon')
+      },
+      {
+        id: 'quad-bicycle-gear',
+        category: 'engine',
+        title: 'Quad Bicycle Main Landing Gear Trucks',
+        caption: 'Four steerable twin-wheel fuselage trucks engineered for crosswind crab landings, flanked by folding belly bay doors.',
+        ...plate('nb52b', 'quad-bicycle-gear')
+      },
+      {
+        id: 'flight-deck',
+        category: 'cockpit',
+        title: 'B-52 Flight Deck & 8-Lever Throttle Quadrant',
+        caption: 'Elevated dual-pilot cockpit looking across the flight instruments and central eight-lever J57 throttle quadrant.',
+        ...plate('nb52b', 'flight-deck')
+      }
+    ]
+  }
+};

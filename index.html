@@ -8,11 +8,12 @@
 <meta name="theme-color" content="#08121d">
 <meta property="og:title" content="Downrange • Model gallery">
 <link rel="canonical" href="https://jamesbrink.online/downrange-gallery/">
-<meta property="og:description" content="Explore the flight line, launch sites and recovery fleet of Downrange through showcase films, studio renders and in-game views.">
+<meta property="og:description" content="Explore the flight line, launch sites and recovery fleet of Downrange through showcase films, studio renders, mechanical cutaways and in-game views.">
 <meta property="og:image" content="https://jamesbrink.online/downrange-gallery/collection/sts-1.webp">
 <link rel="icon" href="mark.svg?v=3">
-<link rel="stylesheet" href="style.css?v=11">
-<script src="gallery.js?v=16" defer></script>
+<link rel="stylesheet" href="style.css?v=12">
+<script src="dossiers.js?v=1" defer></script>
+<script src="gallery.js?v=17" defer></script>
 </head>
 <body>
 <header>
@@ -80,27 +81,70 @@
 </section>
 </main>
 <footer class="wrap"><span class="maker"><img src="mark.svg?v=3" alt="">urandom.io Studios</span><a href="#">Back to top ↑</a></footer>
-<dialog id="viewer" aria-labelledby="model">
-<div class="toolbar"><div class="mono" id="position"></div><div class="actions">
+<dialog id="viewer" aria-labelledby="model" tabindex="-1">
+<div class="toolbar">
+<div class="toolbar-lead">
+<div class="mono" id="position"></div>
+<div id="provenanceBar" class="provenance-bar" hidden>
+<span id="scoreBadge" class="prov-pill prov-score mono" hidden></span>
+<span id="lineageBadge" class="prov-pill prov-lineage mono" hidden></span>
+<div id="lineageLinks" class="lineage-links" hidden></div>
+</div>
+</div>
+<div class="actions">
+<button type="button" id="prevModelTop" class="model-step-top" aria-label="Previous model" title="Previous model ([)" hidden><svg><use href="#left"/></svg></button>
+<button type="button" id="nextModelTop" class="model-step-top" aria-label="Next model" title="Next model (])" hidden><svg><use href="#right"/></svg></button>
 <button type="button" id="save" aria-label="Save model"><svg><use href="#bookmark"/></svg></button>
 <button type="button" id="share" aria-label="Copy link"><svg><use href="#link"/></svg></button>
 <button type="button" id="zoom" aria-label="Zoom image"><svg><use href="collection/objects.svg#inspect"/></svg></button>
 <button type="button" id="close" aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button>
-</div></div>
+</div>
+</div>
+<div id="dossierTabsBar" class="dossier-tabs-bar" hidden>
+<div id="dossierTabs" class="dossier-tabs" role="tablist" aria-label="Deep-dive view categories"></div>
+<div id="viewCounter" class="view-counter mono"></div>
+</div>
+<div class="viewer-stage">
+<button type="button" id="viewPrev" class="stage-nav stage-prev" aria-label="Previous view" hidden><svg><use href="#left"/></svg></button>
 <div id="photo"><img id="large" alt="" draggable="false"></div>
+<div id="compare" class="compare-stage" hidden>
+<div id="compareFrame" class="compare-frame">
+<img id="compareNight" class="compare-img compare-night" alt="" draggable="false">
+<img id="compareDay" class="compare-img compare-day" alt="" draggable="false">
+<div class="compare-divider" aria-hidden="true"><span class="compare-handle"><svg><use href="#compare-arrows"/></svg></span></div>
+<span class="compare-tag compare-tag-day mono"><svg aria-hidden="true"><use href="#sun"/></svg>Daylight</span>
+<span class="compare-tag compare-tag-night mono"><svg aria-hidden="true"><use href="#moon"/></svg>Night Backlit</span>
+<input id="compareSlider" class="compare-range" type="range" min="0" max="100" value="50" aria-label="Day and night illumination comparison">
+</div>
+<div class="compare-controls" role="group" aria-label="Lighting presets">
+<button type="button" data-split="100" class="mono">Day</button>
+<button type="button" data-split="50" class="mono" aria-pressed="true">50 / 50</button>
+<button type="button" data-split="0" class="mono">Night</button>
+</div>
+</div>
 <video id="film" controls playsinline preload="none" aria-labelledby="model details" hidden></video>
+<button type="button" id="viewNext" class="stage-nav stage-next" aria-label="Next view" hidden><svg><use href="#right"/></svg></button>
+</div>
+<div id="filmstripWrap" class="filmstrip-wrap" hidden>
+<div id="filmstrip" class="filmstrip" role="list" aria-label="Dossier views"></div>
+</div>
 <div class="caption"><div class="caption-meta"><span id="viewerGroup" class="viewer-badge mono"></span><h2 id="model"></h2><p id="details"></p>
 <button type="button" id="watch" hidden><svg aria-hidden="true"><use href="#play"/></svg><span></span></button></div>
-<section id="notes" aria-label="About this model" tabindex="0" hidden><p id="blurb"></p><ul id="specs"></ul></section>
-<div class="actions"><button type="button" id="back" aria-label="Previous model"><svg><use href="#left"/></svg></button><button type="button" id="forward" aria-label="Next model"><svg><use href="#right"/></svg></button></div></div>
+<section id="notes" aria-label="About this model" tabindex="0" hidden>
+<div id="viewMeta" class="view-meta" hidden><h3 id="viewTitle"></h3><p id="viewCaption"></p></div>
+<p id="blurb"></p>
+<ul id="specs"></ul>
+<dl id="dossierSpecs" class="dossier-specs" hidden></dl>
+</section>
+<div class="actions model-nav-bottom"><button type="button" id="back" aria-label="Previous model"><svg><use href="#left"/></svg></button><button type="button" id="forward" aria-label="Next model"><svg><use href="#right"/></svg></button></div></div>
 <output id="toast"></output>
 </dialog>
 <dialog id="story" aria-labelledby="storyTitle"><form method="dialog"><button aria-label="Close"><svg><use href="collection/objects.svg#close"/></svg></button></form>
 <img class="emblem" src="mark.svg?v=3" alt="urandom.io Studios">
 <h2 id="storyTitle">From the Cape to orbit</h2>
 <p>Downrange is a spaceflight sandbox by urandom.io Studios. The collection follows the hardware of the space program from the Cape to orbit and back, including the aircraft, crews’ vehicles and recovery ships that made each flight possible.</p>
-<p>The gallery pairs studio renders of individual models with in-game views of facilities. Each view is framed separately, so apparent size varies. Some details are estimated, and the gallery includes work in progress.</p>
-<p>Choose Showcases to watch a short film or tap a model to inspect it up close. Choose a location in Facilities to explore its views. Save favorites on this device or copy a link to a specific view. Swipe or use the arrow keys to browse. Press Escape to close.</p></dialog>
+<p>The gallery pairs studio renders of individual models with deep-dive engineering dossiers and in-game views of facilities. Flagship hardware opens into exterior walkarounds, engine blocks, undersides, backlit cockpits, and macro material studies.</p>
+<p>Choose Showcases to watch a short film or tap a model to inspect it up close. Use arrow keys to step through views, number keys 1–5 to jump between dossier sections, and Escape to close.</p></dialog>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
 <symbol id="down" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
@@ -110,4 +154,9 @@
 <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5z"/></symbol>
 <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
 <symbol id="link" viewBox="0 0 24 24"><path d="M9 15l6-6m-6 1L6 13a4 4 0 0 0 5 6l3-3m1-2 3-3a4 4 0 0 0-5-6l-3 3"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M12 3L3 8l9 5 9-5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></symbol>
+<symbol id="compare-arrows" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M4.9 4.9l2.1 2.1m10 10l2.1 2.1M2 12h3m14 0h3M4.9 19.1L7 17m10-10l2.1-2.1"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol>
+<symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7M18 8.5c0 4-3 5-12 5"/></symbol>
 </svg></body></html>

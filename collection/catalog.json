@@ -300,6 +300,20 @@
     ]
   },
   {
+    "id": "x29a",
+    "title": "Grumman X-29A",
+    "detail": "NASA 003 / 82-0003",
+    "group": "aircraft",
+    "year": "1984",
+    "revision": "93519fcfe6dada20",
+    "blurb": "Grumman married an F-5A forward fuselage and F-16 main landing gear to a 33.7-degree forward-swept carbon-epoxy wing. Triple-redundant digital flight control kept Ship #1 flying 242 research sorties at Dryden.",
+    "specs": [
+      "Ship #1 · 82-0003",
+      "GE F404-GE-400",
+      "33.7° forward sweep"
+    ]
+  },
+  {
     "id": "x15a2",
     "title": "North American X-15A-2",
     "detail": "56-6671 / RESEARCH",
