@@ -9,6 +9,8 @@ window.DOSSIER_CATEGORIES = [
   { id: 'engine', label: 'Engine & Mechanical', short: 'Mechanical', icon: 'collection/objects.svg#engine' },
   { id: 'cockpit', label: 'Cockpit & Interior', short: 'Cockpit', icon: 'collection/objects.svg#seat' },
   { id: 'macro', label: 'Macro Details', short: 'Macro', icon: 'collection/objects.svg#inspect' },
+  { id: 'night', label: 'After Dark', short: 'Night', icon: '#moon' },
+  { id: 'variants', label: 'Variants', short: 'Variants', icon: '#branch' },
   { id: 'film', label: 'Showcase Film', short: 'Film', icon: '#play' }
 ];
 
@@ -24,9 +26,12 @@ const photo = (slug, name) => ({
 
 window.DOWNRANGE_DOSSIERS = {
   'sts-1': {
-    subtitle: 'OV-102 · STS-1 · Build 156',
-    score: '7.8 / 10',
-    scoreNote: 'Blind review of build 156. Studio plates scored 8.1 and in-game views 7.5.',
+    subtitle: 'OV-102 · STS-1 · Build 158',
+    score: '9.0 / 10',
+    scoreNote: 'Blind review of build 158, 1 January 2027. Build 156 scored 7.8.',
+    tabs: {
+      macro: { label: 'Panels Up Close', short: 'Panels', icon: 'collection/objects.svg#inspect' }
+    },
     lineage: {
       badge: 'Space Shuttle orbiters',
       links: [
@@ -41,8 +46,8 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Crew', value: 'Young & Crippen' },
       { label: 'Size', value: '122 × 78 ft' },
       { label: 'Main engines', value: '3 × RS-25' },
-      { label: 'Cabin', value: '1,523 live controls' },
-      { label: 'Review', value: '7.8 / 10 blind score' }
+      { label: 'Cabin', value: '1,485 working controls' },
+      { label: 'Review', value: '9.0 / 10 blind score' }
     ],
     views: [
       {
@@ -109,6 +114,27 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('sts-1', 'commander')
       },
       {
+        id: 'pilot',
+        category: 'cockpit',
+        title: 'Pilot’s station',
+        caption: 'Bob Crippen’s seat on the right. It repeats the commander’s side, with its own attitude indicator and hand controller.',
+        ...photo('sts-1', 'pilot')
+      },
+      {
+        id: 'commander-launch',
+        category: 'cockpit',
+        title: 'Commander’s view at launch',
+        caption: 'Sunlight crosses the panel as Columbia climbs. Bob Crippen’s orange suit shows at the right.',
+        ...photo('sts-1', 'commander-launch')
+      },
+      {
+        id: 'pilot-launch',
+        category: 'cockpit',
+        title: 'Pilot’s view at launch',
+        caption: 'The same moment from the right-hand seat. The tall gauges at lower right cover the hydraulics and the auxiliary power units.',
+        ...photo('sts-1', 'pilot-launch')
+      },
+      {
         id: 'c3',
         category: 'cockpit',
         title: 'Center console, Panel C3',
@@ -135,6 +161,97 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Overhead breakers, O14 to O16',
         caption: 'One panel for each main electrical bus. Across the whole cabin, all 424 circuit breakers identified for Columbia are fitted.',
         ...photo('sts-1', 'breakers')
+      },
+      {
+        id: 'aft-station',
+        category: 'cockpit',
+        title: 'Aft crew station',
+        caption: 'Turn around from the pilots’ seats and this is the back wall. Two windows look out over the open payload bay.',
+        ...photo('sts-1', 'aft-station')
+      },
+      {
+        id: 'aft-desk',
+        category: 'cockpit',
+        title: 'Aft desk',
+        caption: 'A fourth display and a third keyboard serve the crew once they are in orbit. The fuel cell and water supply controls are on the right.',
+        ...photo('sts-1', 'aft-desk')
+      },
+      {
+        id: 'l1',
+        category: 'macro',
+        title: 'Panel L1',
+        caption: 'Cabin air, water cooling and fire suppression are at the commander’s left elbow.',
+        ...photo('sts-1', 'l1')
+      },
+      {
+        id: 'r1',
+        category: 'macro',
+        title: 'Panel R1',
+        caption: 'The lines drawn between the switches show how power flows from the fuel cells to the main buses.',
+        ...photo('sts-1', 'r1')
+      },
+      {
+        id: 'r4',
+        category: 'macro',
+        title: 'Panel R4',
+        caption: 'These switches control the brake heaters, hydraulics and main engine propellant valves.',
+        ...photo('sts-1', 'r4')
+      },
+      {
+        id: 'o6',
+        category: 'macro',
+        title: 'Panel O6',
+        caption: 'Cabin light dimmers are on the left, and the star tracker and UHF radio are on the right.',
+        ...photo('sts-1', 'o6')
+      },
+      {
+        id: 'o8',
+        category: 'macro',
+        title: 'Panel O8',
+        caption: 'The radar altimeter and microwave landing system switches are here. The crew needed both for the landing.',
+        ...photo('sts-1', 'o8')
+      },
+      {
+        id: 'o17',
+        category: 'macro',
+        title: 'Panel O17',
+        caption: 'This small panel feeds power to the engine steering and signal electronics. The red spot marks a fire extinguisher port.',
+        ...photo('sts-1', 'o17')
+      },
+      {
+        id: 'forward-night',
+        category: 'night',
+        title: 'Forward flight deck at night',
+        caption: 'With the lights down, the green displays and the lit lettering do the work. Stars show through the windows.',
+        ...photo('sts-1', 'forward-night')
+      },
+      {
+        id: 'c2-backlit',
+        category: 'night',
+        title: 'Keyboards and Panel C3, backlit',
+        caption: 'Every label lights up from behind, so the crew can find a switch in the dark. The two keyboards talk to the computers.',
+        ...photo('sts-1', 'c2-backlit')
+      },
+      {
+        id: 'aft-backlit',
+        category: 'night',
+        title: 'Aft desk, backlit',
+        caption: 'The same desk in shadow. The water supply diagram at lower right is easy to follow when it glows.',
+        ...photo('sts-1', 'aft-backlit')
+      },
+      {
+        id: 'aft-windows',
+        category: 'night',
+        title: 'Payload bay from orbit',
+        caption: 'The open bay doors and radiators run away from the two back windows, against a black sky.',
+        ...photo('sts-1', 'aft-windows')
+      },
+      {
+        id: 'earth-overhead',
+        category: 'night',
+        title: 'Earth overhead',
+        caption: 'Orbiters often flew with the payload bay facing Earth, which put the planet above the two roof windows.',
+        ...photo('sts-1', 'earth-overhead')
       }
     ]
   },
@@ -302,8 +419,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-c10-chassis': {
     subtitle: '1969 Short Chassis Cab · Frost White',
-    score: '9.1 / 10',
-    scoreNote: 'Second blind review, 31 December 2026. The first scored 7.3.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole C10 family after its rebuild, 1 January 2027. This body first passed at 9.1.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -320,7 +437,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Suspension', value: 'Coil springs front and rear' },
       { label: 'Family', value: 'Two bodies built, six planned' },
-      { label: 'Review', value: '9.1 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -369,8 +486,8 @@ window.DOWNRANGE_DOSSIERS = {
   },
   'lot-d100-chassis': {
     subtitle: '1967 Short Chassis Cab · Turquoise and White',
-    score: '8.7 / 10',
-    scoreNote: 'Second blind review, 31 December 2026. The first scored 7.8.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole D100 family after its rebuild, 1 January 2027. This body first passed at 8.7.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -386,7 +503,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Suspension', value: 'Leaf springs · I-beam front axle' },
       { label: 'Family', value: 'Two bodies built, four planned' },
-      { label: 'Review', value: '8.7 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -435,8 +552,8 @@ window.DOWNRANGE_DOSSIERS = {
   },
   'lot-m35a2-chassis': {
     subtitle: '“Deuce-and-a-Half” 6×6 Chassis Cab · Olive Drab',
-    score: '9.0 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.4 / 10',
+    scoreNote: 'Blind review of the whole M35 family after its rebuild, 1 January 2027. This body first passed at 9.0.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -452,7 +569,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
       { label: 'Tires', value: 'Ten, 9.00-20' },
       { label: 'Family', value: 'Two bodies built, three planned' },
-      { label: 'Review', value: '9.0 / 10 blind score' }
+      { label: 'Review', value: '9.4 / 10 blind score' }
     ],
     views: [
       {
@@ -501,8 +618,8 @@ window.DOWNRANGE_DOSSIERS = {
   },
   'lot-p30-chassis': {
     subtitle: '1983 Forward-Control Strip Chassis · Astrovan Base',
-    score: '8.9 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.3.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole P30 family after its rebuild, 1 January 2027. This body first passed at 8.9.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -517,7 +634,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: 'Automatic · dual rear wheels' },
       { label: 'Fuel tank', value: '40 US gal' },
       { label: 'Family', value: 'Astrovan built, three bodies planned' },
-      { label: 'Review', value: '8.9 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -566,8 +683,8 @@ window.DOWNRANGE_DOSSIERS = {
   },
   'lot-hmmwv-chassis': {
     subtitle: 'AM General Humvee 4×4 Chassis Cab · Army Green',
-    score: '8.9 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.8.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole Humvee family after its rebuild, 1 January 2027. This body first passed at 8.9.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -582,7 +699,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
       { label: 'Clearance', value: '16 in under the axles' },
       { label: 'Family', value: 'Two bodies built, two planned' },
-      { label: 'Review', value: '8.9 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -632,8 +749,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-f550-chassis': {
     subtitle: '2019 Super Duty XL 4×4 Chassis Cab · Oxford White',
-    score: '8.6 / 10',
-    scoreNote: 'Third blind review, 1 January 2027. The first scored 5.6.',
+    score: '9.3 / 10',
+    scoreNote: 'Blind review of the whole F-550 family after its rebuild, 1 January 2027. This body first passed at 8.6.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -650,7 +767,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Fuel tank', value: '40 US gal, behind the rear axle' },
       { label: 'Tires', value: 'Six, 225/70R19.5' },
       { label: 'Family', value: 'Two bodies built, two planned' },
-      { label: 'Review', value: '8.6 / 10 blind score' }
+      { label: 'Review', value: '9.3 / 10 blind score' }
     ],
     views: [
       {
@@ -700,8 +817,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-malibu-sedan': {
     subtitle: '1969 Four-Door Sedan · Butternut Yellow',
-    score: '8.9 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 6.3.',
+    score: '9.3 / 10',
+    scoreNote: 'Blind review of the whole Chevelle family after its rebuild, 1 January 2027. This body first passed at 8.9.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
@@ -718,7 +835,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed automatic · rear-wheel drive' },
       { label: 'Suspension', value: 'Coil springs front and rear' },
       { label: 'Family', value: 'Two variants built, three planned' },
-      { label: 'Review', value: '8.9 / 10 blind score' }
+      { label: 'Review', value: '9.3 / 10 blind score' }
     ],
     views: [
       {
@@ -768,8 +885,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-p30-astrovan': {
     subtitle: '1983 Airstream Crew Coach · Kennedy Space Center',
-    score: '8.8 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.1.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole P30 family after its rebuild, 1 January 2027. This body first passed at 8.8.',
     lineage: {
       badge: 'fly-family · P30 Bodies',
       links: [
@@ -784,7 +901,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: 'Automatic · dual rear wheels' },
       { label: 'Seats', value: 'Seven crew, one attendant, one driver' },
       { label: 'Livery', value: 'Late-shuttle markings, invented blue stripe' },
-      { label: 'Review', value: '8.8 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -834,8 +951,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-c10-fleetside': {
     subtitle: '1969 Short-Bed Pickup · Omaha Orange',
-    score: '8.9 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole C10 family after its rebuild, 1 January 2027. This body first passed at 8.9.',
     lineage: {
       badge: 'fly-family · C10 Bodies',
       links: [
@@ -850,7 +967,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Bed', value: '78¼ in, oak planks and bright strips' },
       { label: 'Paint', value: 'Omaha Orange, Chevrolet code 516' },
-      { label: 'Review', value: '8.9 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -875,6 +992,13 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-c10-fleetside', 'bed-open')
       },
       {
+        id: 'hood-open',
+        category: 'engine',
+        title: '350 V8 Under the Hood',
+        caption: 'The orange V8 is the same one as in the chassis cab. The hood tips back toward the windshield on two hinges.',
+        ...photo('lot-c10-fleetside', 'hood-open')
+      },
+      {
         id: 'driver-station',
         category: 'cockpit',
         title: 'Driver’s Station & Column Shift',
@@ -893,8 +1017,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-c10-followme': {
     subtitle: '1969 Airfield Escort · Yellow & Black Checks',
-    score: '9.1 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole C10 family after its rebuild, 1 January 2027. This body first passed at 9.1.',
     lineage: {
       badge: 'fly-family · C10 Bodies',
       links: [
@@ -909,7 +1033,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Sign', value: 'FOLLOW ME, two arrows, two amber lamps' },
       { label: 'Design', value: 'Fictional, based on USAF escort trucks' },
-      { label: 'Review', value: '9.1 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -918,6 +1042,13 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Front Three-Quarter in Airfield Checks',
         caption: 'Yellow and black checks are easy to pick out from a cockpit. From the front you see the plain back of the sign.',
         ...photo('lot-c10-followme', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Sign, Checks & Plate',
+        caption: 'The lettering faces backward, toward the aircraft that is following. The plate reads FM 107, a number we made up.',
+        ...photo('lot-c10-followme', 'rear-quarter')
       },
       {
         id: 'sign',
@@ -935,6 +1066,13 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Chocks, Wands & Spare',
         caption: 'Wheel chocks, two orange wands and an extinguisher ride near the tailgate. The crew uses the chocks and wands once the aircraft is parked.',
         ...photo('lot-c10-followme', 'stowage')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '350 V8 Under the Hood',
+        caption: 'Under the bright paint it is an ordinary C10. The V8 matches the one in the chassis cab.',
+        ...photo('lot-c10-followme', 'hood-open')
       },
       {
         id: 'driver-station',
@@ -955,8 +1093,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-m35a2-cargo': {
     subtitle: '“Deuce-and-a-Half” 6×6 Cargo & Troop Carrier · Olive Drab',
-    score: '8.8 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.4.',
+    score: '9.4 / 10',
+    scoreNote: 'Blind review of the whole M35 family after its rebuild, 1 January 2027. This body first passed at 8.8.',
     tabs: {
       cockpit: { label: 'Cargo Bed', short: 'Bed', icon: 'collection/objects.svg#passenger' }
     },
@@ -974,7 +1112,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
       { label: 'Bed', value: '12 ft, with canvas over five bows' },
       { label: 'Seats', value: 'About six on each side' },
-      { label: 'Review', value: '8.8 / 10 blind score' }
+      { label: 'Review', value: '9.4 / 10 blind score' }
     ],
     views: [
       {
@@ -999,6 +1137,20 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-m35a2-cargo', 'ladder')
       },
       {
+        id: 'hood-open',
+        category: 'engine',
+        title: 'Multifuel Turbo Six',
+        caption: 'The pale green engine runs on diesel, gasoline or a mix. The side panels are off for this view.',
+        ...photo('lot-m35a2-cargo', 'hood-open')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The cab is all painted steel, and placards on the dash list the shift speeds. It matches the chassis truck.',
+        ...photo('lot-m35a2-cargo', 'driver-station')
+      },
+      {
         id: 'benches',
         category: 'cockpit',
         title: 'Troop Benches Under Canvas',
@@ -1017,8 +1169,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-m49a2c-fueler': {
     subtitle: '1,200-Gallon 6×6 Fuel Truck · U.S. Air Force',
-    score: '8.9 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.5.',
+    score: '9.4 / 10',
+    scoreNote: 'Blind review of the whole M35 family after its rebuild, 1 January 2027. This body first passed at 8.9.',
     tabs: {
       engine: { label: 'Pump & Meters', short: 'Pump', icon: 'collection/objects.svg#valve' }
     },
@@ -1036,7 +1188,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '478 cu in LDT-465-1C multifuel turbo six' },
       { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
       { label: 'Delivery', value: 'Two hose reels, flow dial to 60 gal/min' },
-      { label: 'Review', value: '8.9 / 10 blind score' }
+      { label: 'Review', value: '9.4 / 10 blind score' }
     ],
     views: [
       {
@@ -1061,6 +1213,13 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-m49a2c-fueler', 'catwalk')
       },
       {
+        id: 'hood-open',
+        category: 'engine',
+        title: 'Multifuel Turbo Six',
+        caption: 'This truck hauls jet fuel but can also burn some of it. Its engine accepts several fuels, like every M35A2.',
+        ...photo('lot-m49a2c-fueler', 'hood-open')
+      },
+      {
         id: 'pump-cabinet',
         category: 'engine',
         title: 'Pump Cabinet Open',
@@ -1073,14 +1232,21 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Flow & Pressure Dials',
         caption: 'The large dial shows gallons per minute, and the two small ones show pressure. The counter keeps a running total of fuel delivered.',
         ...photo('lot-m49a2c-fueler', 'meters')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The cab is the same as the cargo truck’s. The long lever on the floor works the five-speed gearbox.',
+        ...photo('lot-m49a2c-fueler', 'driver-station')
       }
     ]
   },
 
   'lot-hmmwv-patrol': {
     subtitle: 'Humvee 4×4 Four-Door Patrol · Army Green',
-    score: '8.5 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole Humvee family after its rebuild, 1 January 2027. This body first passed at 8.5.',
     lineage: {
       badge: 'fly-family · HMMWV Bodies',
       links: [
@@ -1095,7 +1261,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
       { label: 'Seats', value: 'Four' },
       { label: 'Design', value: 'Fictional security fit, unarmed' },
-      { label: 'Review', value: '8.5 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -1120,11 +1286,25 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-hmmwv-patrol', 'bed')
       },
       {
+        id: 'hood-open',
+        category: 'engine',
+        title: 'Diesel Under the Tilted Nose',
+        caption: 'The hood, grille and lamps tip forward as one piece. That leaves the 6.2 liter diesel open from both sides.',
+        ...photo('lot-hmmwv-patrol', 'hood-open')
+      },
+      {
         id: 'doors-open',
         category: 'cockpit',
         title: 'Left Doors Open',
         caption: 'Each of the four seats has its own door. The wide hump down the middle covers the engine and drivetrain.',
         ...photo('lot-hmmwv-patrol', 'doors-open')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The wide tunnel keeps the driver and front passenger far apart. Two levers on top select the gears and the range.',
+        ...photo('lot-hmmwv-patrol', 'driver-station')
       },
       {
         id: 'lightbar',
@@ -1138,8 +1318,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-hmmwv-ambulance': {
     subtitle: 'Humvee 4×4 Maxi-Ambulance · Army Green',
-    score: '9.2 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole Humvee family after its rebuild, 1 January 2027. This body first passed at 9.2.',
     tabs: {
       cockpit: { label: 'Patient Compartment', short: 'Inside', icon: 'collection/objects.svg#passenger' }
     },
@@ -1157,7 +1337,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '6.2 L diesel V8' },
       { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
       { label: 'Size', value: '202 in long · 102 in tall' },
-      { label: 'Review', value: '9.2 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -1182,6 +1362,20 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-hmmwv-ambulance', 'rear-doors')
       },
       {
+        id: 'hood-open',
+        category: 'engine',
+        title: 'Diesel Under the Tilted Nose',
+        caption: 'The hood still tips forward below the ambulance body. The engine is the same 6.2 liter diesel as in the other Humvees.',
+        ...photo('lot-hmmwv-ambulance', 'hood-open')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The cab keeps the standard Humvee dash and levers. A warning plate reminds the driver to set the parking brake.',
+        ...photo('lot-hmmwv-ambulance', 'driver-station')
+      },
+      {
         id: 'ward',
         category: 'cockpit',
         title: 'Four-Litter Ward',
@@ -1200,8 +1394,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-f550-utility': {
     subtitle: '2019 NASA Flight-Line Utility Truck · Oxford White',
-    score: '8.7 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.3 / 10',
+    scoreNote: 'Blind review of the whole F-550 family after its rebuild, 1 January 2027. This body first passed at 8.7.',
     tabs: {
       engine: { label: 'Crane & Workshop', short: 'Workshop', icon: 'collection/objects.svg#tools' }
     },
@@ -1218,7 +1412,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '6-speed automatic · 4×4' },
       { label: 'Crane', value: 'Turns, lifts and extends' },
       { label: 'Storage', value: 'Eight lockers with drawers, bins and shelves' },
-      { label: 'Review', value: '8.7 / 10 blind score' }
+      { label: 'Review', value: '9.3 / 10 blind score' }
     ],
     views: [
       {
@@ -1234,6 +1428,13 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Rear Deck & NASA Markings',
         caption: 'NASA FLIGHT LINE MAINTENANCE is painted on the lockers and tailgate. Floodlights on the corners help with night work.',
         ...photo('lot-f550-utility', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '6.7 Liter Power Stroke Diesel',
+        caption: 'Gas struts hold the hood up. The diesel, its two batteries and the air pipes match the chassis cab.',
+        ...photo('lot-f550-utility', 'hood-open')
       },
       {
         id: 'crane',
@@ -1255,14 +1456,21 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Open Deck & Bench Vise',
         caption: 'The tailgate folds down to meet the wide rear bumper. A blue vise is bolted to one corner for quick repairs.',
         ...photo('lot-f550-utility', 'workbench')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The cab is the plain work version of the Super Duty. The radio and heater controls share one tall panel.',
+        ...photo('lot-f550-utility', 'driver-station')
       }
     ]
   },
 
   'lot-f550-rescue': {
     subtitle: '2019 Edwards Quick-Attack Fire Truck · Red & White',
-    score: '9.0 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.3 / 10',
+    scoreNote: 'Blind review of the whole F-550 family after its rebuild, 1 January 2027. This body first passed at 9.0.',
     tabs: {
       engine: { label: 'Pump & Water', short: 'Pump', icon: 'collection/objects.svg#valve' },
       macro: { label: 'Rescue Gear', short: 'Gear', icon: 'collection/objects.svg#gear' }
@@ -1281,7 +1489,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '6.7 L Power Stroke turbo-diesel V8' },
       { label: 'Drivetrain', value: '6-speed automatic · 4×4' },
       { label: 'Equipment', value: 'Hose reel, water cannon, winch, air bottles' },
-      { label: 'Review', value: '9.0 / 10 blind score' }
+      { label: 'Review', value: '9.3 / 10 blind score' }
     ],
     views: [
       {
@@ -1309,6 +1517,13 @@ window.DOWNRANGE_DOSSIERS = {
         thumb: 'dossiers/lot-f550-rescue/thumb-lights-day.jpg'
       },
       {
+        id: 'hood-open',
+        category: 'engine',
+        title: '6.7 Liter Power Stroke Diesel',
+        caption: 'The hood opens behind the water cannon. The diesel drives the truck, while the pump on the deck has an engine of its own.',
+        ...photo('lot-f550-rescue', 'hood-open')
+      },
+      {
         id: 'pump-deck',
         category: 'engine',
         title: 'Pump Deck & Hose Reel',
@@ -1330,6 +1545,13 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-f550-rescue', 'monitor')
       },
       {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The water cannon is in view over the hood. The dash is the same as in the other F-550s.',
+        ...photo('lot-f550-rescue', 'driver-station')
+      },
+      {
         id: 'lockers',
         category: 'macro',
         title: 'Air Bottles, Cones & Cases',
@@ -1341,8 +1563,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-d100-utiline': {
     subtitle: '1967 Stepside Pickup · Turquoise & White',
-    score: '8.4 / 10',
-    scoreNote: 'First blind review, 1 January 2027.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole D100 family after its rebuild, 1 January 2027. This body first passed at 8.4.',
     lineage: {
       badge: 'fly-family · D100 Bodies',
       links: [
@@ -1357,7 +1579,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Bed', value: '78⅛ × 54 in, hardwood planks and steel strips' },
       { label: 'Payload', value: '905 lb' },
-      { label: 'Review', value: '8.4 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -1414,8 +1636,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-d100-sweptline': {
     subtitle: '1967 Wide-Box Pickup · Turquoise & White',
-    score: '8.9 / 10',
-    scoreNote: 'First blind review, 1 January 2027. The bed and tailgate scored 9.2.',
+    score: '9.6 / 10',
+    scoreNote: 'Blind review of the whole D100 family after its rebuild, 1 January 2027. This body first passed at 8.9.',
     lineage: {
       badge: 'fly-family · D100 Bodies',
       links: [
@@ -1430,7 +1652,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Bed', value: '78⅛ × 70 in, ribbed steel floor' },
       { label: 'Payload', value: '855 lb' },
-      { label: 'Review', value: '8.9 / 10 blind score' }
+      { label: 'Review', value: '9.6 / 10 blind score' }
     ],
     views: [
       {
@@ -1469,6 +1691,13 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-d100-sweptline', 'hood-open')
       },
       {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'White Wheel & Column Shift',
+        caption: 'The cab is the same as the Utiline’s. Heat, air, defrost and fan each have their own knob.',
+        ...photo('lot-d100-sweptline', 'driver-station')
+      },
+      {
         id: 'gate-letters',
         category: 'macro',
         title: 'Letters From the Inside',
@@ -1487,8 +1716,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-chevelle-sp14': {
     subtitle: '1969 USAF Security Police Sedan · Blue & Ivory',
-    score: '9.1 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 8.2.',
+    score: '9.3 / 10',
+    scoreNote: 'Blind review of the whole Chevelle family after its rebuild, 1 January 2027. This body first passed at 9.1.',
     lineage: {
       badge: 'fly-family · Chevelle Bodies',
       links: [
@@ -1503,7 +1732,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '3-speed automatic · rear-wheel drive' },
       { label: 'Police gear', value: 'Two beacons, siren, spotlight, UHF radio' },
       { label: 'Design', value: 'Fictional USAF fit on a real 1969 sedan' },
-      { label: 'Review', value: '9.1 / 10 blind score' }
+      { label: 'Review', value: '9.3 / 10 blind score' }
     ],
     views: [
       {
@@ -1566,8 +1795,8 @@ window.DOWNRANGE_DOSSIERS = {
 
   'lot-chevelle-wagon': {
     subtitle: '1969 Station Wagon · NASA White',
-    score: '9.2 / 10',
-    scoreNote: 'Second blind review, 1 January 2027. The first scored 6.3.',
+    score: '9.3 / 10',
+    scoreNote: 'Blind review of the whole Chevelle family after its rebuild, 1 January 2027. This body first passed at 9.2.',
     tabs: {
       cockpit: { label: 'Cargo Bay', short: 'Cargo', icon: 'collection/objects.svg#cargo' }
     },
@@ -1586,7 +1815,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Length', value: '207.9 in, 7 in longer than the sedan' },
       { label: 'Tailgate', value: 'Drops down or swings left, glass retracts' },
       { label: 'Design', value: 'Fictional NASA fit on a real 1969 wagon' },
-      { label: 'Review', value: '9.2 / 10 blind score' }
+      { label: 'Review', value: '9.3 / 10 blind score' }
     ],
     views: [
       {
@@ -1623,6 +1852,13 @@ window.DOWNRANGE_DOSSIERS = {
         title: '307 Turbo-Fire V8',
         caption: 'The wagon shares its 307 V8 with the sedan. Crossed links on each side hold the hood up.',
         ...photo('lot-chevelle-wagon', 'hood-open')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The teal dash and the wood-rimmed wheel match the Malibu’s. A rubber mat covers the floor on the passenger side.',
+        ...photo('lot-chevelle-wagon', 'driver-station')
       },
       {
         id: 'cargo',
@@ -2386,6 +2622,9 @@ window.DOWNRANGE_DOSSIERS = {
       badge: 'Edwards AFB · Town',
       links: [
         { id: 'edwards-commissary', label: 'Commissary' },
+        { id: 'edwards-lanes', label: 'High Desert Lanes' },
+        { id: 'edwards-burger', label: 'Burger King' },
+        { id: 'edwards-coffee', label: 'Starbucks' },
         { id: 'edwards-town', label: 'Fitzgerald Boulevard' },
         { id: 'lot-cts-v', label: 'Cadillac CTS-V' }
       ]
@@ -2494,6 +2733,8 @@ window.DOWNRANGE_DOSSIERS = {
       badge: 'Edwards AFB · Town',
       links: [
         { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-dining', label: 'Joshua Tree Dining' },
+        { id: 'edwards-lodging', label: 'High Desert Inn' },
         { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
       ]
     },
@@ -2598,6 +2839,1258 @@ window.DOWNRANGE_DOSSIERS = {
     ]
   },
 
+  'edwards-lodging': {
+    subtitle: 'Building 5602 · Base Lodging',
+    score: '8.8 / 10',
+    scoreNote: 'Blind review of the rebuilt inn, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-dining', label: 'Joshua Tree Dining' },
+        { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-museum', label: 'Flight Test Museum' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Footprint', value: 'About 139 × 253 ft' },
+      { label: 'Rooms', value: '16, numbered 101 to 116' },
+      { label: 'From photographs', value: 'Entrance screens and LODGING sign' },
+      { label: 'Invented', value: 'Lobby, rooms and furniture' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Entrance & Lodging Sign',
+        caption: 'The block screens and the tall LODGING sign come from a photograph of the real inn. A ramp leads up to the door beside them.',
+        ...photo('edwards-lodging', 'front')
+      },
+      {
+        id: 'reception',
+        category: 'cockpit',
+        title: 'Front Desk & Business Corner',
+        caption: 'Clocks hang behind the desk, and two computers sit in the business corner. A sign points the way to rooms 101 to 116.',
+        ...photo('edwards-lodging', 'reception')
+      },
+      {
+        id: 'lounge',
+        category: 'cockpit',
+        title: 'Guest Lounge',
+        caption: 'Sofas and armchairs line the left side, with tables on the right. A television hangs over the fireplace at the far end.',
+        ...photo('edwards-lodging', 'lounge')
+      },
+      {
+        id: 'room',
+        category: 'cockpit',
+        title: 'Guest Room',
+        caption: 'The window looks out over the desert. Below it is the room’s own heating and cooling unit.',
+        ...photo('edwards-lodging', 'room')
+      },
+      {
+        id: 'bathroom',
+        category: 'cockpit',
+        title: 'Sliding Bathroom Door',
+        caption: 'The wooden door slides along a rail, so it never swings into the room. The television greets each guest with the breakfast hours.',
+        ...photo('edwards-lodging', 'bathroom')
+      },
+      {
+        id: 'corridor',
+        category: 'cockpit',
+        title: 'Corridor From Room 101',
+        caption: 'All sixteen rooms open off this one corridor. Desert pictures hang between the wall lights.',
+        ...photo('edwards-lodging', 'corridor')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Front Door After Dark',
+        caption: 'The sign lights up and small lamps shine on the block walls. Through the glass doors you can see into the lobby.',
+        ...photo('edwards-lodging', 'night')
+      }
+    ]
+  },
+  'edwards-dining': {
+    subtitle: 'Building 2412 · Joshua Tree Inn',
+    score: '8.8 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-lodging', label: 'High Desert Inn' },
+        { id: 'edwards-commissary', label: 'Commissary' },
+        { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Footprint', value: 'About 275 × 105 ft' },
+      { label: 'Serving', value: 'Five stations' },
+      { label: 'Seating', value: 'Loose tables and booths' },
+      { label: 'Invented', value: 'Menus and floor plan' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Front Entrance & Stone Sign',
+        caption: 'A red metal roof runs the length of the building. The number 2412 stands on the stone pillar beside the sign.',
+        ...photo('edwards-dining', 'front')
+      },
+      {
+        id: 'window',
+        category: 'exterior',
+        title: 'Looking In Through the Glass',
+        caption: 'The windows are clear, so the booths and lamps inside show from the walk.',
+        ...photo('edwards-dining', 'window')
+      },
+      {
+        id: 'hall',
+        category: 'cockpit',
+        title: 'Dining Hall',
+        caption: 'Loose tables fill the floor and booths stand behind them. Low walls topped with plants break up the long room.',
+        ...photo('edwards-dining', 'hall')
+      },
+      {
+        id: 'hot-line',
+        category: 'cockpit',
+        title: 'Hot Line',
+        caption: 'Hot food sits behind a glass guard, with a rail in front for your tray. Openings in the tiled wall lead back to the kitchen.',
+        ...photo('edwards-dining', 'hot-line')
+      },
+      {
+        id: 'salad-bar',
+        category: 'cockpit',
+        title: 'Salad Bar & Drinks',
+        caption: 'The salad bar stands in the middle of the floor, so people can use both sides. Drinks and the tray return are farther along.',
+        ...photo('edwards-dining', 'salad-bar')
+      },
+      {
+        id: 'x15-booths',
+        category: 'cockpit',
+        title: 'Booths & the X-15',
+        caption: 'Pictures of Edwards aircraft hang around the walls. This one shows the North American X-15.',
+        ...photo('edwards-dining', 'x15-booths')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Dining Hall After Dark',
+        caption: 'The lit windows show the whole front of the hall. Small lamps shine down the walls and on the sign.',
+        ...photo('edwards-dining', 'night')
+      }
+    ]
+  },
+  'edwards-museum': {
+    subtitle: 'Building 5295 · By the West Gate',
+    score: '8.5 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · West Gate',
+      links: [
+        { id: 'x15a2', label: 'X-15A-2' },
+        { id: 'sr71', label: 'SR-71' },
+        { id: 'x29a', label: 'X-29A' },
+        { id: 'edwards-lodging', label: 'High Desert Inn' }
+      ]
+    },
+    specs: [
+      { label: 'Hall', value: 'About 100 × 121 ft' },
+      { label: 'Centerpiece', value: 'Full-size X-1 replica' },
+      { label: 'Theater', value: '40 seats' },
+      { label: 'Invented', value: 'Lobby, plaza and displays' },
+      { label: 'Review', value: '8.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Plaza & Flags',
+        caption: 'The California, United States and Air Force flags fly over the plaza. Tall windows look straight into the lobby.',
+        ...photo('edwards-museum', 'front')
+      },
+      {
+        id: 'hangar-open',
+        category: 'exterior',
+        title: 'Hangar Doors Open',
+        caption: 'The exhibits stand in a hangar behind the entrance. Its red doors slide apart, which makes room to move big pieces in.',
+        ...photo('edwards-museum', 'hangar-open')
+      },
+      {
+        id: 'lobby',
+        category: 'cockpit',
+        title: 'Lobby Mural & Compass',
+        caption: 'The mural tells the story of flight test from the early years to today. A compass rose is set into the floor.',
+        ...photo('edwards-museum', 'lobby')
+      },
+      {
+        id: 'admissions',
+        category: 'cockpit',
+        title: 'Admissions & Store',
+        caption: 'One counter sells both tickets and souvenirs. Jackets, caps and models fill the shelves behind it.',
+        ...photo('edwards-museum', 'admissions')
+      },
+      {
+        id: 'hall',
+        category: 'cockpit',
+        title: 'Main Hall',
+        caption: 'Banners mark famous years in flight test, among them 1947 for the X-1 and 1959 for the X-15. The orange X-1 hangs from the roof.',
+        ...photo('edwards-museum', 'hall')
+      },
+      {
+        id: 'x1-j79',
+        category: 'cockpit',
+        title: 'X-1 Above a J79',
+        caption: 'The jet engine on the yellow stand is a J79, the type that powered the F-104 and the F-4. The X-1 above it flew on rocket power.',
+        ...photo('edwards-museum', 'x1-j79')
+      },
+      {
+        id: 'flight-stage',
+        category: 'cockpit',
+        title: 'X-15, XB-70 & Shuttle',
+        caption: 'Three scale models share one long stage. The panels behind them cover flights to the edge of space and landings on the dry lake.',
+        ...photo('edwards-museum', 'flight-stage')
+      },
+      {
+        id: 'sr-71',
+        category: 'cockpit',
+        title: 'SR-71 Blackbird',
+        caption: 'The panel gives the speed record of 2,193 mph, set in July 1976. The model stands below it.',
+        ...photo('edwards-museum', 'sr-71')
+      },
+      {
+        id: 'rockets-jets',
+        category: 'cockpit',
+        title: 'Rockets & Jets Side by Side',
+        caption: 'A large nozzle and a four-chamber rocket engine stand next to each other. The chart on the far wall lists first flights at Edwards.',
+        ...photo('edwards-museum', 'rockets-jets')
+      },
+      {
+        id: 'theater',
+        category: 'cockpit',
+        title: 'Theater',
+        caption: 'Forty seats face the screen. The title picture is a B-52 at sunset.',
+        ...photo('edwards-museum', 'theater')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Museum After Dark',
+        caption: 'The white letters over the entrance light up, and the mural shows through the lobby windows.',
+        ...photo('edwards-museum', 'night')
+      },
+      {
+        id: 'hall-night',
+        category: 'night',
+        title: 'Main Hall After Hours',
+        caption: 'The roof lamps take over once the skylights go dark. The J79 on its yellow stand is in front.',
+        ...photo('edwards-museum', 'hall-night')
+      }
+    ]
+  },
+  'edwards-hangar-1600': {
+    subtitle: 'Air Force Flight Test Center · Main Base',
+    score: '8.5 / 10',
+    scoreNote: 'Blind review of the rebuilt hangar and its interior, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Flight Line',
+      links: [
+        { id: 'edwards-museum', label: 'Flight Test Museum' },
+        { id: 'x15a2', label: 'X-15A-2' },
+        { id: 'sr71', label: 'SR-71' },
+        { id: 'edwards-desert-high', label: 'Desert High' }
+      ]
+    },
+    specs: [
+      { label: 'Hall', value: 'About 312 × 627 ft' },
+      { label: 'Doors', value: '12 sliding panels at each end' },
+      { label: 'Opening time', value: '12 seconds in the sandbox' },
+      { label: 'Crane', value: '15 tons, an estimate' },
+      { label: 'Review', value: '8.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'three-quarter',
+        category: 'exterior',
+        title: 'Glass Doors Closed',
+        caption: 'The door panels are mostly window, so daylight reaches deep into the hall. The low wing on the left holds offices and shops.',
+        ...photo('edwards-hangar-1600', 'three-quarter')
+      },
+      {
+        id: 'front-open',
+        category: 'exterior',
+        title: 'Doors Open',
+        caption: 'The panels slide into pockets on either side. That clears the full width for an aircraft.',
+        ...photo('edwards-hangar-1600', 'front-open')
+      },
+      {
+        id: 'hall-crane',
+        category: 'cockpit',
+        title: 'Hall & Overhead Crane',
+        caption: 'A yellow bridge crane travels under the roof. We estimated the 15-ton rating painted on it.',
+        ...photo('edwards-hangar-1600', 'hall-crane')
+      },
+      {
+        id: 'tool-control',
+        category: 'cockpit',
+        title: 'Engineering & Tool Control',
+        caption: 'Every wrench has its place on the board, so a missing one is easy to spot. Nobody wants a tool left inside an aircraft.',
+        ...photo('edwards-hangar-1600', 'tool-control')
+      },
+      {
+        id: 'office',
+        category: 'cockpit',
+        title: 'Engineering Office',
+        caption: 'Test engineers can look up from their desks and see the hall floor. The windows run the length of the room.',
+        ...photo('edwards-hangar-1600', 'office')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Open Hall at Night',
+        caption: 'With the doors open, the lit hall shines out over the ramp. Lamps along the roof edge light the sign.',
+        ...photo('edwards-hangar-1600', 'night')
+      },
+      {
+        id: 'hall-night',
+        category: 'night',
+        title: 'Looking Out at Night',
+        caption: 'The view from the hall floor to the dark ramp. Tool control is at the far right.',
+        ...photo('edwards-hangar-1600', 'hall-night')
+      }
+    ]
+  },
+  'edwards-desert-high': {
+    subtitle: 'Home of the Scorpions',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-lanes', label: 'High Desert Lanes' },
+        { id: 'edwards-dining', label: 'Joshua Tree Dining' },
+        { id: 'edwards-hangar-1600', label: 'Hangar 1600' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Rooms', value: 'Three classrooms, lobby and gym' },
+      { label: 'Outside', value: 'Bus lane and covered walks' },
+      { label: 'Style', value: 'Mid-century, our own design' },
+      { label: 'Invented', value: 'Layout, lessons and scores' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Front Entrance & Bus Lane',
+        caption: 'A blue sign carries the school’s name across the front. Buses pull in right at the door.',
+        ...photo('edwards-desert-high', 'front')
+      },
+      {
+        id: 'breezeway',
+        category: 'exterior',
+        title: 'Covered Walk',
+        caption: 'Flat roofs on thin posts shade the way from building to building. Desert plants grow in the beds beside them.',
+        ...photo('edwards-desert-high', 'breezeway')
+      },
+      {
+        id: 'lobby',
+        category: 'cockpit',
+        title: 'Lobby & Trophy Case',
+        caption: 'The main office is on the left. Lockers line the back wall and the Scorpions’ trophies fill the case on the right.',
+        ...photo('edwards-desert-high', 'lobby')
+      },
+      {
+        id: 'classroom',
+        category: 'cockpit',
+        title: 'Flight Lesson',
+        caption: 'The board shows the formulas for lift and drag, with the angle of attack below. It suits a school beside a test base.',
+        ...photo('edwards-desert-high', 'classroom')
+      },
+      {
+        id: 'gym',
+        category: 'cockpit',
+        title: 'Gym',
+        caption: 'Bleachers stand on both sides of the basketball court. The score on the board is made up.',
+        ...photo('edwards-desert-high', 'gym')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'School After Dark',
+        caption: 'Lights under the walkways stay on for the late bus. The gym windows glow above the roof.',
+        ...photo('edwards-desert-high', 'night')
+      },
+      {
+        id: 'lobby-night',
+        category: 'night',
+        title: 'Lobby at Night',
+        caption: 'The trophy case has its own lights. Outside the windows the courtyard is dark.',
+        ...photo('edwards-desert-high', 'lobby-night')
+      }
+    ]
+  },
+  'edwards-lanes': {
+    subtitle: 'Building 5214 · Base Bowling Center',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review, 1 January 2027. The three town shops scored 8.4 overall.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-burger', label: 'Burger King' },
+        { id: 'edwards-coffee', label: 'Starbucks' },
+        { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Lanes', value: '16' },
+      { label: 'Counters', value: 'Shoe rental and Strike Zone' },
+      { label: 'Outline', value: 'Traced from aerial photos' },
+      { label: 'Invented', value: 'Mural, colors and menu' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Front Entrance',
+        caption: 'The blue sign stands over a wide porch with benches. Through the windows you can see the mural at the far end of the lanes.',
+        ...photo('edwards-lanes', 'front')
+      },
+      {
+        id: 'lounge',
+        category: 'cockpit',
+        title: 'Seats & Score Screens',
+        caption: 'Each pair of lanes shares a ball return, with score screens overhead. The seats face the pins.',
+        ...photo('edwards-lanes', 'lounge')
+      },
+      {
+        id: 'lanes',
+        category: 'cockpit',
+        title: 'Sixteen Lanes',
+        caption: 'The boards run straight back to the pins under the painted sunset. Gutters separate each lane from the next.',
+        ...photo('edwards-lanes', 'lanes')
+      },
+      {
+        id: 'shoe-rental',
+        category: 'cockpit',
+        title: 'Shoe Rental & Strike Zone',
+        caption: 'Rental shoes fill the rack behind the first counter. The Strike Zone sells food beyond it.',
+        ...photo('edwards-lanes', 'shoe-rental')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Lanes After Dark',
+        caption: 'The sign and the porch lights stay on into the evening. The building number, 5214, is beside the door.',
+        ...photo('edwards-lanes', 'night')
+      }
+    ]
+  },
+  'edwards-burger': {
+    subtitle: 'Building 6004 · Base Restaurant',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review, 1 January 2027. The three town shops scored 8.4 overall.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-coffee', label: 'Starbucks' },
+        { id: 'edwards-lanes', label: 'High Desert Lanes' },
+        { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Building', value: '6004' },
+      { label: 'Inside', value: 'Booths, tables and kitchen' },
+      { label: 'Order points', value: 'Two registers' },
+      { label: 'Invented', value: 'Layout and prices' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Red Front & Black Awnings',
+        caption: 'Two red blocks carry the round signs. The main door is under the taller one on the right.',
+        ...photo('edwards-burger', 'front')
+      },
+      {
+        id: 'dining-room',
+        category: 'cockpit',
+        title: 'Dining Room',
+        caption: 'Red booths line one side and loose tables fill the other. Trays are already out on a few of them.',
+        ...photo('edwards-burger', 'dining-room')
+      },
+      {
+        id: 'counter',
+        category: 'cockpit',
+        title: 'Counter & Menu Boards',
+        caption: 'Order on the left and pick up on the right. The kitchen shows through the opening behind the registers.',
+        ...photo('edwards-burger', 'counter')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Open Late',
+        caption: 'The round signs light up and the dining room shines through its windows.',
+        ...photo('edwards-burger', 'night')
+      }
+    ]
+  },
+  'edwards-coffee': {
+    subtitle: 'Building 6002 · Coffee Shop',
+    score: '8.7 / 10',
+    scoreNote: 'Blind review, 1 January 2027. The three town shops scored 8.4 overall.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-burger', label: 'Burger King' },
+        { id: 'edwards-lanes', label: 'High Desert Lanes' },
+        { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Building', value: '6002' },
+      { label: 'Counter', value: 'Two espresso stations' },
+      { label: 'Seating', value: 'Tables, lounge and patio' },
+      { label: 'Invented', value: 'Layout and prices' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Front & Patio',
+        caption: 'The roof reaches out over the patio to keep the sun off the tables. Planters mark the edge of the walk.',
+        ...photo('edwards-coffee', 'front')
+      },
+      {
+        id: 'pastry-case',
+        category: 'cockpit',
+        title: 'Espresso & Pastry Case',
+        caption: 'Croissants, muffins and banana loaf fill the three shelves. An espresso machine stands on each side.',
+        ...photo('edwards-coffee', 'pastry-case')
+      },
+      {
+        id: 'window-table',
+        category: 'cockpit',
+        title: 'Table by the Window',
+        caption: 'The big window looks out on the patio. The glass doors on the left slide apart.',
+        ...photo('edwards-coffee', 'window-table')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Coffee Shop After Dark',
+        caption: 'With the lights on, you can read the menu boards from outside.',
+        ...photo('edwards-coffee', 'night')
+      },
+      {
+        id: 'lounge',
+        category: 'night',
+        title: 'Corner Lounge at Night',
+        caption: 'Leather seats surround a low table in the corner. The ceiling lights reflect in the dark glass.',
+        ...photo('edwards-coffee', 'lounge')
+      }
+    ]
+  },
+  'integration-hangar': {
+    subtitle: 'Cape Canaveral · Sandbox Showroom',
+    score: '8.8 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.3.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' },
+      macro: { label: 'Details', short: 'Details', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'Cape Canaveral',
+      links: [
+        { id: 'hangar-s', label: 'Hangar S' },
+        { id: 'mercury-control', label: 'Mercury Control' },
+        { id: 'ksc-press-site', label: 'Press Site' },
+        { id: 'ksc-oc', label: 'Operations & Checkout' }
+      ]
+    },
+    specs: [
+      { label: 'Status', value: 'Fictional, sandbox only' },
+      { label: 'Crane', value: 'Travels the full hall' },
+      { label: 'Crane sign', value: '25 tons, for looks only' },
+      { label: 'Glazing', value: 'Clear from both sides' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Curved Roof & Sliding Doors',
+        caption: 'Glass fills the space between the curved roof and the walls. You can see the trusses from outside.',
+        ...photo('integration-hangar', 'front')
+      },
+      {
+        id: 'aerial',
+        category: 'exterior',
+        title: 'Hangar From the Air',
+        caption: 'A short road joins the hangar to the rest of the Cape. This view is from inside the game.',
+        ...photo('integration-hangar', 'aerial')
+      },
+      {
+        id: 'high-bay',
+        category: 'cockpit',
+        title: 'Main Bay',
+        caption: 'The yellow crane spans the hall just under the trusses. Daylight comes in above the walls.',
+        ...photo('integration-hangar', 'high-bay')
+      },
+      {
+        id: 'floor',
+        category: 'cockpit',
+        title: 'Doors Open to the Apron',
+        caption: 'The doorway is tall enough for a rocket stage. Lines on the floor show where to park.',
+        ...photo('integration-hangar', 'floor')
+      },
+      {
+        id: 'observation',
+        category: 'cockpit',
+        title: 'Observation Room',
+        caption: 'This glass room in the corner lets visitors watch the work. Yellow posts keep vehicles off it.',
+        ...photo('integration-hangar', 'observation')
+      },
+      {
+        id: 'crane-hook',
+        category: 'macro',
+        title: 'Crane Hook',
+        caption: 'You can lower this hook from inside the game. The 25-ton marking is for looks only.',
+        ...photo('integration-hangar', 'crane-hook')
+      },
+      {
+        id: 'rack-bottles',
+        category: 'macro',
+        title: 'Gas Bottles & Hose Reels',
+        caption: 'A chain keeps the gas bottles from tipping over. Crates fill the shelf above them.',
+        ...photo('integration-hangar', 'rack-bottles')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Doors Open at Night',
+        caption: 'The hall lights show through the roof glass. Wall lamps light the apron on each side.',
+        ...photo('integration-hangar', 'night')
+      },
+      {
+        id: 'night-aerial',
+        category: 'night',
+        title: 'From the Air at Night',
+        caption: 'The floodlights mark out the apron in the dark. This one is also from inside the game.',
+        ...photo('integration-hangar', 'night-aerial')
+      }
+    ]
+  },
+  'ksc-press-site': {
+    subtitle: 'Countdown Clock · Grandstand · NASA News Center',
+    score: '8.5 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Kennedy Space Center',
+      links: [
+        { id: 'ksc-vab', label: 'Vehicle Assembly Building' },
+        { id: 'ksc-lcc', label: 'Launch Control Center' },
+        { id: 'ksc-hq', label: 'Headquarters' },
+        { id: 'ksc-oc', label: 'Operations & Checkout' }
+      ]
+    },
+    specs: [
+      { label: 'Clock', value: '26 × 10 ft face, 349 bulbs' },
+      { label: 'Clock last lit', value: 'November 2014' },
+      { label: 'Grandstand', value: 'Built 1967, lost 2004' },
+      { label: 'News Center', value: 'Opened December 1995' },
+      { label: 'Setting', value: 'Several eras shown together' },
+      { label: 'Review', value: '8.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'clock',
+        category: 'exterior',
+        title: 'Countdown Clock',
+        caption: 'The face is 26 ft wide and holds 349 bulbs. It counted down to launches until November 2014.',
+        ...photo('ksc-press-site', 'clock')
+      },
+      {
+        id: 'flag-lawn',
+        category: 'exterior',
+        title: 'Flag & Lawn',
+        caption: 'Photographers set up their tripods between the clock and the flagpole. The water behind them kept the view to the pads clear.',
+        ...photo('ksc-press-site', 'flag-lawn')
+      },
+      {
+        id: 'grandstand',
+        category: 'exterior',
+        title: 'Press Grandstand',
+        caption: 'The stand went up in 1967 for the Moon flights. It came down after Hurricane Frances in 2004.',
+        ...photo('ksc-press-site', 'grandstand')
+      },
+      {
+        id: 'stand-view',
+        category: 'exterior',
+        title: 'View From the Stand',
+        caption: 'This is what reporters saw from their desks. The podium is in front, with the clock and flag beyond it.',
+        ...photo('ksc-press-site', 'stand-view')
+      },
+      {
+        id: 'press-lot',
+        category: 'exterior',
+        title: 'Press Lot & VAB',
+        caption: 'News vans fill the lot across from the Vehicle Assembly Building.',
+        ...photo('ksc-press-site', 'press-lot')
+      },
+      {
+        id: 'network-row',
+        category: 'exterior',
+        title: 'Television & Radio Buildings',
+        caption: 'Broadcasters had their own buildings with balconies facing the pads. We made up the names on these two.',
+        ...photo('ksc-press-site', 'network-row')
+      },
+      {
+        id: 'news-center',
+        category: 'exterior',
+        title: 'NASA News Center',
+        caption: 'This building opened in December 1995. NASA’s press staff worked from here.',
+        ...photo('ksc-press-site', 'news-center')
+      },
+      {
+        id: 'tv-booth',
+        category: 'cockpit',
+        title: 'Television Studio',
+        caption: 'The cameras face the desk, with the pads through the window behind it. A light rig hangs overhead.',
+        ...photo('ksc-press-site', 'tv-booth')
+      },
+      {
+        id: 'auditorium',
+        category: 'cockpit',
+        title: 'Briefing Auditorium',
+        caption: 'Officials answered questions from the stage. The auditorium dates from 1980.',
+        ...photo('ksc-press-site', 'auditorium')
+      },
+      {
+        id: 'newsroom',
+        category: 'cockpit',
+        title: 'Newsroom',
+        caption: 'Each desk has its own screen. Posters from Apollo hang along the wall.',
+        ...photo('ksc-press-site', 'newsroom')
+      },
+      {
+        id: 'clock-night',
+        category: 'night',
+        title: 'Clock at Night',
+        caption: 'You can count the bulbs in each number. Lamps in the grass light the base.',
+        ...photo('ksc-press-site', 'clock-night')
+      },
+      {
+        id: 'stand-dusk',
+        category: 'night',
+        title: 'Grandstand at Dusk',
+        caption: 'The roof lights come on as the sun goes down. Many launches happened at night.',
+        ...photo('ksc-press-site', 'stand-dusk')
+      },
+      {
+        id: 'stand-night',
+        category: 'night',
+        title: 'Empty Rows at Night',
+        caption: 'Long desks run along each row, so reporters could write while they watched.',
+        ...photo('ksc-press-site', 'stand-night')
+      },
+      {
+        id: 'network-night',
+        category: 'night',
+        title: 'Broadcast Buildings at Night',
+        caption: 'Both studios are lit and ready to go on air.',
+        ...photo('ksc-press-site', 'network-night')
+      }
+    ]
+  },
+  'ksc-hq': {
+    subtitle: 'Building M6-0399 · Original Headquarters',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'KSC Industrial Area',
+      links: [
+        { id: 'ksc-oc', label: 'Operations & Checkout' },
+        { id: 'ksc-press-site', label: 'Press Site' },
+        { id: 'ksc-vab', label: 'Vehicle Assembly Building' },
+        { id: 'lot-p30-astrovan', label: 'NASA Astrovan' }
+      ]
+    },
+    specs: [
+      { label: 'Overall size', value: '861 × 236 ft' },
+      { label: 'Floors', value: 'Three, with a fourth at the center' },
+      { label: 'Plan', value: 'Six wings at the back' },
+      { label: 'Invented', value: 'Lobby display and briefing room' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Main Entrance',
+        caption: 'Blue columns divide the white front. The fourth floor rises only over the middle.',
+        ...photo('ksc-hq', 'front')
+      },
+      {
+        id: 'overview',
+        category: 'exterior',
+        title: 'Full Front & Parking',
+        caption: 'The building runs so far along the road that it needs a parking lot to match. Its rear wings are hidden from this side.',
+        ...photo('ksc-hq', 'overview')
+      },
+      {
+        id: 'entrance',
+        category: 'exterior',
+        title: 'Entrance Canopy',
+        caption: 'A flat roof shades the glass doors. The reception area shows through the front wall.',
+        ...photo('ksc-hq', 'entrance')
+      },
+      {
+        id: 'flight-heritage',
+        category: 'cockpit',
+        title: 'Flight Heritage Display',
+        caption: 'Each case covers one program, starting with Mercury. We invented the display.',
+        ...photo('ksc-hq', 'flight-heritage')
+      },
+      {
+        id: 'briefing-room',
+        category: 'cockpit',
+        title: 'Briefing Room',
+        caption: 'The slide on the screen is for lunar operations. The wood walls and orange chairs suit the 1960s.',
+        ...photo('ksc-hq', 'briefing-room')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Headquarters at Dusk',
+        caption: 'Some offices are still lit as evening comes on. The sign has its own lamps.',
+        ...photo('ksc-hq', 'night')
+      }
+    ]
+  },
+  'ksc-oc': {
+    subtitle: 'Building M7-0355 · Crew & Spacecraft',
+    score: '8.1 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'KSC Industrial Area',
+      links: [
+        { id: 'lot-p30-astrovan', label: 'NASA Astrovan' },
+        { id: 'ksc-hq', label: 'Headquarters' },
+        { id: 'ksc-press-site', label: 'Press Site' },
+        { id: 'crew-study245-suits', label: 'Space Suits' }
+      ]
+    },
+    specs: [
+      { label: 'Crew', value: 'Quarters, suit-up and walkout' },
+      { label: 'High bay', value: 'Spacecraft assembly and tests' },
+      { label: 'Gallery', value: 'Windows over the high bay' },
+      { label: 'Estimated', value: 'Interior layout' },
+      { label: 'Review', value: '8.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'high-bay-door',
+        category: 'exterior',
+        title: 'High Bay Door',
+        caption: 'Spacecraft came and went through this tall door. The windows along the right side belong to the offices.',
+        ...photo('ksc-oc', 'high-bay-door')
+      },
+      {
+        id: 'entrance',
+        category: 'exterior',
+        title: 'Crew Entrance',
+        caption: 'The van waits out front on launch day. The sign lists suit-up, the walkout and the Astrovan.',
+        ...photo('ksc-oc', 'entrance')
+      },
+      {
+        id: 'lobby',
+        category: 'cockpit',
+        title: 'Crew Operations Desk',
+        caption: 'Posters for Apollo and the Shuttle hang behind the desk. We designed this lobby ourselves.',
+        ...photo('ksc-oc', 'lobby')
+      },
+      {
+        id: 'gallery',
+        category: 'cockpit',
+        title: 'Observation Gallery',
+        caption: 'Visitors can watch the work without going onto the clean floor. The glass runs the whole length of the bay.',
+        ...photo('ksc-oc', 'gallery')
+      },
+      {
+        id: 'high-bay',
+        category: 'cockpit',
+        title: 'Spacecraft High Bay',
+        caption: 'The blue rings hold a spacecraft while people work around it. A crane runs overhead.',
+        ...photo('ksc-oc', 'high-bay')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Crew Entrance at Night',
+        caption: 'Many crews walked out before dawn. The lit doorway looks much like this on those mornings.',
+        ...photo('ksc-oc', 'night')
+      }
+    ]
+  },
+  'vandenberg-tower': {
+    subtitle: 'KVBG · Airfield Control',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review of the tower and Base Operations, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Vandenberg · Airfield',
+      links: [
+        { id: 'vandenberg-ops', label: 'Base Operations' },
+        { id: 'vandenberg-airfield', label: 'Airfield' },
+        { id: 'vandenberg-hangar', label: 'Hangar' },
+        { id: 'vandenberg-fire-station', label: 'Fire Station 1' }
+      ]
+    },
+    specs: [
+      { label: 'Cab floor', value: '71 ft above the ground' },
+      { label: 'Way up', value: 'Twelve flights or a lift' },
+      { label: 'Desks', value: 'Four controller positions' },
+      { label: 'Design', value: 'Estimated, not surveyed' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Tower From the Apron',
+        caption: 'A walkway surrounds the glass cab at the top. The small windows light the stairs.',
+        ...photo('vandenberg-tower', 'front')
+      },
+      {
+        id: 'ground-floor',
+        category: 'cockpit',
+        title: 'Stairs or Lift',
+        caption: 'The lift is on the left and the stairs start straight ahead. The same button works the lift at the top.',
+        ...photo('vandenberg-tower', 'ground-floor')
+      },
+      {
+        id: 'cab',
+        category: 'cockpit',
+        title: 'Controller Desks',
+        caption: 'The desks follow the curve of the windows. Each has a radar screen, radio keys and flight strips.',
+        ...photo('vandenberg-tower', 'cab')
+      },
+      {
+        id: 'local-position',
+        category: 'cockpit',
+        title: 'Local Controller’s Desk',
+        caption: 'This desk handles takeoffs and landings. The binoculars are for checking an aircraft’s landing gear.',
+        ...photo('vandenberg-tower', 'local-position')
+      },
+      {
+        id: 'catwalk',
+        category: 'cockpit',
+        title: 'Looking In From the Walkway',
+        caption: 'The glass leans outward to cut reflections. The panel on the lift shaft lists the day’s notices to pilots.',
+        ...photo('vandenberg-tower', 'catwalk')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Beacon at Night',
+        caption: 'The green beam helps pilots find the field in the dark. The ramp lights fill the apron below.',
+        ...photo('vandenberg-tower', 'night')
+      },
+      {
+        id: 'cab-night',
+        category: 'night',
+        title: 'Cab at Night',
+        caption: 'The room stays dim so controllers can see out. Blue lights mark the taxiways and white ones mark the runway.',
+        ...photo('vandenberg-tower', 'cab-night')
+      }
+    ]
+  },
+  'vandenberg-ops': {
+    subtitle: 'Building 1746 · Flight Planning & Weather',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review of the tower and Base Operations, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Vandenberg · Airfield',
+      links: [
+        { id: 'vandenberg-tower', label: 'Control Tower' },
+        { id: 'vandenberg-airfield', label: 'Airfield' },
+        { id: 'vandenberg-hangar', label: 'Hangar' },
+        { id: 'vandenberg-exchange', label: 'Exchange' }
+      ]
+    },
+    specs: [
+      { label: 'Footprint', value: 'About 118 × 53 ft' },
+      { label: 'Doors', value: 'Seven, all working' },
+      { label: 'Elevation sign', value: '368 ft' },
+      { label: 'Design', value: 'Estimated interior' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Flight Line Side',
+        caption: 'Pilots can read the sign from the apron. It gives the field’s elevation, 368 ft.',
+        ...photo('vandenberg-ops', 'front')
+      },
+      {
+        id: 'landside',
+        category: 'exterior',
+        title: 'Road Side',
+        caption: 'The front door is under a small gabled roof. Aircraft tails show over the top of the building.',
+        ...photo('vandenberg-ops', 'landside')
+      },
+      {
+        id: 'flight-line-door',
+        category: 'exterior',
+        title: 'Door to the Flight Line',
+        caption: 'You can see right through the building to the other side. The waiting area is on the left.',
+        ...photo('vandenberg-ops', 'flight-line-door')
+      },
+      {
+        id: 'flight-planning',
+        category: 'cockpit',
+        title: 'Flight Planning Desk',
+        caption: 'Crews file their flight plans at this counter. The aircraft are just outside the windows.',
+        ...photo('vandenberg-ops', 'flight-planning')
+      },
+      {
+        id: 'weather-briefing',
+        category: 'cockpit',
+        title: 'Weather Briefing Room',
+        caption: 'A map of the coast lies on the table. The orange board gives the field data.',
+        ...photo('vandenberg-ops', 'weather-briefing')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Flight Line Side at Night',
+        caption: 'Lights under the porch shine on the doorway. Inside, the desk lamps are still on.',
+        ...photo('vandenberg-ops', 'night')
+      },
+      {
+        id: 'briefing-night',
+        category: 'night',
+        title: 'Night Briefing',
+        caption: 'The weather map glows on the wall screen. Runway lights show through the windows.',
+        ...photo('vandenberg-ops', 'briefing-night')
+      }
+    ]
+  },
+  'vandenberg-exchange': {
+    subtitle: 'Base Store · Sandbox Design',
+    score: '8.3 / 10',
+    scoreNote: 'Blind review, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Vandenberg · Main Base',
+      links: [
+        { id: 'vandenberg-fire-station', label: 'Fire Station 1' },
+        { id: 'vandenberg-ops', label: 'Base Operations' },
+        { id: 'vandenberg-tower', label: 'Control Tower' },
+        { id: 'edwards-exchange', label: 'Edwards Exchange' }
+      ]
+    },
+    specs: [
+      { label: 'Inside', value: 'Groceries, gifts and coffee' },
+      { label: 'Checkouts', value: 'Two' },
+      { label: 'Coffee corner', value: 'Named for Point Arguello' },
+      { label: 'Invented', value: 'Building, brands and prices' },
+      { label: 'Review', value: '8.3 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Store & Parking Lot',
+        caption: 'A covered walk runs along the whole front. The crosswalk leads straight to the door.',
+        ...photo('vandenberg-exchange', 'front')
+      },
+      {
+        id: 'crosswalk',
+        category: 'exterior',
+        title: 'From the Crosswalk',
+        caption: 'The red badge and the dark sign stand over the middle. Windows fill the wall on both sides.',
+        ...photo('vandenberg-exchange', 'crosswalk')
+      },
+      {
+        id: 'entrance',
+        category: 'exterior',
+        title: 'Front Doors',
+        caption: 'There are two sets of doors, with a small lobby between them. That keeps the ocean wind out of the store.',
+        ...photo('vandenberg-exchange', 'entrance')
+      },
+      {
+        id: 'sales-floor',
+        category: 'cockpit',
+        title: 'Checkouts & Aisles',
+        caption: 'Numbered signs mark the two checkouts. Signs over the aisles say what each one holds.',
+        ...photo('vandenberg-exchange', 'sales-floor')
+      },
+      {
+        id: 'coffee',
+        category: 'cockpit',
+        title: 'Point Arguello Coffee',
+        caption: 'The coffee corner takes its name from the headland south of the base. We made up the menu.',
+        ...photo('vandenberg-exchange', 'coffee')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Store at Night',
+        caption: 'The covered walk and the windows light up the front of the lot.',
+        ...photo('vandenberg-exchange', 'night')
+      },
+      {
+        id: 'registers-night',
+        category: 'night',
+        title: 'Checkouts at Night',
+        caption: 'A few things are still on the belt. The lot outside the windows is dark.',
+        ...photo('vandenberg-exchange', 'registers-night')
+      }
+    ]
+  },
+  'vandenberg-fire-station': {
+    subtitle: 'Station 1 · Sandbox Design',
+    score: '8.2 / 10',
+    scoreNote: 'Blind review, 1 January 2027. The store and station scored 8.3 together.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Vandenberg · Main Base',
+      links: [
+        { id: 'lot-f550-rescue', label: 'F-550 Squad 1' },
+        { id: 'vandenberg-exchange', label: 'Exchange' },
+        { id: 'vandenberg-ops', label: 'Base Operations' },
+        { id: 'vandenberg-tower', label: 'Control Tower' }
+      ]
+    },
+    specs: [
+      { label: 'Bays', value: 'Three, with roll-up doors' },
+      { label: 'Living area', value: 'Kitchen and dispatch' },
+      { label: 'Status', value: 'Fictional station' },
+      { label: 'Review', value: '8.2 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Engine Bays & Front Office',
+        caption: 'The bays are on the left and the office is on the right. Red lines on the concrete keep the way out clear.',
+        ...photo('vandenberg-fire-station', 'front')
+      },
+      {
+        id: 'bays-closed',
+        category: 'exterior',
+        title: 'Three Red Doors',
+        caption: 'Each door has its own number and a row of windows. Posts protect the walls from a tight turn.',
+        ...photo('vandenberg-fire-station', 'bays-closed')
+      },
+      {
+        id: 'apparatus-bay',
+        category: 'cockpit',
+        title: 'Engine Bay',
+        caption: 'Yellow hoses hang from the roof to carry away exhaust. The middle door is open.',
+        ...photo('vandenberg-fire-station', 'apparatus-bay')
+      },
+      {
+        id: 'turnout',
+        category: 'cockpit',
+        title: 'Turnout Lockers',
+        caption: 'Coats, boots and helmets hang ready beside the trucks. The dispatcher can see the bay through the window.',
+        ...photo('vandenberg-fire-station', 'turnout')
+      },
+      {
+        id: 'kitchen',
+        category: 'cockpit',
+        title: 'Crew Kitchen',
+        caption: 'The crew eats together during a long shift. The range is against the far wall.',
+        ...photo('vandenberg-fire-station', 'kitchen')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Station at Night',
+        caption: 'Lamps light the number over each door. The front office never closes.',
+        ...photo('vandenberg-fire-station', 'night')
+      },
+      {
+        id: 'bay-night',
+        category: 'night',
+        title: 'Open Bay at Night',
+        caption: 'The door has rolled up under the roof. The box beside it has the open and close buttons.',
+        ...photo('vandenberg-fire-station', 'bay-night')
+      }
+    ]
+  },
   'crew-study245-suits': {
     subtitle: 'Study 245 · Mercury, Vostok, Gemini, Apollo & Shuttle',
     score: '8.2 / 10',
@@ -2916,6 +4409,19 @@ window.DOWNRANGE_DOSSIERS = {
   }
 };
 
+// Every body built on one chassis. The gallery adds the siblings to each dossier
+// as a Variants section, using the lead picture each sibling already has.
+window.DOWNRANGE_FAMILIES = [
+  ['lot-f100-chassis', 'ford-f-100-flareside-1957-60-tow-pickup-1', 'lot-f100-styleside', 'ford-f-100-utility-1957-60-enclosed-body'],
+  ['lot-c10-chassis', 'lot-c10-fleetside', 'lot-c10-followme'],
+  ['lot-d100-chassis', 'lot-d100-utiline', 'lot-d100-sweptline'],
+  ['lot-p30-chassis', 'lot-p30-astrovan'],
+  ['lot-hmmwv-chassis', 'lot-hmmwv-patrol', 'lot-hmmwv-ambulance'],
+  ['lot-m35a2-chassis', 'lot-m35a2-cargo', 'lot-m49a2c-fueler'],
+  ['lot-malibu-sedan', 'lot-chevelle-sp14', 'lot-chevelle-wagon'],
+  ['lot-f550-chassis', 'lot-f550-utility', 'lot-f550-rescue']
+];
+
 // Related models for cards that have no dossier of their own.
 window.DOWNRANGE_RELATED = {
   'm275-tractor-6-6-olive-finish': [{ id: 'lot-m35a2-chassis', label: 'M35A2 Chassis Cab' }, { id: 'lot-m35a2-cargo', label: 'M35A2 Cargo Truck' }],
@@ -2930,6 +4436,13 @@ window.DOWNRANGE_RELATED = {
   'edwards-crash-truck': [{ id: 'lot-f550-rescue', label: 'F-550 Squad 1' }],
   'r5-refueler': [{ id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' }],
   'c5m': [{ id: 'crew-study245-flight', label: 'Flight Crew' }],
-  'edwards-town': [{ id: 'edwards-exchange', label: 'Base Exchange' }, { id: 'edwards-commissary', label: 'Commissary' }],
-  'edwards-dryden-front': [{ id: 'lot-chevelle-wagon', label: 'NASA Chevelle Wagon' }]
+  'edwards-town': [{ id: 'edwards-exchange', label: 'Base Exchange' }, { id: 'edwards-commissary', label: 'Commissary' }, { id: 'edwards-lanes', label: 'High Desert Lanes' }, { id: 'edwards-burger', label: 'Burger King' }, { id: 'edwards-coffee', label: 'Starbucks' }, { id: 'edwards-dining', label: 'Joshua Tree Dining' }, { id: 'edwards-lodging', label: 'High Desert Inn' }],
+  'edwards-dryden-front': [{ id: 'lot-chevelle-wagon', label: 'NASA Chevelle Wagon' }],
+  'x15a2': [{ id: 'edwards-museum', label: 'Flight Test Museum' }, { id: 'nb52b', label: 'NB-52B' }],
+  'sr71': [{ id: 'edwards-museum', label: 'Flight Test Museum' }],
+  'edwards-main-gate': [{ id: 'edwards-museum', label: 'Flight Test Museum' }, { id: 'edwards-town', label: 'Fitzgerald Boulevard' }],
+  'ksc-vab': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-lcc', label: 'Launch Control Center' }],
+  'ksc-lcc': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-vab', label: 'Vehicle Assembly Building' }],
+  'vandenberg-airfield': [{ id: 'vandenberg-tower', label: 'Control Tower' }, { id: 'vandenberg-ops', label: 'Base Operations' }, { id: 'vandenberg-fire-station', label: 'Fire Station 1' }, { id: 'vandenberg-exchange', label: 'Exchange' }],
+  'hangar-s': [{ id: 'integration-hangar', label: 'Integration Hangar' }]
 };

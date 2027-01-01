@@ -2490,6 +2490,111 @@
     ]
   },
   {
+    "id": "edwards-lodging",
+    "title": "High Desert Inn",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "63f78049c2ccc156",
+    "blurb": "The base hotel has sixteen rooms along one corridor. Its entrance follows a photograph of the real inn. The rooms and lobby are our own design.",
+    "specs": [
+      "Building 5602",
+      "16 guest rooms",
+      "About 139 × 253 ft"
+    ]
+  },
+  {
+    "id": "edwards-dining",
+    "title": "Joshua Tree Dining Facility",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "74a4edc5e98045ca",
+    "blurb": "This is where airmen eat. Five serving stations run from the hot line to the salad bar. We made up the menus and the floor plan.",
+    "specs": [
+      "Building 2412",
+      "Five serving stations",
+      "About 275 × 105 ft"
+    ]
+  },
+  {
+    "id": "edwards-museum",
+    "title": "Air Force Flight Test Museum",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "ae25430d90be0d1e",
+    "blurb": "A full-size replica of the X-1 hangs over a hall of engines and models. The building follows the mapped outline. We designed the lobby and plaza ourselves.",
+    "specs": [
+      "Building 5295",
+      "Full-size X-1 replica",
+      "40-seat theater"
+    ]
+  },
+  {
+    "id": "edwards-desert-high",
+    "title": "Desert Junior-Senior High School",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "339e36f3ba22e3d9",
+    "blurb": "The base has its own school, and its teams are the Scorpions. We drew this one in a mid-century style. It is not a copy of the real buildings.",
+    "specs": [
+      "Home of the Scorpions",
+      "Three classrooms and a gym",
+      "Mid-century sandbox design"
+    ]
+  },
+  {
+    "id": "edwards-lanes",
+    "title": "High Desert Lanes",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "693fdedd105ebdf2",
+    "blurb": "The base bowling center has sixteen lanes, a shoe counter and a snack bar. A painted desert sunset runs across the wall above the pins.",
+    "specs": [
+      "Building 5214",
+      "16 lanes",
+      "Strike Zone snack bar"
+    ]
+  },
+  {
+    "id": "edwards-burger",
+    "title": "Burger King",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "3e5f30eea2b0b18d",
+    "blurb": "One of the chain restaurants on base. We built the dining room and the kitchen behind the counter, then made up the prices.",
+    "specs": [
+      "Building 6004",
+      "Counter and dining room",
+      "Modern sandbox setting"
+    ]
+  },
+  {
+    "id": "edwards-coffee",
+    "title": "Starbucks",
+    "detail": "Edwards Air Force Base",
+    "group": "facilities",
+    "site": "edwards",
+    "year": "",
+    "revision": "333c8db65c7405d2",
+    "blurb": "Two espresso machines stand behind the counter, and a shaded patio wraps around the corner. The layout and menu are our own.",
+    "specs": [
+      "Building 6002",
+      "Two espresso stations",
+      "Shaded patio"
+    ]
+  },
+  {
     "id": "edwards-hangar-1810",
     "title": "Hangar 1810",
     "detail": "Edwards Air Force Base",
@@ -2702,11 +2807,12 @@
     "group": "facilities",
     "site": "edwards",
     "year": "",
-    "revision": "3a15a51e8186676e",
-    "blurb": "Low workshops wrap around the high central hall. A 2018 laser survey gives the height of the ridge above the main floor.",
+    "revision": "54dba50f38eb8820",
+    "blurb": "The main hall is about as long as two football fields. Twelve tall door panels slide open at each end. Offices and workshops run down the sides.",
     "specs": [
-      "Approximate 95 × 191 m high hall",
-      "32.5 m roof peak"
+      "About 312 × 627 ft hall",
+      "12 sliding panels per door",
+      "106 ft roof peak"
     ]
   },
   {
@@ -2912,6 +3018,51 @@
       "Four third-floor firing rooms",
       "Room 1 interior reconstructed",
       "385 ft building length assumed"
+    ]
+  },
+  {
+    "id": "ksc-press-site",
+    "title": "KSC Press Site",
+    "detail": "KENNEDY / COUNTDOWN CLOCK",
+    "group": "facilities",
+    "site": "kennedy",
+    "year": "",
+    "revision": "29ba6eb13f937dda",
+    "blurb": "Reporters watched launches from this lawn beside the big countdown clock. The sandbox mixes its years, so the 1967 stand and the 1995 News Center appear together.",
+    "specs": [
+      "26 × 10 ft clock face",
+      "349 light bulbs",
+      "1967 grandstand"
+    ]
+  },
+  {
+    "id": "ksc-hq",
+    "title": "KSC Headquarters",
+    "detail": "KENNEDY / BUILDING M6-0399",
+    "group": "facilities",
+    "site": "kennedy",
+    "year": "",
+    "revision": "7339be7c33b1b32a",
+    "blurb": "Kennedy was run from this building for decades. Its front runs 861 ft along the road, with an extra floor over the middle. The rooms inside are our own design.",
+    "specs": [
+      "Building M6-0399",
+      "Four floors at the center",
+      "Six rear wings"
+    ]
+  },
+  {
+    "id": "ksc-oc",
+    "title": "Operations & Checkout Building",
+    "detail": "KENNEDY / BUILDING M7-0355",
+    "group": "facilities",
+    "site": "kennedy",
+    "year": "",
+    "revision": "d5df523f9aa3ab20",
+    "blurb": "Astronauts suited up here, then walked out to the van that took them to the pad. Spacecraft were tested in the tall bay at the other end.",
+    "specs": [
+      "Building M7-0355",
+      "Crew walkout",
+      "Spacecraft high bay"
     ]
   },
   {
@@ -3121,6 +3272,21 @@
       "1963 east addition",
       "West high bay retained",
       "Covered entrance"
+    ]
+  },
+  {
+    "id": "integration-hangar",
+    "title": "Integration Hangar",
+    "detail": "Cape Canaveral",
+    "group": "facilities",
+    "site": "cape",
+    "year": "",
+    "revision": "fb3bf1dd5b41a65d",
+    "blurb": "This hangar exists only in the sandbox. You can look over a rocket or spacecraft inside before taking it out to the pad.",
+    "specs": [
+      "Fictional building",
+      "Overhead crane",
+      "Glass upper walls"
     ]
   },
   {
@@ -3849,12 +4015,12 @@
     "group": "facilities",
     "site": "vandenberg",
     "year": "",
-    "revision": "b877b48d706d2aa5",
-    "blurb": "A catwalk surrounds the glass cab above the south end of the apron. The sandbox borrows the tower design from Patrick and adapts its exterior for Vandenberg.",
+    "revision": "c9ac9dc8014b8c9f",
+    "blurb": "You can climb twelve flights of stairs to the cab or take the lift. Four controller desks look out over the runway. The design is an estimate.",
     "specs": [
-      "South end of the apron",
-      "KVBG",
-      "Estimated design"
+      "71 ft to the cab floor",
+      "Four controller desks",
+      "Stairs and lift"
     ]
   },
   {
@@ -3879,12 +4045,42 @@
     "group": "facilities",
     "site": "vandenberg",
     "year": "",
-    "revision": "220115b9b4097acc",
-    "blurb": "Base Operations faces the flight line from the north end of the apron. Downrange adapts the terminal layout from Patrick, with a flat roof and a diagram of the local runway.",
+    "revision": "5c618f422db8c264",
+    "blurb": "Crews stop here to plan a flight and check the weather. One side faces the aircraft and the other faces the road.",
     "specs": [
-      "Airfield terminal",
-      "KVBG",
-      "Sandbox placement"
+      "Building 1746",
+      "About 118 × 53 ft",
+      "Seven working doors"
+    ]
+  },
+  {
+    "id": "vandenberg-exchange",
+    "title": "Vandenberg Exchange",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "20ef2015001b0671",
+    "blurb": "Part general store and part coffee shop. The building and everything on its shelves are our own design for the sandbox.",
+    "specs": [
+      "Two checkouts",
+      "Point Arguello Coffee",
+      "Sandbox design"
+    ]
+  },
+  {
+    "id": "vandenberg-fire-station",
+    "title": "Vandenberg Fire Station 1",
+    "detail": "Vandenberg Space Force Base",
+    "group": "facilities",
+    "site": "vandenberg",
+    "year": "",
+    "revision": "40f0da9384c863ea",
+    "blurb": "Three engine bays stand ready behind red roll-up doors. The crew’s kitchen and the dispatch desk are in the low wing. This station is fictional.",
+    "specs": [
+      "Three engine bays",
+      "Turnout lockers",
+      "Fictional station"
     ]
   },
   {
@@ -4140,7 +4336,7 @@
     "detail": "1969 / Short wheelbase",
     "group": "ground",
     "year": "1969",
-    "revision": "ffc77503b6f98511",
+    "revision": "12aae2a63458193f",
     "blurb": "Chevrolet sold this truck with nothing behind the cab, ready for a body of the buyer’s choice. It rides on coil springs front and rear.",
     "specs": [
       "115 in wheelbase",
@@ -4154,7 +4350,7 @@
     "detail": "1969 / Short-bed pickup",
     "group": "ground",
     "year": "1969",
-    "revision": "21d89384e013599b",
+    "revision": "4e36ebc879fdd75c",
     "blurb": "The flat sides of a Fleetside run straight back from the cab, with the wheel wells inside the bed. This one is Omaha Orange over varnished oak planks.",
     "specs": [
       "115 in wheelbase",
@@ -4168,7 +4364,7 @@
     "detail": "1969 / Airfield escort",
     "group": "ground",
     "year": "1969",
-    "revision": "5047ef6548b8d365",
+    "revision": "df2abd653830b66d",
     "blurb": "A follow-me truck leads aircraft along unfamiliar taxiways to a parking spot. This one is our own conversion of the C10, with a lighted sign over the bed.",
     "specs": [
       "115 in wheelbase",
@@ -4182,7 +4378,7 @@
     "detail": "1967 / Short wheelbase",
     "group": "ground",
     "year": "1967",
-    "revision": "51b33f4a936a7503",
+    "revision": "c51902ad71b1fdc4",
     "blurb": "Under the hood, the Slant Six leans 30 degrees to one side. Behind the cab there is only frame, axle and exhaust.",
     "specs": [
       "114 in wheelbase",
@@ -4196,7 +4392,7 @@
     "detail": "1967 / Stepside pickup",
     "group": "ground",
     "year": "1967",
-    "revision": "cba5b7b0858d2a6b",
+    "revision": "a36df8992a3e1062",
     "blurb": "Dodge called its narrow-box pickup the Utiline. The rear fenders sit outside the box, with a step ahead of each one.",
     "specs": [
       "114 in wheelbase",
@@ -4210,7 +4406,7 @@
     "detail": "1967 / Wide-box pickup",
     "group": "ground",
     "year": "1967",
-    "revision": "06b09919cb0108cd",
+    "revision": "87db2ecc172fde2f",
     "blurb": "The Sweptline box is as wide as the cab, so the wheels tuck in under smooth sides. A crease runs back from the cab and dips just before the tail lamps.",
     "specs": [
       "114 in wheelbase",
@@ -4224,7 +4420,7 @@
     "detail": "2½-ton 6 × 6 / Multifuel turbo six",
     "group": "ground",
     "year": "",
-    "revision": "8471bb4eb2e9ef79",
+    "revision": "93bda0948827cde0",
     "blurb": "Soldiers called it the Deuce-and-a-Half. Without a bed, you can see how power reaches all three axles.",
     "specs": [
       "154 in wheelbase",
@@ -4238,7 +4434,7 @@
     "detail": "2½-ton 6 × 6 / Canvas and troop seats",
     "group": "ground",
     "year": "",
-    "revision": "9881da7e20cb4fee",
+    "revision": "48dbb89f18773fb0",
     "blurb": "Soldiers called it the deuce-and-a-half. Wooden benches along the bed fold down for troops and fold up for cargo.",
     "specs": [
       "2½-ton 6 × 6",
@@ -4252,7 +4448,7 @@
     "detail": "2½-ton 6 × 6 / 1,200 gal tanker",
     "group": "ground",
     "year": "",
-    "revision": "06978836980e34af",
+    "revision": "38a46b5cd4428b69",
     "blurb": "This deuce-and-a-half carries 1,200 gallons of fuel in two compartments. A cabinet at the back holds the pump, hoses and meters.",
     "specs": [
       "1,200 US gal",
@@ -4266,7 +4462,7 @@
     "detail": "1983 / Astrovan base",
     "group": "ground",
     "year": "1983",
-    "revision": "fe6e3a93e4355262",
+    "revision": "48da65065e0bafe4",
     "blurb": "Motor homes and delivery vans were built on bare chassis like this one. It is also the base for NASA’s Astrovan, which drove shuttle crews to the pad.",
     "specs": [
       "178 in wheelbase",
@@ -4280,7 +4476,7 @@
     "detail": "1983 / Airstream crew coach",
     "group": "ground",
     "year": "1983",
-    "revision": "8caa961babdb4b9f",
+    "revision": "1bcacdf907f65dcd",
     "blurb": "This Airstream coach drove shuttle crews from their quarters to the launch pad. It is built on our P30 chassis, with the big V8 under a cover between the front seats.",
     "specs": [
       "178 in wheelbase",
@@ -4294,7 +4490,7 @@
     "detail": "4 × 4 / 6.2 L diesel V8",
     "group": "ground",
     "year": "",
-    "revision": "b619548d82b1e746",
+    "revision": "394de773f33da36f",
     "blurb": "Each wheel of the Humvee moves on its own suspension. Geared hubs lift the axles to leave 16 inches of clearance underneath.",
     "specs": [
       "130 in wheelbase",
@@ -4308,7 +4504,7 @@
     "detail": "4 × 4 / Four-door patrol",
     "group": "ground",
     "year": "",
-    "revision": "f5c85a69d85b1250",
+    "revision": "cf069b291033af92",
     "blurb": "Air base guards need a truck that can leave the road and follow a fence line. This unarmed four-door Humvee, with its light bar and tall aerial, is our own version.",
     "specs": [
       "130 in wheelbase",
@@ -4322,7 +4518,7 @@
     "detail": "4 × 4 / Four-litter ambulance",
     "group": "ground",
     "year": "",
-    "revision": "8cca5a708bf0af09",
+    "revision": "e35bdee01d91cc9b",
     "blurb": "The M997 carries four patients lying down, two on each side. Its tall body gives a medic room to work between them.",
     "specs": [
       "Four litters",
@@ -4336,7 +4532,7 @@
     "detail": "2019 / Super Duty 4 × 4",
     "group": "ground",
     "year": "2019",
-    "revision": "c620e0c005a36e6a",
+    "revision": "b003e72ae9b56850",
     "blurb": "Ford sells the F-550 as a bare chassis, and other companies add the ambulance, crane or fire truck. A Power Stroke diesel drives both axles.",
     "specs": [
       "169.3 in wheelbase",
@@ -4350,7 +4546,7 @@
     "detail": "2019 / NASA flight-line service",
     "group": "ground",
     "year": "2019",
-    "revision": "26ccb25b7b194fe9",
+    "revision": "8d0c8cc366aee0c7",
     "blurb": "This rolling workshop goes to the broken equipment instead of waiting for a tow. It carries a small crane, eight lockers and a bench vise.",
     "specs": [
       "169.3 in wheelbase",
@@ -4364,7 +4560,7 @@
     "detail": "2019 / Edwards quick attack",
     "group": "ground",
     "year": "2019",
-    "revision": "a38fa0a8cba9f0a6",
+    "revision": "0308892bcbe32f9a",
     "blurb": "A small fire truck can get to an emergency ahead of the heavy crash trucks. Squad 1 brings 300 gallons of water, firefighting foam and rescue tools.",
     "specs": [
       "300 US gal of water",
@@ -4378,7 +4574,7 @@
     "detail": "1969 / Four-door sedan",
     "group": "ground",
     "year": "1969",
-    "revision": "6e87070d0856949b",
+    "revision": "7a9c9659c1843d0b",
     "blurb": "The Malibu was one of the dressier Chevelles. This four-door sedan wears Butternut Yellow and carries a 307 V8 under its hood.",
     "specs": [
       "116 in wheelbase",
@@ -4392,7 +4588,7 @@
     "detail": "1969 / USAF patrol sedan",
     "group": "ground",
     "year": "1969",
-    "revision": "5691611967761296",
+    "revision": "3aad06a284922aed",
     "blurb": "This Malibu is fitted out as an Air Force patrol car, with two roof beacons, a siren and a pillar spotlight. The unit and its markings are our own.",
     "specs": [
       "116 in wheelbase",
@@ -4406,7 +4602,7 @@
     "detail": "1969 / Station wagon",
     "group": "ground",
     "year": "1969",
-    "revision": "023e8c270ba21c04",
+    "revision": "8455ec37447272f9",
     "blurb": "A white Chevelle wagon dressed for NASA’s Flight Research Center at Edwards. Its tailgate opens two ways: it folds down like a pickup’s or swings out like a door.",
     "specs": [
       "116 in wheelbase",

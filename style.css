@@ -425,6 +425,7 @@ body:has(dialog[open]){overflow:hidden}
   color:#d4e2ee;
 }
 .prov-lineage svg{width:13px;height:13px;color:var(--amber)}
+.variant-link{color:var(--amber);font-weight:600;text-underline-offset:3px;white-space:nowrap}
 .lineage-links{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
 .lineage-link{
   display:inline-flex;
@@ -762,6 +763,15 @@ body:has(dialog[open]){overflow:hidden}
   overflow:hidden;
 }
 .thumb-btn[aria-current=true] .thumb-label{color:var(--amber)}
+
+/* More than 14 views wrap into compact rows, so every picture stays in sight. */
+@media(min-width:1000px) and (min-height:621px){
+  .filmstrip.many{flex-wrap:wrap;gap:6px 8px;overflow:visible}
+  .filmstrip.many .thumb-btn{width:clamp(60px,calc((100% - var(--breaks)*8px)*var(--rows)/(var(--views) + var(--rows) - 1) - 8px),84px)}
+  .filmstrip.many .thumb-label{display:none}
+  .dossier-tabs.many .tab-long{display:none}
+  .dossier-tabs.many .tab-short{display:inline}
+}
 
 #film{width:100%;aspect-ratio:1920/804;min-height:0;background:#000}
 #viewer.has-dossier #film{height:100%;aspect-ratio:auto}

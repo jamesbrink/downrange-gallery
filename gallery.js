@@ -22,6 +22,10 @@ const films = {
     file: 'ctsv-showcase-web', duration: '0:24', caption: 'Crystal White · 2019', loop: true,
     thumb: 'films/thumb-ctsv-showcase-web.jpg'
   },
+  'lot-chevelle-sp14': {
+    file: 'chevelle-sp14-showcase-web', duration: '0:24', caption: 'USAF Security Police · 1969 · Filmed with the earlier black dash', loop: true,
+    thumb: 'films/thumb-chevelle-sp14-showcase-web.jpg'
+  },
   'lot-f100-chassis': {
     file: 'f100-meadow-green', duration: '0:24', caption: 'Meadow Green · 1957', uhd: true,
     thumb: 'films/thumb-f100-meadow-green.jpg'
@@ -32,6 +36,7 @@ const films = {
 const DOSSIERS = window.DOWNRANGE_DOSSIERS || {};
 const RELATED = window.DOWNRANGE_RELATED || {};
 const DOSSIER_CATS = window.DOSSIER_CATEGORIES || [];
+const FAMILIES = window.DOWNRANGE_FAMILIES || [];
 
 const hasFilm = item => Object.hasOwn(films, item.id);
 const belongs = (item, key) => key === 'showcases' ? hasFilm(item) : key === 'all' || item.group === key;
@@ -49,6 +54,14 @@ function getDossier(item) {
   const base = DOSSIERS[item.id];
   if (!base) return null;
   const views = base.views.slice();
+  // Siblings on the same chassis follow the vehicle's own views.
+  const family = FAMILIES.find(ids => ids.includes(item.id)) || [];
+  for (const id of family) {
+    const row = id !== item.id && DOSSIERS[id] && catalog.find(r => r.id === id);
+    if (!row) continue;
+    const lead = DOSSIERS[id].views[0];
+    views.push({ id, category: 'variants', title: row.title, caption: row.blurb, src: lead.src, thumb: lead.thumb, link: row });
+  }
   if (hasFilm(item) && !views.some(v => v.category === 'film')) {
     const f = films[item.id];
     views.push({
@@ -74,13 +87,13 @@ const dossierViewCount = item => {
 
 const spotlightPicks = {
   showcases: Object.keys(films),
-  all: ['gemini-iii-gt-3-molly-brown', 'lot-f100-chassis', 'x29a', 'sts-1', 'sca905', 'nb52b'],
+  all: ['sts-1', 'lot-chevelle-sp14', 'edwards-museum', 'gemini-iii-gt-3-molly-brown', 'lot-f100-chassis', 'x29a'],
   aircraft: ['x29a', 'nb52b', 'uh1n', 'kc135q', 'sca905', 'x15a2'],
   spacecraft: ['gemini-iii-gt-3-molly-brown', 'voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'sts-135', 'sts-1'],
   crew: ['crew-study245-suits', 'crew-study245-duty', 'crew-study245-flight', 'crew-study245-wardrobe', 'crew-apollo-eva', 'crew-voskhod-berkut'],
   ground: ['lot-chevelle-sp14', 'lot-chevelle-wagon', 'lot-d100-sweptline', 'lot-p30-astrovan', 'lot-f550-rescue', 'ksc-crawler'],
   carrier: ['uss-hornet-cvs-12', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'ksc-tug', 'pegasus-barge'],
-  facilities: ['baikonur-site1', 'baikonur-mik-interior', 'patrick', 'edwards-06', 'lc-5-mercury-launch-pad', 'mercury-control'],
+  facilities: ['edwards-museum', 'ksc-press-site', 'edwards-dining', 'integration-hangar', 'ksc-hq', 'baikonur-site1'],
   misc: ['aircraft-ordnance', 'lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
 };
 
@@ -156,6 +169,22 @@ const retiredViews = {
   'lot-d100-sweptline': ['d100-sweptline', 'sweptline'],
   'edwards-commissary': ['commissary', 'edw-commissary'],
   'edwards-exchange': ['exchange', 'edw-exchange'],
+  'edwards-lodging': ['high-desert-inn', 'edw-lodging'],
+  'edwards-dining': ['joshua-tree', 'joshua-tree-dining', 'edw-dining'],
+  'edwards-museum': ['flight-test-museum', 'edw-museum'],
+  'edwards-desert-high': ['desert-high', 'edw-desert-high', 'edwards-school'],
+  'edwards-lanes': ['high-desert-lanes', 'edw-lanes'],
+  'edwards-burger': ['edw-burger'],
+  'edwards-coffee': ['edw-coffee'],
+  'edwards-hangar-1600': ['hangar-1600', 'edw-hangar-1600'],
+  'integration-hangar': ['gallery-hangar', 'cape-integration-hangar'],
+  'ksc-press-site': ['press-site', 'countdown-clock', 'ksc-news-center'],
+  'ksc-hq': ['m6-0399', 'ksc-headquarters'],
+  'ksc-oc': ['m7-0355', 'ksc-oc-bldg', 'operations-and-checkout'],
+  'vandenberg-tower': ['vbg-tower', 'kvbg-tower'],
+  'vandenberg-ops': ['vbg-ops', 'kvbg-ops'],
+  'vandenberg-exchange': ['vbg-exchange'],
+  'vandenberg-fire-station': ['vbg-fire-station', 'vandenberg-fire'],
   'aircraft-ordnance': ['ordnance'],
   'uss-hornet-cvs-12': ['uss-hornet', 'hornet', 'cvs-12'],
   'gemini-iii-gt-3-molly-brown': ['gemini-iii', 'gt3', 'molly-brown'],
@@ -601,7 +630,7 @@ function matchesTokens(item, tokens) {
   if (!tokens.length) return true;
   const place = sites[siteOf(item)]?.slice(0, 2).join(' ') || '';
   const d = getDossier(item);
-  const dText = d ? [d.subtitle, d.lineage?.badge, ...d.specs.map(s => s.label + ' ' + s.value), ...d.views.map(v => v.title)].join(' ') : '';
+  const dText = d ? [d.subtitle, d.lineage?.badge, ...d.specs.map(s => s.label + ' ' + s.value), ...d.views.filter(v => !v.link).map(v => v.title)].join(' ') : '';
   const haystack = [describe(item), types[item.group][0], place, films[item.id]?.caption, ...(item.specs || []), dText]
     .join(' ').toLowerCase().replace(/-/g, '');
   return tokens.every(term => haystack.includes(term.replace(/-/g, '')));
@@ -832,6 +861,10 @@ function buildDossierNav(dossier) {
   const strip = get('filmstrip');
   get('filmstripWrap').hidden = views.length < 2;
   strip.style.setProperty('--views', views.length);
+  // Long sets wrap into compact rows on wide screens, so no picture is out of sight.
+  strip.classList.toggle('many', views.length > 14);
+  strip.style.setProperty('--rows', Math.ceil(views.length / 16));
+  tabsEl.classList.toggle('many', tabs.length > 6);
   strip.style.setProperty('--breaks', categories.length - 1);
   strip.replaceChildren(...views.map((view, index) => {
     const cat = categories.find(c => c.id === view.category);
@@ -951,7 +984,15 @@ function selectDossierView(index, { opening = false } = {}) {
   get('viewPrev').hidden = get('viewNext').hidden = total < 2;
 
   get('viewTitle').textContent = view.title;
-  get('viewCaption').textContent = view.caption || '';
+  const caption = get('viewCaption');
+  caption.textContent = view.caption || '';
+  if (view.link) {
+    const a = document.createElement('a');
+    a.className = 'variant-link';
+    a.href = '#' + view.link.id;
+    a.textContent = 'Open the ' + view.link.title;
+    caption.append(' ', a);
+  }
   get('viewMeta').hidden = false;
   get('notes').scrollTop = 0;
 
@@ -1366,7 +1407,7 @@ function wire() {
       return;
     }
     if (viewer.open && activeDossier) {
-      if (/^[0-5]$/.test(e.key)) {
+      if (/^[0-9]$/.test(e.key)) {
         const tab = get('dossierTabs').children[Number(e.key)];
         if (tab) { e.preventDefault(); selectDossierTab(tab.dataset.category); }
         return;
