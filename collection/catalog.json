@@ -4075,6 +4075,76 @@
     ]
   },
   {
+    "id": "lot-c10-chassis",
+    "title": "Chevrolet C10 Chassis Cab",
+    "detail": "1969 / Short wheelbase",
+    "group": "ground",
+    "year": "1969",
+    "revision": "ffc77503b6f98511",
+    "blurb": "Chevrolet sold this truck with nothing behind the cab, ready for a body of the buyer’s choice. It rides on coil springs front and rear.",
+    "specs": [
+      "115 in wheelbase",
+      "350 cu in V8",
+      "Rear-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-d100-chassis",
+    "title": "Dodge D100 Chassis Cab",
+    "detail": "1967 / Short wheelbase",
+    "group": "ground",
+    "year": "1967",
+    "revision": "51b33f4a936a7503",
+    "blurb": "Under the hood, the Slant Six leans 30 degrees to one side. Behind the cab there is only frame, axle and exhaust.",
+    "specs": [
+      "114 in wheelbase",
+      "225 cu in Slant Six",
+      "Rear-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-m35a2-chassis",
+    "title": "M35A2 Chassis Cab",
+    "detail": "2½-ton 6 × 6 / Multifuel turbo six",
+    "group": "ground",
+    "year": "",
+    "revision": "8471bb4eb2e9ef79",
+    "blurb": "Soldiers called it the Deuce-and-a-Half. Without a bed, you can see how power reaches all three axles.",
+    "specs": [
+      "154 in wheelbase",
+      "478 cu in multifuel six",
+      "Six-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-p30-chassis",
+    "title": "GMC P30 Strip Chassis",
+    "detail": "1983 / Planned Astrovan base",
+    "group": "ground",
+    "year": "1983",
+    "revision": "fe6e3a93e4355262",
+    "blurb": "Motor homes and delivery vans were built on bare chassis like this one. It is the planned base for NASA’s Astrovan, which drove shuttle crews to the pad.",
+    "specs": [
+      "178 in wheelbase",
+      "454 cu in V8",
+      "Dual rear wheels"
+    ]
+  },
+  {
+    "id": "lot-hmmwv-chassis",
+    "title": "HMMWV M998 Chassis Cab",
+    "detail": "4 × 4 / 6.2 L diesel V8",
+    "group": "ground",
+    "year": "",
+    "revision": "b619548d82b1e746",
+    "blurb": "Each wheel of the Humvee moves on its own suspension. Geared hubs lift the axles to leave 16 inches of clearance underneath.",
+    "specs": [
+      "130 in wheelbase",
+      "6.2 L diesel V8",
+      "Four-wheel drive"
+    ]
+  },
+  {
     "id": "edwards-mack-f700",
     "title": "Mack F-700ST",
     "detail": "DAY CAB / SANDBOX TRACTOR",

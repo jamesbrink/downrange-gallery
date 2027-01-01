@@ -30,6 +30,7 @@ const films = {
   'lot-mustang': { file: 'mustang-blue', duration: '0:20', caption: 'Blue hardtop · 1966' }
 };
 const DOSSIERS = window.DOWNRANGE_DOSSIERS || {};
+const RELATED = window.DOWNRANGE_RELATED || {};
 const DOSSIER_CATS = window.DOSSIER_CATEGORIES || [];
 
 const hasFilm = item => Object.hasOwn(films, item.id);
@@ -109,6 +110,11 @@ let site = '';
 // Resolve old links, short dossier slugs, and saved views to the same model.
 const retiredViews = {
   'lot-f100-chassis': ['f100-chassis', 'f100'],
+  'lot-c10-chassis': ['c10-chassis', 'ck-chassis', 'c10'],
+  'lot-d100-chassis': ['d100-chassis', 'd100'],
+  'lot-m35a2-chassis': ['m35a2-chassis', 'm35a2', 'deuce-and-a-half'],
+  'lot-p30-chassis': ['p30-chassis', 'p30'],
+  'lot-hmmwv-chassis': ['hmmwv-chassis', 'hmmwv', 'm998', 'humvee'],
   'gemini-iii-gt-3-molly-brown': ['gemini-iii', 'gt3', 'molly-brown'],
   x29a: ['x-29a', 'grumman-x29a'],
   'b747-100': ['b747-100-cabin'],
@@ -984,7 +990,7 @@ function openPlate(item, opts = {}) {
   }
 
   // Standard single-plate / showcase-film inspection mode
-  renderProvenance(null);
+  renderProvenance(RELATED[item.id] ? { lineage: { links: RELATED[item.id] } } : null);
   get('dossierTabsBar').hidden = true;
   get('filmstripWrap').hidden = true;
   get('compare').hidden = true;

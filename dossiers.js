@@ -299,6 +299,327 @@ window.DOWNRANGE_DOSSIERS = {
     ]
   },
 
+  'lot-c10-chassis': {
+    subtitle: '1969 Short Chassis Cab · Frost White',
+    score: '9.1 / 10',
+    scoreNote: 'Second blind review, 31 December 2026. The first scored 7.3.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'lot-d100-chassis', label: 'Dodge D100 Chassis' },
+        { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '115 in' },
+      { label: 'Powerplant', value: '350 cu in Turbo-Fire V8 · 255 hp gross' },
+      { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
+      { label: 'Suspension', value: 'Coil springs front and rear' },
+      { label: 'Family', value: 'Base for eight planned bodies' },
+      { label: 'Review', value: '9.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Frost White',
+        caption: 'A CHEVROLET name bar splits the grille, and the blue bowtie sits above it on the hood. The chrome bumper was an option.',
+        ...photo('lot-c10-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Bare Frame & Spare Wheel',
+        caption: 'Eight brackets on the rails wait for a body. The spare lies flat under the back of the frame, behind the lamps and plate holder.',
+        ...photo('lot-c10-chassis', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '350 Turbo-Fire V8',
+        caption: 'The optional four-barrel V8 was rated at 255 hp gross. The brake booster sits on the driver’s side, across from the battery.',
+        ...photo('lot-c10-chassis', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Trailing Arms & Coil Springs From Below',
+        caption: 'Two long arms hold the rear axle in place on its coil springs. The driveshaft runs back between them in one piece, beside the muffler.',
+        ...photo('lot-c10-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Bench Seat & Column Shift',
+        caption: 'The three-speed shifter is on the steering column. The AM radio and heater controls sit in the middle of the painted dash.',
+        ...photo('lot-c10-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Speedometer, Fuel & Three Small Gauges',
+        caption: 'Battery, temperature and oil pressure line the bottom of the panel. Plain covers fill the two openings this truck doesn’t use.',
+        ...photo('lot-c10-chassis', 'cluster')
+      }
+    ]
+  },
+  'lot-d100-chassis': {
+    subtitle: '1967 Short Chassis Cab · Turquoise and White',
+    score: '8.7 / 10',
+    scoreNote: 'Second blind review, 31 December 2026. The first scored 7.8.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'dodge-d100-utiline-1967-cape-study', label: 'D100 Utiline Pickup' },
+        { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' },
+        { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '114 in' },
+      { label: 'Powerplant', value: '225 cu in Slant Six' },
+      { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
+      { label: 'Suspension', value: 'Leaf springs · I-beam front axle' },
+      { label: 'Family', value: 'Base for six planned bodies' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Turquoise & White',
+        caption: 'The white grille has four openings, with an amber lamp at each end. DODGE is spelled out along the front of the hood.',
+        ...photo('lot-d100-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Bare Frame Behind the Cab',
+        caption: 'Six brackets on the rails wait for a pickup box or service body. The tailpipe exits on the driver’s side.',
+        ...photo('lot-d100-chassis', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '225 Slant Six',
+        caption: 'The engine leans 30 degrees toward the passenger side. That leaves room for the long intake pipes and air cleaner beside it.',
+        ...photo('lot-d100-chassis', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Driveshaft, Leaf Springs & Exhaust',
+        caption: 'Leaf springs carry the solid rear axle. The driveshaft and the single exhaust run back from the engine side by side.',
+        ...photo('lot-d100-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'White Wheel & Chrome Horn Ring',
+        caption: 'The shift lever is on the steering column, and the heater knobs are in the middle of the dash. The round oil gauge beside them is a fictional extra.',
+        ...photo('lot-d100-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Straight-Line Speedometer',
+        caption: 'The speedometer runs straight across the panel to 100 mph. Fuel and amps are on its left, with temperature and the oil lamp on its right.',
+        ...photo('lot-d100-chassis', 'cluster')
+      }
+    ]
+  },
+  'lot-m35a2-chassis': {
+    subtitle: '“Deuce-and-a-Half” 6×6 Chassis Cab · Olive Drab',
+    score: '9.0 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'm275-tractor-6-6-olive-finish', label: 'M275 Tractor' },
+        { id: 'lot-hmmwv-chassis', label: 'HMMWV M998 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '154 in to the center of the rear pair' },
+      { label: 'Powerplant', value: '478 cu in LDT-465-1C multifuel turbo six' },
+      { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
+      { label: 'Tires', value: 'Ten, 9.00-20' },
+      { label: 'Family', value: 'Base for five planned bodies' },
+      { label: 'Review', value: '9.0 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Olive Drab',
+        caption: 'A steel mesh guard covers the radiator. The exhaust stack and the engine’s air intake stand on the passenger side.',
+        ...photo('lot-m35a2-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Bare Frame & Dual Rear Wheels',
+        caption: 'Eight of the ten tires sit under the back of the frame, in pairs on two driven axles. Ten brackets take a cargo bed, fuel tank or shop van.',
+        ...photo('lot-m35a2-chassis', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: 'LDT-465-1C Multifuel Turbo Six',
+        caption: 'The Army approved this engine for diesel, gasoline or a mix of the two. The side panels are off for this view.',
+        ...photo('lot-m35a2-chassis', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Three Driven Axles From Below',
+        caption: 'Driveshafts run from the transfer case to the front and back. The last axle takes its power through the one ahead of it.',
+        ...photo('lot-m35a2-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'Placards list the shift speeds, the approved fuels and how to cool the turbo before shutdown. The floor lever works the five-speed gearbox.',
+        ...photo('lot-m35a2-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Seven Gauges & the Starter Handle',
+        caption: 'The speedometer stops at 60 mph, with the tachometer beside it. The red handle marked START cranks the engine.',
+        ...photo('lot-m35a2-chassis', 'cluster')
+      }
+    ]
+  },
+  'lot-p30-chassis': {
+    subtitle: '1983 Forward-Control Strip Chassis · Planned Astrovan Base',
+    score: '8.9 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.3.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'clark-cortez-apollo-7-crew-transfer', label: 'Apollo Crew Van' },
+        { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '178 in' },
+      { label: 'Powerplant', value: '454 cu in big-block V8' },
+      { label: 'Drivetrain', value: 'Automatic · dual rear wheels' },
+      { label: 'Fuel tank', value: '40 US gal' },
+      { label: 'Family', value: 'Base for four planned bodies, including the Astrovan' },
+      { label: 'Review', value: '8.9 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter of the Bare Chassis',
+        caption: 'The driver sits beside the engine, just behind the front wheels. The cowl, seat and lamps are a temporary kit for driving the chassis before it gets a body.',
+        ...photo('lot-p30-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Long Frame & Dual Rear Wheels',
+        caption: 'The rails run straight back from the engine, with the fuel tank hung between them at the tail. This frame ends 32 in shorter than GM’s 1983 drawing.',
+        ...photo('lot-p30-chassis', 'rear-quarter')
+      },
+      {
+        id: 'engine-open',
+        category: 'engine',
+        title: '454 Big-Block V8',
+        caption: 'With its cover lifted away, the 454 fills the space beside the driver’s seat. A deep shroud surrounds the fan behind the radiator.',
+        ...photo('lot-p30-chassis', 'engine-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Two-Piece Driveshaft & Fuel Tank',
+        caption: 'A bearing partway along the frame supports the driveshaft where its two halves meet. Both exhaust pipes join ahead of one muffler.',
+        ...photo('lot-p30-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Temporary Driver’s Station',
+        caption: 'A chrome lever on the steering column selects the gears. The ribbed cover on the right lifts off to reach the engine.',
+        ...photo('lot-p30-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Speedometer & Gear Indicator',
+        caption: 'The orange pointer below the dials shows the transmission in Park. The key is on with the engine stopped, so only fuel and volts give a reading.',
+        ...photo('lot-p30-chassis', 'cluster')
+      }
+    ]
+  },
+  'lot-hmmwv-chassis': {
+    subtitle: 'AM General Humvee 4×4 Chassis Cab · Army Green',
+    score: '8.9 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.8.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'lot-m35a2-chassis', label: 'M35A2 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '130 in' },
+      { label: 'Powerplant', value: '6.2 L diesel V8' },
+      { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
+      { label: 'Clearance', value: '16 in under the axles' },
+      { label: 'Family', value: 'Base for four planned bodies' },
+      { label: 'Review', value: '8.9 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Army Green',
+        caption: 'A tubular guard protects the seven-slot grille. The body is 85 in wide and stands just 69 in tall.',
+        ...photo('lot-hmmwv-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Bare Frame & Tow Hook',
+        caption: 'Ten mounts on the frame wait for a cargo, ambulance or shelter body. The two-door hard cab is a fictional fit.',
+        ...photo('lot-hmmwv-chassis', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '6.2 Liter Diesel V8',
+        caption: 'The hood tips forward and takes the brush guard with it. Eight thin steel lines carry fuel from the injection pump to the cylinders.',
+        ...photo('lot-hmmwv-chassis', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Independent Suspension & Geared Hubs',
+        caption: 'Every wheel has its own control arms and coil spring. The finned differentials sit high between them, out of harm’s way.',
+        ...photo('lot-hmmwv-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station & Wide Tunnel',
+        caption: 'The drivetrain tunnel fills the middle of the cab. One lever on top selects the gears, and the shorter one selects high or low range.',
+        ...photo('lot-hmmwv-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Main Gauge Panel',
+        caption: 'Oil pressure, fuel, water temperature and battery surround the 60 mph speedometer. A sixth gauge, for the air filter, is behind the steering wheel.',
+        ...photo('lot-hmmwv-chassis', 'cluster')
+      }
+    ]
+  },
+
   'ford-f-100-flareside-1957-60-tow-pickup-1': {
     subtitle: '1957 Flareside Pickup · Flame Red',
     score: '8.8 / 10',
@@ -750,4 +1071,11 @@ window.DOWNRANGE_DOSSIERS = {
       }
     ]
   }
+};
+
+// Related models for cards that have no dossier of their own.
+window.DOWNRANGE_RELATED = {
+  'dodge-d100-utiline-1967-cape-study': [{ id: 'lot-d100-chassis', label: 'D100 Chassis Cab' }],
+  'm275-tractor-6-6-olive-finish': [{ id: 'lot-m35a2-chassis', label: 'M35A2 Chassis Cab' }],
+  'clark-cortez-apollo-7-crew-transfer': [{ id: 'lot-p30-chassis', label: 'P30 Astrovan Base' }]
 };
