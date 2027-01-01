@@ -199,8 +199,9 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
-        { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Flareside Tow' },
-        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Body' }
+        { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Flareside Pickup' },
+        { id: 'lot-f100-styleside', label: 'Styleside Pickup' },
+        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Service Body' }
       ]
     },
     specs: [
@@ -294,6 +295,213 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Firestone Bias-Ply Tire & Lug Studs',
         caption: 'Macro study (9.9 / 10) showing raised Firestone sidewall lettering, zig-zag tread sipes, brass valve stem, painted steel wheel, and lug hardware.',
         ...plate('lot-f100-chassis', 'firestone-wheel')
+      }
+    ]
+  },
+
+  'ford-f-100-flareside-1957-60-tow-pickup-1': {
+    subtitle: '1957 Flareside Pickup · Flame Red',
+    score: '8.8 / 10',
+    scoreNote: 'Blind review of 31 December 2026. The three bodies scored 8.9 overall.',
+    lineage: {
+      badge: 'fly-family · Flareside',
+      links: [
+        { id: 'lot-f100-chassis', label: 'Chassis Cab' },
+        { id: 'lot-f100-styleside', label: 'Styleside Pickup' },
+        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Service Body' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '110 in (short frame)' },
+      { label: 'Powerplant', value: '223 cu in Mileage Maker I-6' },
+      { label: 'Bed', value: '78 × 49 in oak floor' },
+      { label: 'Payload', value: '1,665 lb (Ford, 1957)' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Flame Red',
+        caption: 'The Flareside shares its cab, frame and running gear with the chassis cab. Only the bed, rear fenders and bumper are its own.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Flared Fenders & Side Steps',
+        caption: 'The rear fenders sit outside the box, which leaves room for a ribbed step between each fender and the cab.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'rear-quarter')
+      },
+      {
+        id: 'oak-bed',
+        category: 'exterior',
+        title: 'Oak Bed With the Tailgate Down',
+        caption: 'Two chains hold the gate level with the oak floor. Bolted metal strips cover the joints between the planks.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'oak-bed')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '223 Six Under the Raised Hood',
+        caption: 'The hood swings up on two sprung hinges. The blue six sits under its round air cleaner, with the battery on the passenger side.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Frame, Axles & Spare From Below',
+        caption: 'The spare rides flat behind the rear axle. The muffler runs along the frame, and the oak planks show from underneath.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'underside')
+      },
+      {
+        id: 'cab',
+        category: 'cockpit',
+        title: 'Cab From the Passenger Side',
+        caption: 'The dashboard is painted to match the body. The gauges sit in front of the driver, and the glovebox faces the passenger.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'cab')
+      },
+      {
+        id: 'tailgate-hitch',
+        category: 'macro',
+        title: 'FORD Tailgate, Step Bumper & Hitch',
+        caption: 'The FORD letters are pressed into the gate. Ford listed neither the step bumper nor the ball hitch for 1957, so both are fictional fittings.',
+        ...photo('ford-f-100-flareside-1957-60-tow-pickup-1', 'tailgate-hitch')
+      }
+    ]
+  },
+  'lot-f100-styleside': {
+    subtitle: '1957 Styleside Pickup · Springmist Green',
+    score: '9.1 / 10',
+    scoreNote: 'Blind review of 31 December 2026. The three bodies scored 8.9 overall.',
+    lineage: {
+      badge: 'fly-family · Styleside',
+      links: [
+        { id: 'lot-f100-chassis', label: 'Chassis Cab' },
+        { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Flareside Pickup' },
+        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Service Body' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '110 in (short frame)' },
+      { label: 'Powerplant', value: '223 cu in Mileage Maker I-6' },
+      { label: 'Box', value: '76.4 × 73.2 in steel floor' },
+      { label: 'Depth', value: '19.1 in floor to rim' },
+      { label: 'Review', value: '9.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Springmist Green',
+        caption: 'The crease along the cab carries on down the side of the box. Springmist Green was a 1957 Ford color. Its exact shade here is estimated.',
+        ...photo('lot-f100-styleside', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Flush Sides & Chrome Bumper',
+        caption: 'The box sides run flush with the cab, with the wheels inside them. The chrome bumper dips in the middle below the plate bracket.',
+        ...photo('lot-f100-styleside', 'rear-quarter')
+      },
+      {
+        id: 'box-open',
+        category: 'exterior',
+        title: 'Steel Box With the Tailgate Down',
+        caption: 'Pressed ribs run the length of the steel floor between the two wheel housings. Chains hold the gate level.',
+        ...photo('lot-f100-styleside', 'box-open')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '223 Six From the Passenger Side',
+        caption: 'The battery sits beside the blue valve cover. The wiper motor and the two fluid reservoirs are on the firewall.',
+        ...photo('lot-f100-styleside', 'hood-open')
+      },
+      {
+        id: 'cab',
+        category: 'cockpit',
+        title: 'Driver’s View',
+        caption: 'A 100 mph speedometer sits between the fuel and temperature gauges. The red GEN and OIL warning lamps are below them.',
+        ...photo('lot-f100-styleside', 'cab')
+      },
+      {
+        id: 'tailgate-ford',
+        category: 'macro',
+        title: 'Embossed FORD Tailgate',
+        caption: 'The tall FORD letters are pressed into the gate itself. Ford fitted only the left tail lamp as standard. This truck has both.',
+        ...photo('lot-f100-styleside', 'tailgate-ford')
+      }
+    ]
+  },
+  'ford-f-100-utility-1957-60-enclosed-body': {
+    subtitle: '1957 Utility Service Body · Colonial White',
+    score: '8.7 / 10',
+    scoreNote: 'Blind review of 31 December 2026. The three bodies scored 8.9 overall.',
+    lineage: {
+      badge: 'fly-family · Service Body',
+      links: [
+        { id: 'lot-f100-chassis', label: 'Chassis Cab' },
+        { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Flareside Pickup' },
+        { id: 'lot-f100-styleside', label: 'Styleside Pickup' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '110 in (short frame)' },
+      { label: 'Powerplant', value: '223 cu in Mileage Maker I-6' },
+      { label: 'Storage', value: 'Six tool compartments' },
+      { label: 'Body', value: 'Sizes estimated from period trucks' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Colonial White',
+        caption: 'A Ford drawing from 1957 shows this body’s layout without dimensions. Its sizes come from similar bodies on 1953–57 trucks.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Service Body & Step Bumper',
+        caption: 'Two rows of compartments flank an open deck with its own tailgate. The rack, beacon, step bumper and hitch are fictional fittings.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'rear-quarter')
+      },
+      {
+        id: 'compartments-open',
+        category: 'exterior',
+        title: 'Tool Compartments Open',
+        caption: 'Each side has a tall front locker, a long drop-down door and a low locker behind the wheel. All six doors open by hand in the game.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'compartments-open')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '223 Six Under the Raised Hood',
+        caption: 'The service truck keeps the same 223 cu in six as its siblings. The radiator and hood latch sit at the front.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'hood-open')
+      },
+      {
+        id: 'cab',
+        category: 'cockpit',
+        title: 'Cab From the Driver’s Side',
+        caption: 'The bench seat runs the full width of the cab. The heater hangs under the dashboard on the passenger side.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'cab')
+      },
+      {
+        id: 'tool-bins',
+        category: 'macro',
+        title: 'Shelves & Divided Bins',
+        caption: 'The long compartment has two shelves split by sheet-metal dividers. The locker in front of the wheel has open shelves.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'tool-bins')
+      },
+      {
+        id: 'rack-beacon',
+        category: 'macro',
+        title: 'Ladder Rack & Amber Beacon',
+        caption: 'Pins hold the rack in sockets on top of the compartments. The beacon’s cable runs down the front post.',
+        ...photo('ford-f-100-utility-1957-60-enclosed-body', 'rack-beacon')
       }
     ]
   },

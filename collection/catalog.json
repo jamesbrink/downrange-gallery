@@ -1588,31 +1588,45 @@
     ]
   },
   {
-    "id": "ford-f-100-utility-1957-60-enclosed-body",
-    "title": "Ford F-100 Utility",
-    "detail": "1957–60 / ENCLOSED BODY",
+    "id": "ford-f-100-flareside-1957-60-tow-pickup-1",
+    "title": "Ford F-100 Flareside",
+    "detail": "1957 / Oak bed pickup",
     "group": "ground",
-    "year": "",
-    "revision": "cb9ca90851e83a2e",
-    "blurb": "An enclosed service body takes the place of the open pickup bed. The extra bodywork costs two seconds to 60 mph in the simulation.",
+    "year": "1957",
+    "revision": "6701681b1a4ab2c6",
+    "blurb": "The rear fenders sit outside the box, leaving a step between each fender and the cab. The step bumper and ball hitch are fictional fittings.",
     "specs": [
-      "223 cu in six",
-      "18 US gal tank",
-      "Simulated 0–60 mph in 14.3 s"
+      "110 in wheelbase",
+      "223 cu in inline six",
+      "78 in oak floor"
     ]
   },
   {
-    "id": "ford-f-100-flareside-1957-60-tow-pickup-1",
-    "title": "Ford F-100 Flareside",
-    "detail": "1957–60 / TOW PICKUP 1",
+    "id": "lot-f100-styleside",
+    "title": "Ford F-100 Styleside",
+    "detail": "1957 / Flush-side pickup",
     "group": "ground",
-    "year": "",
-    "revision": "f2763aca403ec137",
-    "blurb": "The Flareside’s rear fenders sit outside the box, leaving a step between each fender and the cab.",
+    "year": "1957",
+    "revision": "1cfed5be14dfaec6",
+    "blurb": "The box sides run flush with the cab, and the wheels sit inside them. Tall FORD letters are pressed into the tailgate.",
     "specs": [
-      "1957–60 body",
-      "223 cu in six",
-      "Simulated 0–30 mph in 3.3 s"
+      "110 in wheelbase",
+      "223 cu in inline six",
+      "19.1 in box depth"
+    ]
+  },
+  {
+    "id": "ford-f-100-utility-1957-60-enclosed-body",
+    "title": "Ford F-100 Service Body",
+    "detail": "1957 / Six tool compartments",
+    "group": "ground",
+    "year": "1957",
+    "revision": "8154245c67b93272",
+    "blurb": "Tool compartments with working doors line both sides of an open deck. The ladder rack, amber beacon, step bumper and hitch are fictional fittings.",
+    "specs": [
+      "110 in wheelbase",
+      "223 cu in inline six",
+      "Six tool compartments"
     ]
   },
   {

@@ -144,7 +144,11 @@ const retiredViews = {
     'lot-country-sedan-front', 'lot-country-sedan-tail', 'lot-country-sedan-dash',
     'lot-country-sedan-engine', 'lot-country-sedan-underbody', 'lot-country-sedan-cargo'
   ],
-  'ford-f-100-flareside-1957-60-tow-pickup-1': ['ford-f-100-flareside-1957-60-tow-pickup-2'],
+  'ford-f-100-flareside-1957-60-tow-pickup-1': [
+    'ford-f-100-flareside-1957-60-tow-pickup-2', 'lot-f100-flareside', 'f100-flareside'
+  ],
+  'lot-f100-styleside': ['f100-styleside'],
+  'ford-f-100-utility-1957-60-enclosed-body': ['lot-f100-service', 'f100-service', 'f100-utility'],
   'ford-fairlane-1956-town-sedan': ['ford-sedan-1956-green-finish'],
   'lot-crown-vic': ['lot-crown-vic-trim', 'lot-crown-vic-engine', 'lot-crown-vic-underbody'],
   'm275-tractor-6-6-olive-finish': ['m275-tractor-6-6-nasa-transfer'],
@@ -703,9 +707,11 @@ function renderProvenance(dossier) {
   const scoreBadge = get('scoreBadge');
   const lineageBadge = get('lineageBadge');
   const lineageLinks = get('lineageLinks');
+  // Phones hide the toolbar strip and show the same links under the caption.
+  const familyLinks = get('familyLinks');
 
   if (!dossier) {
-    bar.hidden = true;
+    bar.hidden = familyLinks.hidden = true;
     return;
   }
   bar.hidden = false;
@@ -726,14 +732,16 @@ function renderProvenance(dossier) {
   }
 
   const validLinks = (dossier.lineage?.links || []).filter(l => catalog.some(c => c.id === l.id));
-  lineageLinks.replaceChildren(...validLinks.map(l => {
-    const a = document.createElement('a');
-    a.className = 'lineage-link';
-    a.href = '#' + l.id;
-    a.textContent = '→ ' + l.label;
-    return a;
-  }));
-  lineageLinks.hidden = !validLinks.length;
+  for (const box of [lineageLinks, familyLinks]) {
+    box.replaceChildren(...validLinks.map(l => {
+      const a = document.createElement('a');
+      a.className = 'lineage-link';
+      a.href = '#' + l.id;
+      a.textContent = '→ ' + l.label;
+      return a;
+    }));
+    box.hidden = !validLinks.length;
+  }
 }
 
 // Tabs and thumbnails are built once per vehicle. Stepping through views only

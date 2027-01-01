@@ -433,6 +433,11 @@ body:has(dialog[open]){overflow:hidden}
   transition:border-color .16s,color .16s,background .16s;
 }
 .lineage-link:hover{border-color:var(--amber);color:var(--amber);background:#122536}
+.family-links{display:none}
+@media(max-width:760px),(max-height:500px){
+  .family-links:not([hidden]){display:flex;margin-bottom:12px}
+  .family-links .lineage-link{min-height:34px;padding:0 12px}
+}
 
 /* Deep-Dive Category Tablist */
 .dossier-tabs-bar{
