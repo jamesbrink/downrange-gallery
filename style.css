@@ -307,8 +307,11 @@ article:not(.site-card){container-type:inline-size}
   font-size:10px;
   letter-spacing:.07em;
   line-height:1.1;
+  white-space:nowrap;
 }
-.dossier-pill svg{width:12px;height:12px;color:var(--amber);stroke-width:2}
+.dossier-pill svg{width:12px;height:12px;flex-shrink:0;color:var(--amber);stroke-width:2}
+/* Narrow cards keep the count and drop the label, so the pill never wraps. */
+@container (max-width:260px){.pill-lead{display:none}}
 .star{
   position:absolute;
   right:6px;
@@ -334,10 +337,13 @@ article:not(.site-card){container-type:inline-size}
 .card p{color:var(--steel)}
 .caption p{color:var(--dim)}
 
-/* Showcase posters retain the full film frame at every card width. */
+/* Showcase cards share one widescreen frame. 16:9 films crop to it here only. */
 .film-cover img{cursor:pointer}
 #grid.showcases{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* An odd count leads with one full-width film instead of leaving a gap. */
+#grid.showcases article:first-child:nth-last-child(odd):not(:only-child){grid-column:1/-1}
 .showcases .picture{aspect-ratio:1920/804;background:var(--navy)}
+.showcases .picture img{object-fit:cover}
 .showcases .picture svg{
   position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
   width:54px;height:54px;padding:14px;border:1px solid #fff9;border-radius:50%;
@@ -854,12 +860,12 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   article{border-radius:8px}
   article:hover{transform:none}
   .card-badge{font-size:9px}
-  .dossier-pill{font-size:8.5px;padding:2px 6px;gap:4px}
+  .dossier-pill{font-size:9.5px;padding:3px 7px;gap:4px}
   .dossier-pill svg{width:10px;height:10px}
   .star{right:2px;width:34px;height:34px}
   @supports (width:1cqi){.star{top:calc(100cqi / 1.55 + 2px)}}
   .star svg{width:15px;height:15px}
-  .card-body{padding:9px 35px 11px 10px;gap:3px}
+  .card-body{padding:9px 37px 11px 10px;gap:3px}
   .card h3{font-size:17px;line-height:1.12}
   .card p{font-size:10px;line-height:1.35}
 
@@ -868,6 +874,8 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   #viewer:not([open]){display:none}
   .toolbar{padding:max(10px,env(safe-area-inset-top)) 12px 8px;gap:8px}
   .provenance-bar{display:none}
+  /* Dossiers carry more buttons, and name the category below the stage. */
+  .has-dossier #position span{display:none}
   .dossier-tabs-bar{padding:0 10px}
   .dossier-tab{min-height:40px;padding:0 10px;font-size:12.5px}
   .view-counter{display:none}

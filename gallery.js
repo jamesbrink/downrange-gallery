@@ -14,6 +14,7 @@ const types = {
 // Showcase films are alternate views of existing models. Keep the generated
 // catalog and saved model IDs independent of the available films.
 const films = {
+  'lot-f100-chassis': { file: 'f100-meadow-green', duration: '0:24', caption: 'Meadow Green · 1957', uhd: true },
   f4j: { file: 'f4j-open-canopies', duration: '0:24', caption: 'Open canopies' },
   'lot-mustang': { file: 'mustang-blue', duration: '0:20', caption: 'Blue hardtop · 1966' }
 };
@@ -22,6 +23,11 @@ const DOSSIER_CATS = window.DOSSIER_CATEGORIES || [];
 
 const hasFilm = item => Object.hasOwn(films, item.id);
 const belongs = (item, key) => key === 'showcases' ? hasFilm(item) : key === 'all' || item.group === key;
+// Phones stream the 1080p encode. Larger high-density screens get the 4K master.
+const filmPath = film => {
+  const wide = matchMedia('(min-width: 1000px)').matches && innerWidth * devicePixelRatio > 1920;
+  return 'films/' + film.file + (film.uhd && wide && !navigator.connection?.saveData ? '-4k' : '') + '.mp4';
+};
 const poster = item => 'films/' + films[item.id].file + '.webp';
 const coverPath = item => group === 'showcases' ? poster(item) : imagePath(item, true);
 const filmCount = n => n + (n === 1 ? ' film' : ' films');
@@ -400,15 +406,21 @@ function card(item, showGroupBadge) {
     if (dViews) {
       const pill = document.createElement('span');
       pill.className = 'dossier-pill mono';
-      pill.append(svgIcon('#layers'), document.createTextNode('Deep Dive · ' + dViews + ' views'));
+      const lead = document.createElement('span');
+      lead.className = 'pill-lead';
+      lead.textContent = 'Deep Dive · ';
+      pill.append(svgIcon('#layers'), lead, viewCount(dViews));
       metaRow.append(pill);
     }
     body.append(metaRow);
   }
   const h = document.createElement('h3');
   const info = document.createElement('p');
-  h.textContent = item.title;
-  info.textContent = film ? film.caption : site && label(item) === sites[site][0] ? (item.specs?.[0] || label(item)) : label(item);
+  const caption = film ? film.caption : site && label(item) === sites[site][0] ? (item.specs?.[0] || label(item)) : label(item);
+  // Keep numbers such as 747-100 and 82-0003 whole, and never start a line with a dot.
+  const whole = text => text.replace(/-(?=\d)/g, '-\u2060').replaceAll(' · ', '\u00a0· ');
+  h.textContent = whole(item.title);
+  info.textContent = whole(caption);
   body.append(h, info);
   link.append(pic, body);
   const star = button('', '#bookmark', () => toggle(item));
@@ -813,7 +825,7 @@ function selectDossierView(index, updateUrl = true) {
   if (isFilm) {
     const video = get('film');
     video.poster = poster(current);
-    video.src = 'films/' + view.film.file + '.mp4';
+    video.src = filmPath(view.film);
     video.hidden = false;
   } else if (isCompare) {
     const dayImg = get('compareDay');
@@ -883,7 +895,9 @@ function openPlate(item, opts = {}) {
   current = item;
 
   const scopeLabel = group === 'showcases' && hasFilm(item) ? 'Showcases' : types[item.group][0];
-  get('position').textContent = scopeLabel + ' · ' + fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length);
+  const scope = document.createElement('span');
+  scope.textContent = scopeLabel + ' · ';
+  get('position').replaceChildren(scope, fmt(sequence.indexOf(item) + 1) + ' / ' + fmt(sequence.length));
   get('viewerGroup').textContent = dossier ? 'Deep-Dive Dossier · ' + types[item.group][0] : (sites[siteOf(item)]?.[0] || types[item.group][0]);
   get('model').textContent = item.title;
   get('toast').textContent = '';
@@ -951,7 +965,7 @@ function openPlate(item, opts = {}) {
   if (film) {
     const video = get('film');
     video.poster = poster(item);
-    video.src = 'films/' + film.file + '.mp4';
+    video.src = filmPath(film);
     video.hidden = false;
   }
   get('details').textContent = film ? film.caption + ' · ' + film.duration : label(item);
