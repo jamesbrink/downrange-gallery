@@ -60,7 +60,9 @@ function getDossier(item) {
       thumb: f.thumb || poster(item)
     });
   }
-  const categories = DOSSIER_CATS.filter(cat => views.some(v => v.category === cat.id));
+  // Ships and ordnance name their own sections.
+  const categories = DOSSIER_CATS.filter(cat => views.some(v => v.category === cat.id))
+    .map(cat => ({ ...cat, ...base.tabs?.[cat.id] }));
   return { ...base, views, categories };
 }
 
@@ -77,9 +79,9 @@ const spotlightPicks = {
   spacecraft: ['gemini-iii-gt-3-molly-brown', 'voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'sts-135', 'sts-1'],
   crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-voskhod-berkut', 'crew-shuttle-s1030a', 'crew-security-forces', 'crew-pad-firefighter'],
   ground: ['lot-f100-chassis', 'lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'ksc-crawler'],
-  carrier: ['ksc-tug', 'pegasus-barge', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841'],
+  carrier: ['uss-hornet-cvs-12', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'ksc-tug', 'pegasus-barge'],
   facilities: ['baikonur-site1', 'baikonur-mik-interior', 'patrick', 'edwards-06', 'lc-5-mercury-launch-pad', 'mercury-control'],
-  misc: ['lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
+  misc: ['aircraft-ordnance', 'lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
 };
 
 // Published facility records carry a stable site key. Keep existing bookmarks
@@ -115,6 +117,10 @@ const retiredViews = {
   'lot-m35a2-chassis': ['m35a2-chassis', 'm35a2', 'deuce-and-a-half'],
   'lot-p30-chassis': ['p30-chassis', 'p30'],
   'lot-hmmwv-chassis': ['hmmwv-chassis', 'hmmwv', 'm998', 'humvee'],
+  'lot-f550-chassis': ['f550-chassis', 'f550', 'superduty-chassis', 'superduty', 'lot-superduty-chassis'],
+  'lot-malibu-sedan': ['malibu', 'chevelle', 'gm-abody-sedan', 'lot-gm-abody-sedan'],
+  'aircraft-ordnance': ['ordnance'],
+  'uss-hornet-cvs-12': ['uss-hornet', 'hornet', 'cvs-12'],
   'gemini-iii-gt-3-molly-brown': ['gemini-iii', 'gt3', 'molly-brown'],
   x29a: ['x-29a', 'grumman-x29a'],
   'b747-100': ['b747-100-cabin'],
@@ -142,8 +148,8 @@ const retiredViews = {
   x15a2: ['x15a2-skids'],
   x37b: ['x37b-gear'],
   yr13: ['yr13-cockpit'],
-  'uss-lake-champlain-cvs-39-starboard-bow': ['uss-lake-champlain-cvs-39-port-quarter'],
-  'uss-randolph-cvs-15-starboard-bow': ['uss-randolph-cvs-15-port-quarter'],
+  'uss-lake-champlain-cvs-39-starboard-bow': ['uss-lake-champlain-cvs-39-port-quarter', 'uss-lake-champlain', 'cvs-39'],
+  'uss-randolph-cvs-15-starboard-bow': ['uss-randolph-cvs-15-port-quarter', 'uss-randolph', 'cvs-15'],
   'ksc-slf': ['ksc-slf-1990'],
   'chevrolet-biscayne-1959-blue-finish': ['chevrolet-biscayne-1959-white-finish'],
   'ford-country-sedan-1957-station-wagon': [

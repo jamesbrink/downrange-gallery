@@ -1394,10 +1394,10 @@
   {
     "id": "uss-lake-champlain-cvs-39-starboard-bow",
     "title": "USS Lake Champlain",
-    "detail": "CVS-39 / STARBOARD BOW",
+    "detail": "CVS-39 / FREEDOM 7 RECOVERY",
     "group": "carrier",
-    "year": "",
-    "revision": "753f67ab99430c5c",
+    "year": "1961",
+    "revision": "37f95cba5ab1c7ba",
     "blurb": "A Marine helicopter brought Alan Shepard and Freedom 7 back to Lake Champlain. The island stands to starboard of a straight flight deck.",
     "specs": [
       "Essex class",
@@ -1408,10 +1408,10 @@
   {
     "id": "uss-randolph-cvs-15-starboard-bow",
     "title": "USS Randolph",
-    "detail": "CVS-15 / STARBOARD BOW",
+    "detail": "CVS-15 / LIBERTY BELL 7 RECOVERY",
     "group": "carrier",
-    "year": "",
-    "revision": "fa435de472fee1b2",
+    "year": "1961",
+    "revision": "9efc675a65bcb640",
     "blurb": "Randolph received Gus Grissom after the hatch blew on Liberty Bell 7. The recovery helicopter had to release the flooded capsule into the Atlantic.",
     "specs": [
       "Essex class",
@@ -1425,7 +1425,7 @@
     "detail": "CVS-12 / APOLLO 11 RECOVERY",
     "group": "carrier",
     "year": "1969",
-    "revision": "9bdcc41c818580ad",
+    "revision": "19a8f9fd27507d00",
     "blurb": "Hornet recovered Apollo 11 in the Pacific. The open lattice crane beside the island lifted Columbia aboard after the crew left the capsule.",
     "specs": [
       "24 July 1969",
@@ -1753,6 +1753,20 @@
       "Single axle",
       "Two retaining straps",
       "Estimated mass 340 kg"
+    ]
+  },
+  {
+    "id": "aircraft-ordnance",
+    "title": "Aircraft Ordnance",
+    "detail": "Missiles, bombs, pods and racks",
+    "group": "misc",
+    "year": "",
+    "revision": "ca279bed57ae271b",
+    "blurb": "These twelve weapons and racks share one mounting system, so the game’s aircraft can carry them in different mixes. They are for sandbox flights only.",
+    "specs": [
+      "Four missiles",
+      "Three bombs",
+      "Three pods and two racks"
     ]
   },
   {
@@ -4142,6 +4156,34 @@
       "130 in wheelbase",
       "6.2 L diesel V8",
       "Four-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-f550-chassis",
+    "title": "Ford F-550 Chassis Cab",
+    "detail": "2019 / Super Duty 4 × 4",
+    "group": "ground",
+    "year": "2019",
+    "revision": "c620e0c005a36e6a",
+    "blurb": "Ford sells the F-550 as a bare chassis, and other companies add the ambulance, crane or fire truck. A Power Stroke diesel drives both axles.",
+    "specs": [
+      "169.3 in wheelbase",
+      "6.7 L turbo-diesel V8",
+      "Four-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-malibu-sedan",
+    "title": "Chevrolet Chevelle Malibu",
+    "detail": "1969 / Four-door sedan",
+    "group": "ground",
+    "year": "1969",
+    "revision": "6e87070d0856949b",
+    "blurb": "The Malibu was one of the dressier Chevelles. This four-door sedan wears Butternut Yellow and carries a 307 V8 under its hood.",
+    "specs": [
+      "116 in wheelbase",
+      "307 cu in V8",
+      "Rear-wheel drive"
     ]
   },
   {

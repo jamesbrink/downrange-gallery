@@ -201,7 +201,8 @@ window.DOWNRANGE_DOSSIERS = {
       links: [
         { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Flareside Pickup' },
         { id: 'lot-f100-styleside', label: 'Styleside Pickup' },
-        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Service Body' }
+        { id: 'ford-f-100-utility-1957-60-enclosed-body', label: 'Utility Service Body' },
+        { id: 'lot-f550-chassis', label: 'F-550 Chassis' }
       ]
     },
     specs: [
@@ -307,7 +308,8 @@ window.DOWNRANGE_DOSSIERS = {
       badge: 'fly-family · Base Chassis',
       links: [
         { id: 'lot-d100-chassis', label: 'Dodge D100 Chassis' },
-        { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' }
+        { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' },
+        { id: 'lot-malibu-sedan', label: 'Chevelle Malibu' }
       ]
     },
     specs: [
@@ -616,6 +618,138 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Main Gauge Panel',
         caption: 'Oil pressure, fuel, water temperature and battery surround the 60 mph speedometer. A sixth gauge, for the air filter, is behind the steering wheel.',
         ...photo('lot-hmmwv-chassis', 'cluster')
+      }
+    ]
+  },
+
+  'lot-f550-chassis': {
+    subtitle: '2019 Super Duty XL 4×4 Chassis Cab · Oxford White',
+    score: '8.6 / 10',
+    scoreNote: 'Third blind review, 1 January 2027. The first scored 5.6.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' },
+        { id: 'lot-p30-chassis', label: 'GMC P30 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '169.3 in' },
+      { label: 'Powerplant', value: '6.7 L Power Stroke turbo-diesel V8' },
+      { label: 'Drivetrain', value: '6-speed automatic · 4×4' },
+      { label: 'Fuel tank', value: '40 US gal, behind the rear axle' },
+      { label: 'Tires', value: 'Six, 225/70R19.5' },
+      { label: 'Family', value: 'Base for four planned bodies' },
+      { label: 'Review', value: '8.6 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Oxford White',
+        caption: 'SUPER DUTY is pressed into the front edge of the hood. Five amber marker lamps line the roof, and tow mirrors stand well clear of the doors.',
+        ...photo('lot-f550-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Bare Frame & Dual Rear Wheels',
+        caption: 'Twelve mounting points on the rails wait for a body. The fuel tank hangs behind the rear axle, beside the twin-outlet tailpipe.',
+        ...photo('lot-f550-chassis', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '6.7 Liter Power Stroke Diesel',
+        caption: 'Two batteries, one on each side, crank the big diesel. The thick pipes carry air through the turbocharger and its cooler.',
+        ...photo('lot-f550-chassis', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Two Driven Axles From Below',
+        caption: 'The transfer case splits power between the front and rear axles. The rear driveshaft runs in two pieces, with a bearing where they meet.',
+        ...photo('lot-f550-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station & Tow/Haul Lever',
+        caption: 'The button on the end of the shift lever selects tow/haul mode. The 4×4 knob sits low on the center stack.',
+        ...photo('lot-f550-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Six Gauges & Information Screen',
+        caption: 'Oil pressure, engine temperature, fuel and transmission temperature run across the top. The tachometer turns red at 4,000 rpm.',
+        ...photo('lot-f550-chassis', 'cluster')
+      }
+    ]
+  },
+
+  'lot-malibu-sedan': {
+    subtitle: '1969 Four-Door Sedan · Butternut Yellow',
+    score: '8.9 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 6.3.',
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' },
+        { id: 'lot-p30-chassis', label: 'GMC P30 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '116 in' },
+      { label: 'Length', value: '200.9 in' },
+      { label: 'Powerplant', value: '307 cu in Turbo-Fire V8 · 200 hp gross' },
+      { label: 'Drivetrain', value: '3-speed automatic · rear-wheel drive' },
+      { label: 'Suspension', value: 'Coil springs front and rear' },
+      { label: 'Family', value: 'Base for four planned variants' },
+      { label: 'Review', value: '8.9 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Butternut Yellow',
+        caption: 'The grille and bumper meet in a shallow V. Small 307 badges on the front fenders give the engine size in cubic inches.',
+        ...photo('lot-malibu-sedan', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Tail Lamps & Curved Flanks',
+        caption: 'The beltline dips at the doors and rises again over the rear wheels. A Malibu badge sits just ahead of the tail lamps on each side.',
+        ...photo('lot-malibu-sedan', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '307 Turbo-Fire V8',
+        caption: 'Chevrolet rated the two-barrel V8 at 200 hp gross. Coil springs beside the firewall help hold the hood open.',
+        ...photo('lot-malibu-sedan', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Perimeter Frame & Single Exhaust',
+        caption: 'The frame runs around the edge of the floor. Both banks of the V8 share one muffler, and the fuel tank sits under the trunk.',
+        ...photo('lot-malibu-sedan', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Bench Seat & Wood-Rimmed Wheel',
+        caption: 'The gear lever is on the steering column, which leaves the front bench clear. An AM radio and the heater controls share the middle of the dash.',
+        ...photo('lot-malibu-sedan', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'cockpit',
+        title: 'Gauges, Speedometer & Clock',
+        caption: 'Fuel, temperature and charging gauges sit left of the 120 mph speedometer. The strip on the column shows the gear, here Park.',
+        ...photo('lot-malibu-sedan', 'cluster')
       }
     ]
   },
@@ -1070,6 +1204,286 @@ window.DOWNRANGE_DOSSIERS = {
         ...plate('nb52b', 'flight-deck')
       }
     ]
+  },
+
+  'uss-hornet-cvs-12': {
+    subtitle: 'CVS-12 · Apollo 11 Recovery · July 1969',
+    score: '8.1 / 10',
+    scoreNote: 'First blind review of the Essex class family, 1 January 2027.',
+    tabs: {
+      engine: { label: 'Flight Deck', short: 'Deck', icon: 'collection/objects.svg#fly' },
+      cockpit: { label: 'Bridge & Hangar', short: 'Inside', icon: 'collection/objects.svg#wings' }
+    },
+    lineage: {
+      badge: 'fly-family · Essex Class',
+      links: [
+        { id: 'uss-randolph-cvs-15-starboard-bow', label: 'USS Randolph' },
+        { id: 'uss-lake-champlain-cvs-39-starboard-bow', label: 'USS Lake Champlain' },
+        { id: 'sh3d', label: 'Helicopter 66' }
+      ]
+    },
+    specs: [
+      { label: 'Mission', value: 'Apollo 11 · 24 July 1969' },
+      { label: 'Length', value: '893 ft overall' },
+      { label: 'Beam', value: '101 ft at the waterline' },
+      { label: 'Mast', value: '190 ft above the water' },
+      { label: 'Deck', value: 'Angled, with an enclosed bow' },
+      { label: 'Inside', value: 'Walkable hangar, bridge and Pri-Fly' },
+      { label: 'Review', value: '8.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'port-bow',
+        category: 'exterior',
+        title: 'Port Bow & Angled Deck',
+        caption: 'The landing area slants to port, so a jet that missed the wires could fly off again without hitting aircraft parked on the bow. At sea, the red part of the hull is under water.',
+        ...photo('uss-hornet-cvs-12', 'port-bow')
+      },
+      {
+        id: 'starboard-quarter',
+        category: 'exterior',
+        title: 'Starboard Quarter & Recovery Crane',
+        caption: 'The lattice crane behind the island lifted Columbia aboard. Next to it, a deck-edge elevator carries aircraft to and from the hangar.',
+        ...photo('uss-hornet-cvs-12', 'starboard-quarter')
+      },
+      {
+        id: 'island',
+        category: 'exterior',
+        title: 'Island, Radars & Pri-Fly',
+        caption: 'The green-windowed booth beside the 12 is Primary Flight Control, where the air boss ran the deck. Photographs show the pale dome on deck, but its purpose is uncertain.',
+        ...photo('uss-hornet-cvs-12', 'island')
+      },
+      {
+        id: 'catapults',
+        category: 'engine',
+        title: 'Catapults & Blast Deflectors',
+        caption: 'Two hydraulic catapults launched aircraft over the bow. The raised blast deflectors are a sandbox addition. We found no record of them on Hornet.',
+        ...photo('uss-hornet-cvs-12', 'catapults')
+      },
+      {
+        id: 'bridge',
+        category: 'cockpit',
+        title: 'Navigation Bridge',
+        caption: 'The ship’s wheel, brass compass stand and engine telegraph face the windows. You can take the helm in the game.',
+        ...photo('uss-hornet-cvs-12', 'bridge')
+      },
+      {
+        id: 'hangar',
+        category: 'cockpit',
+        title: 'Hangar & Quarantine Trailer',
+        caption: 'Armstrong, Aldrin and Collins went straight from the helicopter into a converted trailer like this one. Its exact spot in the hangar is an estimate.',
+        ...photo('uss-hornet-cvs-12', 'hangar')
+      }
+    ]
+  },
+
+  'uss-randolph-cvs-15-starboard-bow': {
+    subtitle: 'CVS-15 · Liberty Bell 7 Recovery · July 1961',
+    score: '8.1 / 10',
+    scoreNote: 'First blind review of the Essex class family, 1 January 2027.',
+    tabs: {
+      engine: { label: 'Flight Deck', short: 'Deck', icon: 'collection/objects.svg#fly' },
+      cockpit: { label: 'Bridge & Hangar', short: 'Inside', icon: 'collection/objects.svg#wings' }
+    },
+    lineage: {
+      badge: 'fly-family · Essex Class',
+      links: [
+        { id: 'uss-hornet-cvs-12', label: 'USS Hornet' },
+        { id: 'uss-lake-champlain-cvs-39-starboard-bow', label: 'USS Lake Champlain' },
+        { id: 'liberty-bell-7-mercury-mr-4', label: 'Liberty Bell 7' }
+      ]
+    },
+    specs: [
+      { label: 'Mission', value: 'Mercury-Redstone 4 · 21 July 1961' },
+      { label: 'Length', value: '893 ft, assumed from Hornet' },
+      { label: 'Deck', value: 'Angled, with an enclosed bow' },
+      { label: 'Arresting wires', value: 'Four' },
+      { label: 'Inside', value: 'Walkable hangar, bridge and Pri-Fly' },
+      { label: 'Review', value: '8.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'port-bow',
+        category: 'exterior',
+        title: 'Port Bow & Enclosed Bow',
+        caption: 'A refit in 1955 and 1956 closed in the bow up to the flight deck, which kept heavy seas out. The same work added the angled landing deck.',
+        ...photo('uss-randolph-cvs-15-starboard-bow', 'port-bow')
+      },
+      {
+        id: 'island',
+        category: 'exterior',
+        title: 'Island & Black Stack Cap',
+        caption: 'The black band around the top of the stack is part of her 1961 paint. We have no close photographs of this island, so its fittings follow her sister ships.',
+        ...photo('uss-randolph-cvs-15-starboard-bow', 'island')
+      },
+      {
+        id: 'angled-deck',
+        category: 'engine',
+        title: 'Angled Landing Deck',
+        caption: 'Aircraft landed between the white lines, which point to port of the bow. Dark tire marks show where they touched down.',
+        ...photo('uss-randolph-cvs-15-starboard-bow', 'angled-deck')
+      },
+      {
+        id: 'arresting-wires',
+        category: 'engine',
+        title: 'Four Arresting Wires',
+        caption: 'A hook under the aircraft’s tail catches one of these wires. The lighted lens on the left guides pilots down, though Randolph may still have used a mirror in 1961.',
+        ...photo('uss-randolph-cvs-15-starboard-bow', 'arresting-wires')
+      },
+      {
+        id: 'pri-fly',
+        category: 'cockpit',
+        title: 'Primary Flight Control',
+        caption: 'The air boss watched launches and landings from this booth high on the island. The raised chair looks straight down on the flight deck.',
+        ...photo('uss-randolph-cvs-15-starboard-bow', 'pri-fly')
+      },
+      {
+        id: 'hangar',
+        category: 'cockpit',
+        title: 'Hangar Deck',
+        caption: 'The hangar runs 654 ft along the ship, under the flight deck. Two fire curtains can divide it into three bays.',
+        ...photo('uss-randolph-cvs-15-starboard-bow', 'hangar')
+      }
+    ]
+  },
+
+  'uss-lake-champlain-cvs-39-starboard-bow': {
+    subtitle: 'CVS-39 · Freedom 7 Recovery · May 1961',
+    score: '8.1 / 10',
+    scoreNote: 'First blind review of the Essex class family, 1 January 2027.',
+    tabs: {
+      engine: { label: 'Flight Deck', short: 'Deck', icon: 'collection/objects.svg#fly' },
+      cockpit: { label: 'Bridge & Hangar', short: 'Inside', icon: 'collection/objects.svg#wings' }
+    },
+    lineage: {
+      badge: 'fly-family · Essex Class',
+      links: [
+        { id: 'uss-hornet-cvs-12', label: 'USS Hornet' },
+        { id: 'uss-randolph-cvs-15-starboard-bow', label: 'USS Randolph' },
+        { id: 'freedom-7-mercury-mr-3', label: 'Freedom 7' }
+      ]
+    },
+    specs: [
+      { label: 'Mission', value: 'Mercury-Redstone 3 · 5 May 1961' },
+      { label: 'Length', value: '888 ft, as launched' },
+      { label: 'Deck', value: 'Straight, 108 ft wide, with an open bow' },
+      { label: 'Arresting wires', value: 'Eight' },
+      { label: 'Inside', value: 'Walkable hangar, bridge and Pri-Fly' },
+      { label: 'Review', value: '8.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'port-bow',
+        category: 'exterior',
+        title: 'Port Bow & Straight Deck',
+        caption: 'Lake Champlain kept her straight flight deck while many of her sisters were rebuilt with angled ones. One of her three elevators sits on the port edge of the deck.',
+        ...photo('uss-lake-champlain-cvs-39-starboard-bow', 'port-bow')
+      },
+      {
+        id: 'open-bow',
+        category: 'exterior',
+        title: 'Open Bow Under the Flight Deck',
+        caption: 'Steel posts hold the front of the flight deck above an open forecastle. Later refits closed in this space on Hornet and Randolph.',
+        ...photo('uss-lake-champlain-cvs-39-starboard-bow', 'open-bow')
+      },
+      {
+        id: 'island',
+        category: 'exterior',
+        title: 'Island & Window Bands',
+        caption: 'Two bands of windows wrap around the front of the island. The flag bridge is behind the lower one, and the ship is steered from behind the upper one.',
+        ...photo('uss-lake-champlain-cvs-39-starboard-bow', 'island')
+      },
+      {
+        id: 'straight-deck',
+        category: 'engine',
+        title: 'Straight Flight Deck',
+        caption: 'Aircraft landed over the stern, on the same strip they used for takeoff. Eight wires cross the landing area, just behind the after elevator.',
+        ...photo('uss-lake-champlain-cvs-39-starboard-bow', 'straight-deck')
+      },
+      {
+        id: 'ready-room',
+        category: 'cockpit',
+        title: 'Ready Room',
+        caption: 'Pilots got their briefings in rooms like this one. The real ones were below the flight deck, and we moved this one into the island so you can walk through it.',
+        ...photo('uss-lake-champlain-cvs-39-starboard-bow', 'ready-room')
+      },
+      {
+        id: 'hangar',
+        category: 'cockpit',
+        title: 'Hangar Deck & Side Openings',
+        caption: 'Three elevators linked the hangar to the flight deck. The wide opening on the right leads to the one on the port side.',
+        ...photo('uss-lake-champlain-cvs-39-starboard-bow', 'hangar')
+      }
+    ]
+  },
+
+  'aircraft-ordnance': {
+    subtitle: 'Twelve Shared Weapons & Racks · Sandbox',
+    score: '8.8 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    tabs: {
+      engine: { label: 'Fins, Gun & Racks', short: 'Mechanical', icon: 'collection/objects.svg#gear' }
+    },
+    lineage: {
+      badge: 'Shared aircraft stores',
+      links: [
+        { id: 'f4j', label: 'F-4J Phantom II' },
+        { id: 'f14a', label: 'F-14A Tomcat' },
+        { id: 'a6a', label: 'A-6A Intruder' }
+      ]
+    },
+    specs: [
+      { label: 'Missiles', value: 'AIM-9L · AIM-7E · AIM-54A · AGM-65B' },
+      { label: 'Bombs', value: 'Mk 82 · Mk 82 Snakeye · Mk 84' },
+      { label: 'Pods', value: 'LAU-10 · LAU-68 · SUU-23/A' },
+      { label: 'Racks', value: 'TER-9/A · MER-10/N' },
+      { label: 'Use', value: 'Sandbox aircraft only' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'air-to-air',
+        category: 'exterior',
+        title: 'Sidewinder, Sparrow & Phoenix',
+        caption: 'From front to back, these are the heat-seeking AIM-9L, the radar-guided AIM-7E and the 13 ft AIM-54A. In Navy service, only the Tomcat carried the Phoenix.',
+        ...photo('aircraft-ordnance', 'air-to-air')
+      },
+      {
+        id: 'bombs',
+        category: 'exterior',
+        title: 'Mk 82 & Mk 84 Bombs',
+        caption: 'The Mk 82 is a 500 lb bomb, and the Mk 84 at the back is a 2,000 lb one. The nearest Mk 82 has Snakeye fins, folded shut.',
+        ...photo('aircraft-ordnance', 'bombs')
+      },
+      {
+        id: 'maverick-rockets',
+        category: 'exterior',
+        title: 'Maverick & Rocket Pods',
+        caption: 'The Maverick finds its target with a TV camera behind the glass nose. The white LAU-10 holds four 5 in rockets, and the LAU-68 holds seven smaller ones.',
+        ...photo('aircraft-ordnance', 'maverick-rockets')
+      },
+      {
+        id: 'snakeye',
+        category: 'engine',
+        title: 'Snakeye Fins, Folded & Open',
+        caption: 'Four metal fins swing open after release and slow the bomb down. That gives a low-flying aircraft time to get clear of the blast.',
+        ...photo('aircraft-ordnance', 'snakeye')
+      },
+      {
+        id: 'gun-pod',
+        category: 'engine',
+        title: 'SUU-23/A Gun Pod',
+        caption: 'Six 20 mm barrels spin inside the nose of the pod. In the game they fire 6,000 rounds a minute.',
+        ...photo('aircraft-ordnance', 'gun-pod')
+      },
+      {
+        id: 'racks',
+        category: 'engine',
+        title: 'Loaded Three- and Six-Bomb Racks',
+        caption: 'The short TER-9/A holds three bombs, and the longer MER-10/N holds six. Here they carry plain Mk 82s and Snakeyes.',
+        ...photo('aircraft-ordnance', 'racks')
+      }
+    ]
   }
 };
 
@@ -1077,5 +1491,9 @@ window.DOWNRANGE_DOSSIERS = {
 window.DOWNRANGE_RELATED = {
   'dodge-d100-utiline-1967-cape-study': [{ id: 'lot-d100-chassis', label: 'D100 Chassis Cab' }],
   'm275-tractor-6-6-olive-finish': [{ id: 'lot-m35a2-chassis', label: 'M35A2 Chassis Cab' }],
-  'clark-cortez-apollo-7-crew-transfer': [{ id: 'lot-p30-chassis', label: 'P30 Astrovan Base' }]
+  'clark-cortez-apollo-7-crew-transfer': [{ id: 'lot-p30-chassis', label: 'P30 Astrovan Base' }],
+  'sh3d': [{ id: 'uss-hornet-cvs-12', label: 'USS Hornet' }],
+  'f4j': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }],
+  'f14a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }],
+  'a6a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }]
 };
