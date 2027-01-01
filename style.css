@@ -66,6 +66,7 @@ header button:hover,.hero button:hover,dialog button:hover{color:var(--amber)}
 .tall .art{height:82%;top:16%}
 .tall img{mask-image:linear-gradient(90deg,transparent,#000 5% 95%,transparent),linear-gradient(transparent,#000 8% 92%,transparent);mask-composite:intersect}
 .wide .art{height:min(32vw,76%);top:55%;transform:translate(-50%,-50%);left:56%}
+.lineup.wide .art{left:62%}
 
 .pin{display:flex;position:absolute;white-space:nowrap;min-height:40px;text-shadow:0 1px 3px #0008;font-size:13px;gap:0}
 .pin::after{content:"";position:absolute;top:50%;height:1px;width:clamp(40px,3.6vw,64px);background:#fffb}
@@ -86,6 +87,7 @@ header button:hover,.hero button:hover,dialog button:hover{color:var(--amber)}
 .eyebrow .sep{opacity:.65}
 h1{font-size:clamp(50px,4.9vw,84px);letter-spacing:-.04em;line-height:.98;margin:10px 0 12px;text-shadow:0 2px 18px #08121d66}
 .long h1{font-size:clamp(38px,3.8vw,64px);text-wrap:balance}
+.lineup.long h1{max-width:8em}
 .copy p{font:clamp(11px,.85vw,14px)/1.4 Mono,monospace;letter-spacing:.06em;color:#f3f6f9eb}
 .primary{font-size:15px;border-radius:999px;padding:11px 20px;gap:10px;margin-top:22px;border:1px solid #fff9;background:#08121d4d;backdrop-filter:blur(6px)}
 .primary.is-dossier{border-color:#ffc269b8;background:#0d1b29b8}
@@ -209,6 +211,11 @@ h1{font-size:clamp(50px,4.9vw,84px);letter-spacing:-.04em;line-height:.98;margin
   .site-grid h2{font-size:24px}
 }
 @media(max-width:359px){.site-grid{grid-template-columns:1fr}}
+
+/* Section headings on the crew shelf */
+#grid>h2{grid-column:1/-1;font-size:26px;margin-top:18px}
+#grid>h2:first-child{margin-top:0}
+@media(max-width:650px){#grid>h2{font-size:22px;margin-top:12px}}
 
 /* Catalog Header & Search */
 .catalog-body{padding-top:22px}
@@ -840,6 +847,7 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .art{height:auto;width:74%;top:54%;left:54%;transform:translate(-50%,-50%)}
   .tall .art{top:55%;width:auto;height:76%}
   .wide .art{width:68%;left:55%;top:56%}
+  .lineup.wide .art{width:58%;left:65%}
   #dots button{width:62px}
   #dots{gap:7px}
   .copy{top:21%}
@@ -873,6 +881,7 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .stage::after{background:linear-gradient(#061827a8 0%,transparent 22%,transparent 52%,#071826e6 100%)}
   .canvas{top:56px;bottom:62px}
   .art,.wide .art{height:auto;max-height:100%;top:50%;left:50%;width:98%;transform:translate(-50%,-50%)}
+  .lineup.wide .art{top:44%;left:43%;width:86%}
   .tall .art{height:94%;width:auto;top:50%;left:50%;transform:translate(-50%,-50%)}
   .pin{display:none}
 
@@ -930,7 +939,7 @@ output:not(:empty){position:absolute;left:50%;transform:translateX(-50%);bottom:
   .toolbar{padding:max(10px,env(safe-area-inset-top)) 12px 8px;gap:8px}
   .provenance-bar{display:none}
   /* Dossiers carry more buttons, and name the category below the stage. */
-  .has-dossier #position span{display:none}
+  #position span{display:none}
   .dossier-tabs-bar{padding:0 10px}
   .dossier-tab{min-height:40px;padding:0 10px;font-size:12.5px}
   .tab-long{display:none}

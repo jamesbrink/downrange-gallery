@@ -5,7 +5,7 @@ const types = {
   showcases: ['Showcases', 'play'],
   aircraft: ['Aircraft', 'fly'],
   spacecraft: ['Spacecraft', 'rocket'],
-  crew: ['Crew', 'crew'],
+  crew: ['Crew & Flight Gear', 'crew'],
   ground: ['Ground vehicles', 'drive'],
   carrier: ['Ships', 'wings'],
   facilities: ['Facilities', 'tools'],
@@ -77,12 +77,30 @@ const spotlightPicks = {
   all: ['gemini-iii-gt-3-molly-brown', 'lot-f100-chassis', 'x29a', 'sts-1', 'sca905', 'nb52b'],
   aircraft: ['x29a', 'nb52b', 'uh1n', 'kc135q', 'sca905', 'x15a2'],
   spacecraft: ['gemini-iii-gt-3-molly-brown', 'voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'sts-135', 'sts-1'],
-  crew: ['crew-mercury-astronaut', 'crew-apollo-eva', 'crew-voskhod-berkut', 'crew-shuttle-s1030a', 'crew-security-forces', 'crew-pad-firefighter'],
-  ground: ['lot-f100-chassis', 'lot-crown-vic', 'lot-gaz69', 'lot-laz695b', 'edwards-crash-truck', 'ksc-crawler'],
+  crew: ['crew-study245-suits', 'crew-study245-duty', 'crew-study245-flight', 'crew-study245-wardrobe', 'crew-apollo-eva', 'crew-voskhod-berkut'],
+  ground: ['lot-p30-astrovan', 'lot-c10-followme', 'lot-f550-rescue', 'lot-hmmwv-ambulance', 'lot-f100-chassis', 'ksc-crawler'],
   carrier: ['uss-hornet-cvs-12', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'ksc-tug', 'pegasus-barge'],
   facilities: ['baikonur-site1', 'baikonur-mik-interior', 'patrick', 'edwards-06', 'lc-5-mercury-launch-pad', 'mercury-control'],
   misc: ['aircraft-ordnance', 'lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
 };
+
+// The crew shelf is filed by job. Each section opens with its group portrait.
+const crewSections = [
+  ['Space suits', 'crew-study245-suits', /^crew-(mercury|gemini|apollo|cosmonaut|voskhod|shuttle)-/],
+  ['Base operations', 'crew-study245-duty', /^crew-(security|flight-controller|control|pad|utility|water)/],
+  ['Flight crew', 'crew-study245-flight', /^crew-(jet|helicopter|airlift|naval)-/],
+  ['Hair & civilian clothes', 'crew-study245-wardrobe', /^crew-civilian/]
+];
+function crewSection(item) {
+  const index = crewSections.findIndex(([, lead, members]) => item.id === lead || members.test(item.id));
+  return index < 0 ? 1 : index;
+}
+const byCrewSection = (a, b) => crewSection(a) - crewSection(b) || hasDossier(b) - hasDossier(a);
+function relatedLinks(item) {
+  if (RELATED[item.id]) return RELATED[item.id];
+  const lead = item.group === 'crew' && catalog.find(row => row.id === crewSections[crewSection(item)][1]);
+  return lead ? [{ id: lead.id, label: lead.title }] : null;
+}
 
 // Published facility records carry a stable site key. Keep existing bookmarks
 // usable while older versions of the catalog are still in browser caches.
@@ -118,6 +136,19 @@ const retiredViews = {
   'lot-p30-chassis': ['p30-chassis', 'p30'],
   'lot-hmmwv-chassis': ['hmmwv-chassis', 'hmmwv', 'm998', 'humvee'],
   'lot-f550-chassis': ['f550-chassis', 'f550', 'superduty-chassis', 'superduty', 'lot-superduty-chassis'],
+  'lot-p30-astrovan': ['p30-astrovan', 'astrovan', 'nasa-astrovan'],
+  'lot-c10-fleetside': ['c10-fleetside', 'ck-fleetside', 'fleetside'],
+  'lot-c10-followme': ['c10-followme', 'ck-followme', 'followme', 'follow-me'],
+  'lot-m35a2-cargo': ['m35a2-cargo', 'm35-cargo'],
+  'lot-m49a2c-fueler': ['m49a2c', 'm49-fueler', 'm49'],
+  'lot-hmmwv-patrol': ['hmmwv-patrol', 'm998-patrol'],
+  'lot-hmmwv-ambulance': ['hmmwv-ambulance', 'm997', 'maxi-ambulance'],
+  'lot-f550-utility': ['f550-utility', 'superduty-utility'],
+  'lot-f550-rescue': ['f550-rescue', 'superduty-rescue', 'squad1', 'squad-1'],
+  'crew-study245-suits': ['space-suits', 'astronauts'],
+  'crew-study245-duty': ['base-operations', 'security-forces'],
+  'crew-study245-flight': ['flight-crew', 'pilots'],
+  'crew-study245-wardrobe': ['wardrobe', 'hairstyles'],
   'lot-malibu-sedan': ['malibu', 'chevelle', 'gm-abody-sedan', 'lot-gm-abody-sedan'],
   'aircraft-ordnance': ['ordnance'],
   'uss-hornet-cvs-12': ['uss-hornet', 'hornet', 'cvs-12'],
@@ -183,8 +214,7 @@ for (const [id, views] of Object.entries(retiredViews)) {
 }
 const canonical = id => aliases.get(id) || id;
 
-const portrait = item => item.group === 'crew' ||
-  (item.group === 'spacecraft' && !item.landscape);
+const portrait = item => ['crew', 'spacecraft'].includes(item.group) && !item.landscape;
 const viewer = get('viewer');
 let catalog = [], featured = [], visible = [], featuredKey = '';
 let group = 'all', savedOnly = false, slide = 0, current = null, sequence = [];
@@ -324,6 +354,8 @@ function feature(index) {
   canvas.classList.toggle('film-cover', !!film);
   canvas.classList.toggle('tall', portrait(item));
   document.querySelector('.copy').classList.toggle('long', item.title.length > 14);
+  // Group portraits fill the frame from edge to edge, so the title needs its own space.
+  for (const el of [canvas, document.querySelector('.copy')]) el.classList.toggle('lineup', item.group === 'crew' && !portrait(item));
   canvas.classList.toggle('wide', item.id !== 'sts-1' && !portrait(item));
   const img = get('heroImage');
   img.onload = () => {
@@ -585,6 +617,7 @@ function filter({ animate = false } = {}) {
   const grouped = !site && !savedOnly && !query && ['all', 'facilities'].includes(group);
   const keys = grouped ? Object.keys(sites).filter(key => siteViews(key).length) : [];
   visible = baseForGroup.filter(item => !(grouped && siteOf(item)) && matchesTokens(item, tokens));
+  if (group === 'crew') visible.sort(byCrewSection);
   get('allSites').hidden = !site;
   get('siteNote').hidden = site !== 'vandenberg';
   get('allSites').href = siteLink('');
@@ -613,7 +646,14 @@ function filter({ animate = false } = {}) {
   const grid = get('grid');
   grid.classList.toggle('showcases', group === 'showcases');
   grid.classList.toggle('misc', group === 'misc');
-  grid.replaceChildren(...visible.map(item => card(item, showGroupBadge)));
+  const headed = group === 'crew' && !savedOnly && !query;
+  grid.replaceChildren(...visible.flatMap((item, i) => {
+    const section = headed && crewSection(item);
+    if (!headed || (i && crewSection(visible[i - 1]) === section)) return card(item, showGroupBadge);
+    const heading = document.createElement('h2');
+    heading.textContent = crewSections[section][0];
+    return [heading, card(item, showGroupBadge)];
+  }));
   if (keys.length) grid.append(siteGrid(keys));
   if (animate) {
     grid.classList.remove('grid-refresh');
@@ -996,7 +1036,8 @@ function openPlate(item, opts = {}) {
   }
 
   // Standard single-plate / showcase-film inspection mode
-  renderProvenance(RELATED[item.id] ? { lineage: { links: RELATED[item.id] } } : null);
+  const related = relatedLinks(item);
+  renderProvenance(related && { lineage: { links: related } });
   get('dossierTabsBar').hidden = true;
   get('filmstripWrap').hidden = true;
   get('compare').hidden = true;

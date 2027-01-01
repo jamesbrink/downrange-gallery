@@ -888,6 +888,66 @@
     ]
   },
   {
+    "id": "crew-study245-suits",
+    "title": "Astronauts & Space Suits",
+    "detail": "Five suits / Mercury to shuttle",
+    "group": "crew",
+    "year": "",
+    "revision": "dd5a9b04eb727e6f",
+    "blurb": "Five pressure suits cover the first two decades of human spaceflight. Each one is fitted to a female and a male astronaut.",
+    "specs": [
+      "Mercury, Gemini and Apollo",
+      "Vostok SK-1",
+      "Shuttle S1030A"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "crew-study245-duty",
+    "title": "Security Forces & Base Operations",
+    "detail": "Six jobs / Gate to launch pad",
+    "group": "crew",
+    "year": "",
+    "revision": "04be3c8eb49e0aba",
+    "blurb": "Launches and test flights depend on people who stay on the ground. These six uniforms cover security, mission control, the pad and the fire crew.",
+    "specs": [
+      "Security Forces and controllers",
+      "Pad technicians and firefighters",
+      "Utility and water drivers"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "crew-study245-flight",
+    "title": "Flight Crew & Pilots",
+    "detail": "Four outfits / Jets to airlift",
+    "group": "crew",
+    "year": "",
+    "revision": "eddf346484ef2e41",
+    "blurb": "These four outfits come from very different flying jobs, from early Air Force jets to the giant C-5M. Each fits a female and a male crew member.",
+    "specs": [
+      "Jet and Tomcat pilots",
+      "Navy helicopter crew",
+      "C-5M airlift crew"
+    ],
+    "landscape": true
+  },
+  {
+    "id": "crew-study245-wardrobe",
+    "title": "Hairstyles & Civilian Wardrobe",
+    "detail": "Six hairstyles / Any color",
+    "group": "crew",
+    "year": "",
+    "revision": "76cecc6080c9e27c",
+    "blurb": "A town full of people needs more than uniforms. Hair, tops, trousers, skirts and shoes can be mixed freely and dyed any color.",
+    "specs": [
+      "Six hairstyles",
+      "Tops, slacks, jeans and skirts",
+      "Female and male builds"
+    ],
+    "landscape": true
+  },
+  {
     "id": "crew-mercury-astronaut",
     "title": "Freedom 7 Suit",
     "detail": "MERCURY / MR-3 / MARK IV",
@@ -4103,6 +4163,34 @@
     ]
   },
   {
+    "id": "lot-c10-fleetside",
+    "title": "Chevrolet C10 Fleetside",
+    "detail": "1969 / Short-bed pickup",
+    "group": "ground",
+    "year": "1969",
+    "revision": "21d89384e013599b",
+    "blurb": "The flat sides of a Fleetside run straight back from the cab, with the wheel wells inside the bed. This one is Omaha Orange over varnished oak planks.",
+    "specs": [
+      "115 in wheelbase",
+      "350 cu in V8",
+      "78¼ in bed"
+    ]
+  },
+  {
+    "id": "lot-c10-followme",
+    "title": "Chevrolet C10 Follow Me",
+    "detail": "1969 / Airfield escort",
+    "group": "ground",
+    "year": "1969",
+    "revision": "5047ef6548b8d365",
+    "blurb": "A follow-me truck leads aircraft along unfamiliar taxiways to a parking spot. This one is our own conversion of the C10, with a lighted sign over the bed.",
+    "specs": [
+      "115 in wheelbase",
+      "350 cu in V8",
+      "Lighted sign and beacon"
+    ]
+  },
+  {
     "id": "lot-d100-chassis",
     "title": "Dodge D100 Chassis Cab",
     "detail": "1967 / Short wheelbase",
@@ -4131,17 +4219,59 @@
     ]
   },
   {
+    "id": "lot-m35a2-cargo",
+    "title": "M35A2 Cargo Truck",
+    "detail": "2½-ton 6 × 6 / Canvas and troop seats",
+    "group": "ground",
+    "year": "",
+    "revision": "9881da7e20cb4fee",
+    "blurb": "Soldiers called it the deuce-and-a-half. Wooden benches along the bed fold down for troops and fold up for cargo.",
+    "specs": [
+      "2½-ton 6 × 6",
+      "Multifuel turbo six",
+      "12 ft cargo bed"
+    ]
+  },
+  {
+    "id": "lot-m49a2c-fueler",
+    "title": "M49A2C Fuel Truck",
+    "detail": "2½-ton 6 × 6 / 1,200 gal tanker",
+    "group": "ground",
+    "year": "",
+    "revision": "06978836980e34af",
+    "blurb": "This deuce-and-a-half carries 1,200 gallons of fuel in two compartments. A cabinet at the back holds the pump, hoses and meters.",
+    "specs": [
+      "1,200 US gal",
+      "Multifuel turbo six",
+      "Twin hose reels"
+    ]
+  },
+  {
     "id": "lot-p30-chassis",
     "title": "GMC P30 Strip Chassis",
-    "detail": "1983 / Planned Astrovan base",
+    "detail": "1983 / Astrovan base",
     "group": "ground",
     "year": "1983",
     "revision": "fe6e3a93e4355262",
-    "blurb": "Motor homes and delivery vans were built on bare chassis like this one. It is the planned base for NASA’s Astrovan, which drove shuttle crews to the pad.",
+    "blurb": "Motor homes and delivery vans were built on bare chassis like this one. It is also the base for NASA’s Astrovan, which drove shuttle crews to the pad.",
     "specs": [
       "178 in wheelbase",
       "454 cu in V8",
       "Dual rear wheels"
+    ]
+  },
+  {
+    "id": "lot-p30-astrovan",
+    "title": "NASA Astrovan",
+    "detail": "1983 / Airstream crew coach",
+    "group": "ground",
+    "year": "1983",
+    "revision": "8caa961babdb4b9f",
+    "blurb": "This Airstream coach drove shuttle crews from their quarters to the launch pad. It is built on our P30 chassis, with the big V8 under a cover between the front seats.",
+    "specs": [
+      "178 in wheelbase",
+      "454 cu in V8",
+      "Seven crew seats"
     ]
   },
   {
@@ -4159,6 +4289,34 @@
     ]
   },
   {
+    "id": "lot-hmmwv-patrol",
+    "title": "HMMWV M998 Security Patrol",
+    "detail": "4 × 4 / Four-door patrol",
+    "group": "ground",
+    "year": "",
+    "revision": "f5c85a69d85b1250",
+    "blurb": "Air base guards need a truck that can leave the road and follow a fence line. This unarmed four-door Humvee, with its light bar and tall aerial, is our own version.",
+    "specs": [
+      "130 in wheelbase",
+      "6.2 L diesel V8",
+      "Four doors"
+    ]
+  },
+  {
+    "id": "lot-hmmwv-ambulance",
+    "title": "HMMWV M997 Ambulance",
+    "detail": "4 × 4 / Four-litter ambulance",
+    "group": "ground",
+    "year": "",
+    "revision": "8cca5a708bf0af09",
+    "blurb": "The M997 carries four patients lying down, two on each side. Its tall body gives a medic room to work between them.",
+    "specs": [
+      "Four litters",
+      "6.2 L diesel V8",
+      "102 in tall"
+    ]
+  },
+  {
     "id": "lot-f550-chassis",
     "title": "Ford F-550 Chassis Cab",
     "detail": "2019 / Super Duty 4 × 4",
@@ -4170,6 +4328,34 @@
       "169.3 in wheelbase",
       "6.7 L turbo-diesel V8",
       "Four-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-f550-utility",
+    "title": "Ford F-550 Crane Truck",
+    "detail": "2019 / NASA flight-line service",
+    "group": "ground",
+    "year": "2019",
+    "revision": "26ccb25b7b194fe9",
+    "blurb": "This rolling workshop goes to the broken equipment instead of waiting for a tow. It carries a small crane, eight lockers and a bench vise.",
+    "specs": [
+      "169.3 in wheelbase",
+      "6.7 L turbo-diesel V8",
+      "Crane and eight lockers"
+    ]
+  },
+  {
+    "id": "lot-f550-rescue",
+    "title": "Ford F-550 Fire Rescue Squad 1",
+    "detail": "2019 / Edwards quick attack",
+    "group": "ground",
+    "year": "2019",
+    "revision": "a38fa0a8cba9f0a6",
+    "blurb": "A small fire truck can get to an emergency ahead of the heavy crash trucks. Squad 1 brings 300 gallons of water, firefighting foam and rescue tools.",
+    "specs": [
+      "300 US gal of water",
+      "6.7 L turbo-diesel V8",
+      "Bumper water cannon"
     ]
   },
   {

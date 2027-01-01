@@ -307,6 +307,8 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
+        { id: 'lot-c10-fleetside', label: 'C10 Fleetside' },
+        { id: 'lot-c10-followme', label: 'C10 Follow Me' },
         { id: 'lot-d100-chassis', label: 'Dodge D100 Chassis' },
         { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' },
         { id: 'lot-malibu-sedan', label: 'Chevelle Malibu' }
@@ -317,7 +319,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '350 cu in Turbo-Fire V8 · 255 hp gross' },
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Suspension', value: 'Coil springs front and rear' },
-      { label: 'Family', value: 'Base for eight planned bodies' },
+      { label: 'Family', value: 'Two bodies built, six planned' },
       { label: 'Review', value: '9.1 / 10 blind score' }
     ],
     views: [
@@ -437,6 +439,8 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
+        { id: 'lot-m35a2-cargo', label: 'M35A2 Cargo Truck' },
+        { id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' },
         { id: 'm275-tractor-6-6-olive-finish', label: 'M275 Tractor' },
         { id: 'lot-hmmwv-chassis', label: 'HMMWV M998 Chassis' }
       ]
@@ -446,7 +450,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '478 cu in LDT-465-1C multifuel turbo six' },
       { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
       { label: 'Tires', value: 'Ten, 9.00-20' },
-      { label: 'Family', value: 'Base for five planned bodies' },
+      { label: 'Family', value: 'Two bodies built, three planned' },
       { label: 'Review', value: '9.0 / 10 blind score' }
     ],
     views: [
@@ -495,12 +499,13 @@ window.DOWNRANGE_DOSSIERS = {
     ]
   },
   'lot-p30-chassis': {
-    subtitle: '1983 Forward-Control Strip Chassis · Planned Astrovan Base',
+    subtitle: '1983 Forward-Control Strip Chassis · Astrovan Base',
     score: '8.9 / 10',
     scoreNote: 'Second blind review, 1 January 2027. The first scored 7.3.',
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
+        { id: 'lot-p30-astrovan', label: 'NASA Astrovan' },
         { id: 'clark-cortez-apollo-7-crew-transfer', label: 'Apollo Crew Van' },
         { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' }
       ]
@@ -510,7 +515,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '454 cu in big-block V8' },
       { label: 'Drivetrain', value: 'Automatic · dual rear wheels' },
       { label: 'Fuel tank', value: '40 US gal' },
-      { label: 'Family', value: 'Base for four planned bodies, including the Astrovan' },
+      { label: 'Family', value: 'Astrovan built, three bodies planned' },
       { label: 'Review', value: '8.9 / 10 blind score' }
     ],
     views: [
@@ -565,6 +570,8 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
+        { id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' },
+        { id: 'lot-hmmwv-ambulance', label: 'HMMWV Ambulance' },
         { id: 'lot-m35a2-chassis', label: 'M35A2 Chassis' }
       ]
     },
@@ -573,7 +580,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '6.2 L diesel V8' },
       { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
       { label: 'Clearance', value: '16 in under the axles' },
-      { label: 'Family', value: 'Base for four planned bodies' },
+      { label: 'Family', value: 'Two bodies built, two planned' },
       { label: 'Review', value: '8.9 / 10 blind score' }
     ],
     views: [
@@ -629,6 +636,8 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
+        { id: 'lot-f550-utility', label: 'F-550 Crane Truck' },
+        { id: 'lot-f550-rescue', label: 'F-550 Squad 1' },
         { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' },
         { id: 'lot-p30-chassis', label: 'GMC P30 Chassis' }
       ]
@@ -639,7 +648,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Drivetrain', value: '6-speed automatic · 4×4' },
       { label: 'Fuel tank', value: '40 US gal, behind the rear axle' },
       { label: 'Tires', value: 'Six, 225/70R19.5' },
-      { label: 'Family', value: 'Base for four planned bodies' },
+      { label: 'Family', value: 'Two bodies built, two planned' },
       { label: 'Review', value: '8.6 / 10 blind score' }
     ],
     views: [
@@ -750,6 +759,579 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Gauges, Speedometer & Clock',
         caption: 'Fuel, temperature and charging gauges sit left of the 120 mph speedometer. The strip on the column shows the gear, here Park.',
         ...photo('lot-malibu-sedan', 'cluster')
+      }
+    ]
+  },
+
+  'lot-p30-astrovan': {
+    subtitle: '1983 Airstream Crew Coach · Kennedy Space Center',
+    score: '8.8 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.1.',
+    lineage: {
+      badge: 'fly-family · P30 Bodies',
+      links: [
+        { id: 'lot-p30-chassis', label: 'GMC P30 Chassis' },
+        { id: 'clark-cortez-apollo-7-crew-transfer', label: 'Apollo Crew Van' },
+        { id: 'crew-study245-suits', label: 'Space Suits' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '178 in' },
+      { label: 'Powerplant', value: '454 cu in big-block V8' },
+      { label: 'Drivetrain', value: 'Automatic · dual rear wheels' },
+      { label: 'Seats', value: 'Seven crew, one attendant, one driver' },
+      { label: 'Livery', value: 'Late-shuttle markings, invented blue stripe' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Airstream Grille',
+        caption: 'A blue stripe runs the length of the brushed aluminum body. That color is our own. The real coach wore red, white and blue.',
+        ...photo('lot-p30-astrovan', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Corner & Roof Ladder',
+        caption: 'A ladder curves over the back corner to the roof, where two air conditioners sit between the hatches. The license plate reads NASA 1.',
+        ...photo('lot-p30-astrovan', 'rear-quarter')
+      },
+      {
+        id: 'entry',
+        category: 'exterior',
+        title: 'Crew Door & Folding Steps',
+        caption: 'Steps fold down below the curbside door when it opens. The doorway is low, so you have to duck to get in.',
+        ...photo('lot-p30-astrovan', 'entry')
+      },
+      {
+        id: 'engine-open',
+        category: 'engine',
+        title: '454 V8 Between the Front Seats',
+        caption: 'With the padded cover lifted away, the engine is right beside the driver. The black disc on top is the air cleaner.',
+        ...photo('lot-p30-astrovan', 'engine-open')
+      },
+      {
+        id: 'cabin',
+        category: 'cockpit',
+        title: 'Seven-Seat Crew Cabin',
+        caption: 'Seven belted seats face each other across the aisle, with lockers overhead. The view runs forward to the windshield.',
+        ...photo('lot-p30-astrovan', 'cabin')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The gauges and column shifter come from the P30 chassis. The long blue cover beside the driver hides the engine.',
+        ...photo('lot-p30-astrovan', 'driver-station')
+      }
+    ]
+  },
+
+  'lot-c10-fleetside': {
+    subtitle: '1969 Short-Bed Pickup · Omaha Orange',
+    score: '8.9 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    lineage: {
+      badge: 'fly-family · C10 Bodies',
+      links: [
+        { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' },
+        { id: 'lot-c10-followme', label: 'C10 Follow Me' },
+        { id: 'lot-f100-styleside', label: 'Ford F-100 Styleside' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '115 in' },
+      { label: 'Powerplant', value: '350 cu in Turbo-Fire V8 · 255 hp gross' },
+      { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
+      { label: 'Bed', value: '78¼ in, oak planks and bright strips' },
+      { label: 'Paint', value: 'Omaha Orange, Chevrolet code 516' },
+      { label: 'Review', value: '8.9 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Omaha Orange',
+        caption: 'Chevrolet sold this orange in 1969 under code 516. Our exact shade is an estimate.',
+        ...photo('lot-c10-fleetside', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Flat Sides & Chrome Bumper',
+        caption: 'One bright strip runs from the front fender to the tailgate. The Florida plate number is made up.',
+        ...photo('lot-c10-fleetside', 'rear-quarter')
+      },
+      {
+        id: 'bed-open',
+        category: 'exterior',
+        title: 'Oak Bed With the Gate Down',
+        caption: 'Bright metal strips cover the joints between the oak planks. Cargo slides on the strips instead of the wood.',
+        ...photo('lot-c10-fleetside', 'bed-open')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station & Column Shift',
+        caption: 'The three-speed shifter is on the steering column, which leaves the bench clear. The dash is painted to match the body.',
+        ...photo('lot-c10-fleetside', 'driver-station')
+      },
+      {
+        id: 'tailgate',
+        category: 'macro',
+        title: 'Stamped Tailgate',
+        caption: 'CHEVROLET is pressed into the gate and picked out in black. The latch handle sits in the trim strip above the name.',
+        ...photo('lot-c10-fleetside', 'tailgate')
+      }
+    ]
+  },
+
+  'lot-c10-followme': {
+    subtitle: '1969 Airfield Escort · Yellow & Black Checks',
+    score: '9.1 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    lineage: {
+      badge: 'fly-family · C10 Bodies',
+      links: [
+        { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' },
+        { id: 'lot-c10-fleetside', label: 'C10 Fleetside' },
+        { id: 'edwards-follow-me', label: 'F-150 Follow Me' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '115 in' },
+      { label: 'Powerplant', value: '350 cu in Turbo-Fire V8 · 255 hp gross' },
+      { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
+      { label: 'Sign', value: 'FOLLOW ME, two arrows, two amber lamps' },
+      { label: 'Design', value: 'Fictional, based on USAF escort trucks' },
+      { label: 'Review', value: '9.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Airfield Checks',
+        caption: 'Yellow and black checks are easy to pick out from a cockpit. From the front you see the plain back of the sign.',
+        ...photo('lot-c10-followme', 'front-quarter')
+      },
+      {
+        id: 'sign',
+        category: 'exterior',
+        title: 'FOLLOW ME Sign, Day & Night',
+        caption: 'Drag the slider to light the sign. The arrows tell the pilot which way to turn.',
+        day: 'dossiers/lot-c10-followme/sign-day.jpg',
+        night: 'dossiers/lot-c10-followme/sign-night.jpg',
+        src: 'dossiers/lot-c10-followme/sign-day.jpg',
+        thumb: 'dossiers/lot-c10-followme/thumb-sign-day.jpg'
+      },
+      {
+        id: 'stowage',
+        category: 'exterior',
+        title: 'Chocks, Wands & Spare',
+        caption: 'Wheel chocks, two orange wands and an extinguisher ride near the tailgate. The crew uses the chocks and wands once the aircraft is parked.',
+        ...photo('lot-c10-followme', 'stowage')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The cab matches the Fleetside, down to the column shifter. The checks carry on around the inside of the doors.',
+        ...photo('lot-c10-followme', 'driver-station')
+      },
+      {
+        id: 'beacon',
+        category: 'macro',
+        title: 'Roof Beacon & Radio Aerial',
+        caption: 'The amber beacon helps pilots spot the truck on a busy airfield. The thin whip behind it is the radio aerial.',
+        ...photo('lot-c10-followme', 'beacon')
+      }
+    ]
+  },
+
+  'lot-m35a2-cargo': {
+    subtitle: '“Deuce-and-a-Half” 6×6 Cargo & Troop Carrier · Olive Drab',
+    score: '8.8 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.4.',
+    tabs: {
+      cockpit: { label: 'Cargo Bed', short: 'Bed', icon: 'collection/objects.svg#passenger' }
+    },
+    lineage: {
+      badge: 'fly-family · M35A2 Bodies',
+      links: [
+        { id: 'lot-m35a2-chassis', label: 'M35A2 Chassis' },
+        { id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' },
+        { id: 'm275-tractor-6-6-olive-finish', label: 'M275 Tractor' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '154 in to the center of the rear pair' },
+      { label: 'Powerplant', value: '478 cu in LDT-465-1C multifuel turbo six' },
+      { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
+      { label: 'Bed', value: '12 ft, with canvas over five bows' },
+      { label: 'Seats', value: 'About six on each side' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Canvas Cover',
+        caption: 'Ropes lace the canvas to hooks along the bed. Five bows hold it up from inside.',
+        ...photo('lot-m35a2-cargo', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Tailgate Up, Curtain Rolled',
+        caption: 'The back curtain is rolled and strapped out of the way. A folded ladder rides on the outside of the tailgate.',
+        ...photo('lot-m35a2-cargo', 'rear-quarter')
+      },
+      {
+        id: 'ladder',
+        category: 'exterior',
+        title: 'Tailgate Down, Ladder Out',
+        caption: 'Chains hold the tailgate level. The ladder unfolds from it and reaches most of the way to the ground.',
+        ...photo('lot-m35a2-cargo', 'ladder')
+      },
+      {
+        id: 'benches',
+        category: 'cockpit',
+        title: 'Troop Benches Under Canvas',
+        caption: 'Two slatted benches face each other along the bed. The boards behind them double as backrests and cargo sides.',
+        ...photo('lot-m35a2-cargo', 'benches')
+      },
+      {
+        id: 'open-bed',
+        category: 'cockpit',
+        title: 'Canvas Off, One Bench Folded',
+        caption: 'Without the cover and bows, the bed can take taller loads. The bench on the far side is folded up against the boards.',
+        ...photo('lot-m35a2-cargo', 'open-bed')
+      }
+    ]
+  },
+
+  'lot-m49a2c-fueler': {
+    subtitle: '1,200-Gallon 6×6 Fuel Truck · U.S. Air Force',
+    score: '8.9 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.5.',
+    tabs: {
+      engine: { label: 'Pump & Meters', short: 'Pump', icon: 'collection/objects.svg#valve' }
+    },
+    lineage: {
+      badge: 'fly-family · M35A2 Bodies',
+      links: [
+        { id: 'lot-m35a2-chassis', label: 'M35A2 Chassis' },
+        { id: 'lot-m35a2-cargo', label: 'M35A2 Cargo Truck' },
+        { id: 'r5-refueler', label: 'R-5 Refueler' }
+      ]
+    },
+    specs: [
+      { label: 'Tank', value: '1,200 US gal in two compartments' },
+      { label: 'Cargo', value: 'JP-4 jet fuel' },
+      { label: 'Powerplant', value: '478 cu in LDT-465-1C multifuel turbo six' },
+      { label: 'Drivetrain', value: '5-speed manual · 2-speed transfer case · 6×6' },
+      { label: 'Delivery', value: 'Two hose reels, flow dial to 60 gal/min' },
+      { label: 'Review', value: '8.9 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Warning Band',
+        caption: 'The yellow band warns that the tank holds JP-4. That jet fuel was part gasoline, so it caught fire more easily than kerosene.',
+        ...photo('lot-m49a2c-fueler', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Cabinet & Ladder',
+        caption: 'FLAMMABLE and NO SMOKING cover the cabinet doors. The ladder beside them leads up to the walkway.',
+        ...photo('lot-m49a2c-fueler', 'rear-quarter')
+      },
+      {
+        id: 'catwalk',
+        category: 'exterior',
+        title: 'Walkway & Tank Hatches',
+        caption: 'Each hatch opens into one of the two compartments. The handrails fold down when nobody is up there.',
+        ...photo('lot-m49a2c-fueler', 'catwalk')
+      },
+      {
+        id: 'pump-cabinet',
+        category: 'engine',
+        title: 'Pump Cabinet Open',
+        caption: 'Each side has its own hose reel and nozzle. The red pump at the bottom moves the fuel.',
+        ...photo('lot-m49a2c-fueler', 'pump-cabinet')
+      },
+      {
+        id: 'meters',
+        category: 'engine',
+        title: 'Flow & Pressure Dials',
+        caption: 'The large dial shows gallons per minute, and the two small ones show pressure. The counter keeps a running total of fuel delivered.',
+        ...photo('lot-m49a2c-fueler', 'meters')
+      }
+    ]
+  },
+
+  'lot-hmmwv-patrol': {
+    subtitle: 'Humvee 4×4 Four-Door Patrol · Army Green',
+    score: '8.5 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    lineage: {
+      badge: 'fly-family · HMMWV Bodies',
+      links: [
+        { id: 'lot-hmmwv-chassis', label: 'HMMWV Chassis' },
+        { id: 'lot-hmmwv-ambulance', label: 'HMMWV Ambulance' },
+        { id: 'crew-study245-duty', label: 'Security Forces' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '130 in' },
+      { label: 'Powerplant', value: '6.2 L diesel V8' },
+      { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
+      { label: 'Seats', value: 'Four' },
+      { label: 'Design', value: 'Fictional security fit, unarmed' },
+      { label: 'Review', value: '8.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Soft Top',
+        caption: 'A vinyl top replaces the hard roof of the base truck. The tube guard protects the grille and lamps.',
+        ...photo('lot-hmmwv-patrol', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Spare Wheel & Whip Aerial',
+        caption: 'The spare rides upright behind the tailgate. A tall radio aerial stands on the left rear corner.',
+        ...photo('lot-hmmwv-patrol', 'rear-quarter')
+      },
+      {
+        id: 'bed',
+        category: 'exterior',
+        title: 'Open Bed & Swinging Spare',
+        caption: 'The spare has to swing aside before the tailgate can drop. Ribs in the floor stiffen the short bed.',
+        ...photo('lot-hmmwv-patrol', 'bed')
+      },
+      {
+        id: 'doors-open',
+        category: 'cockpit',
+        title: 'Left Doors Open',
+        caption: 'Each of the four seats has its own door. The wide hump down the middle covers the engine and drivetrain.',
+        ...photo('lot-hmmwv-patrol', 'doors-open')
+      },
+      {
+        id: 'lightbar',
+        category: 'macro',
+        title: 'Amber & Blue Light Bar',
+        caption: 'Blue lenses fill the middle, with amber at both ends. The bar sits on the soft top just behind the windshield.',
+        ...photo('lot-hmmwv-patrol', 'lightbar')
+      }
+    ]
+  },
+
+  'lot-hmmwv-ambulance': {
+    subtitle: 'Humvee 4×4 Maxi-Ambulance · Army Green',
+    score: '9.2 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    tabs: {
+      cockpit: { label: 'Patient Compartment', short: 'Inside', icon: 'collection/objects.svg#passenger' }
+    },
+    lineage: {
+      badge: 'fly-family · HMMWV Bodies',
+      links: [
+        { id: 'lot-hmmwv-chassis', label: 'HMMWV Chassis' },
+        { id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' },
+        { id: 'lot-f550-rescue', label: 'F-550 Squad 1' }
+      ]
+    },
+    specs: [
+      { label: 'Patients', value: 'Four on litters' },
+      { label: 'Medic', value: 'Jump seat at the front of the compartment' },
+      { label: 'Powerplant', value: '6.2 L diesel V8' },
+      { label: 'Drivetrain', value: '3-speed automatic · NP218 transfer case · 4×4' },
+      { label: 'Size', value: '202 in long · 102 in tall' },
+      { label: 'Review', value: '9.2 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Red Crosses',
+        caption: 'The body reaches forward over the cab. The grille in its nose lets air through to the cooling equipment.',
+        ...photo('lot-hmmwv-ambulance', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Doors & Beacons',
+        caption: 'A red beacon stands on each corner of the roof. The step below the doors is folded up for driving.',
+        ...photo('lot-hmmwv-ambulance', 'rear-quarter')
+      },
+      {
+        id: 'rear-doors',
+        category: 'exterior',
+        title: 'Doors Open, Step Down',
+        caption: 'Both doors swing wide so litters can slide straight in. The right one has to open first.',
+        ...photo('lot-hmmwv-ambulance', 'rear-doors')
+      },
+      {
+        id: 'ward',
+        category: 'cockpit',
+        title: 'Four-Litter Ward',
+        caption: 'Two racks hold two litters each, with an aisle down the middle. Cabinets and lights line the ceiling.',
+        ...photo('lot-hmmwv-ambulance', 'ward')
+      },
+      {
+        id: 'litters',
+        category: 'cockpit',
+        title: 'Litters, Oxygen & Medic’s Seat',
+        caption: 'Green oxygen bottles stand on a shelf near the top litter. The medic’s seat faces back toward the patients.',
+        ...photo('lot-hmmwv-ambulance', 'litters')
+      }
+    ]
+  },
+
+  'lot-f550-utility': {
+    subtitle: '2019 NASA Flight-Line Utility Truck · Oxford White',
+    score: '8.7 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    tabs: {
+      engine: { label: 'Crane & Workshop', short: 'Workshop', icon: 'collection/objects.svg#tools' }
+    },
+    lineage: {
+      badge: 'fly-family · F-550 Bodies',
+      links: [
+        { id: 'lot-f550-chassis', label: 'Ford F-550 Chassis' },
+        { id: 'lot-f550-rescue', label: 'F-550 Squad 1' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '169.3 in' },
+      { label: 'Powerplant', value: '6.7 L Power Stroke turbo-diesel V8' },
+      { label: 'Drivetrain', value: '6-speed automatic · 4×4' },
+      { label: 'Crane', value: 'Turns, lifts and extends' },
+      { label: 'Storage', value: 'Eight lockers with drawers, bins and shelves' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Folded Crane',
+        caption: 'The crane rests along the passenger side while the truck is moving. A mesh screen protects the cab’s back window.',
+        ...photo('lot-f550-utility', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Deck & NASA Markings',
+        caption: 'NASA FLIGHT LINE MAINTENANCE is painted on the lockers and tailgate. Floodlights on the corners help with night work.',
+        ...photo('lot-f550-utility', 'rear-quarter')
+      },
+      {
+        id: 'crane',
+        category: 'engine',
+        title: 'Service Crane Extended',
+        caption: 'The boom swings out over the side, tilts up and slides longer. A winch at its back end winds the cable.',
+        ...photo('lot-f550-utility', 'crane')
+      },
+      {
+        id: 'lockers',
+        category: 'engine',
+        title: 'Drawers, Bins & Shelves',
+        caption: 'The two forward lockers are filled with drawers. Parts bins sit over the wheel, and the rear locker has open shelves.',
+        ...photo('lot-f550-utility', 'lockers')
+      },
+      {
+        id: 'workbench',
+        category: 'engine',
+        title: 'Open Deck & Bench Vise',
+        caption: 'The tailgate folds down to meet the wide rear bumper. A blue vise is bolted to one corner for quick repairs.',
+        ...photo('lot-f550-utility', 'workbench')
+      }
+    ]
+  },
+
+  'lot-f550-rescue': {
+    subtitle: '2019 Edwards Quick-Attack Fire Truck · Red & White',
+    score: '9.0 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    tabs: {
+      engine: { label: 'Pump & Water', short: 'Pump', icon: 'collection/objects.svg#valve' },
+      macro: { label: 'Rescue Gear', short: 'Gear', icon: 'collection/objects.svg#gear' }
+    },
+    lineage: {
+      badge: 'fly-family · F-550 Bodies',
+      links: [
+        { id: 'lot-f550-chassis', label: 'Ford F-550 Chassis' },
+        { id: 'lot-f550-utility', label: 'F-550 Crane Truck' },
+        { id: 'edwards-crash-truck', label: 'P-4 Crash Truck' }
+      ]
+    },
+    specs: [
+      { label: 'Water', value: '300 US gal' },
+      { label: 'Foam', value: '10 US gal of AFFF, estimated' },
+      { label: 'Powerplant', value: '6.7 L Power Stroke turbo-diesel V8' },
+      { label: 'Drivetrain', value: '6-speed automatic · 4×4' },
+      { label: 'Equipment', value: 'Hose reel, water cannon, winch, air bottles' },
+      { label: 'Review', value: '9.0 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter & Brush Guard',
+        caption: 'A water cannon and a winch ride on the heavy front guard. The cab and running gear are the same as the F-550 chassis.',
+        ...photo('lot-f550-rescue', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Chevrons & Hose Reel',
+        caption: 'Red and white stripes warn drivers coming up from behind. The hose reel sits above the water tank, next to the foam.',
+        ...photo('lot-f550-rescue', 'rear-quarter')
+      },
+      {
+        id: 'lights',
+        category: 'exterior',
+        title: 'Emergency Lights, Day & Night',
+        caption: 'Drag the slider to turn on the lights. Red and white lamps cover the roof bar, the grille and the sides.',
+        day: 'dossiers/lot-f550-rescue/lights-day.jpg',
+        night: 'dossiers/lot-f550-rescue/lights-night.jpg',
+        src: 'dossiers/lot-f550-rescue/lights-day.jpg',
+        thumb: 'dossiers/lot-f550-rescue/thumb-lights-day.jpg'
+      },
+      {
+        id: 'pump-deck',
+        category: 'engine',
+        title: 'Pump Deck & Hose Reel',
+        caption: 'A small engine on the deck drives the pump. The hose wraps 22 times around the reel.',
+        ...photo('lot-f550-rescue', 'pump-deck')
+      },
+      {
+        id: 'pump-panel',
+        category: 'engine',
+        title: 'Pump Panel',
+        caption: 'Blue marks the water intake. Red and amber mark the two hose outlets. The dial is posed at about 120 psi for this picture.',
+        ...photo('lot-f550-rescue', 'pump-panel')
+      },
+      {
+        id: 'monitor',
+        category: 'engine',
+        title: 'Bumper Water Cannon',
+        caption: 'Firefighters call this nozzle a monitor. It turns to either side and tilts up and down.',
+        ...photo('lot-f550-rescue', 'monitor')
+      },
+      {
+        id: 'lockers',
+        category: 'macro',
+        title: 'Air Bottles, Cones & Cases',
+        caption: 'The front locker holds air bottles for breathing in smoke. Traffic cones and equipment cases fill the others.',
+        ...photo('lot-f550-rescue', 'lockers')
       }
     ]
   },
@@ -1484,16 +2066,339 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('aircraft-ordnance', 'racks')
       }
     ]
+  },
+
+  'crew-study245-suits': {
+    subtitle: 'Study 245 · Mercury, Vostok, Gemini, Apollo & Shuttle',
+    score: '8.2 / 10',
+    scoreNote: 'Blind review of the space suit and jet helmets, 31 December 2026.',
+    tabs: {
+      exterior: { label: 'Space Suits', short: 'Suits', icon: 'collection/objects.svg#suit' },
+      macro: { label: 'Helmets & Fittings', short: 'Helmets', icon: 'collection/objects.svg#visor' }
+    },
+    lineage: {
+      badge: 'Study 245 figures',
+      links: [
+        { id: 'crew-apollo-eva', label: 'Apollo Moonwalk Suit' },
+        { id: 'crew-voskhod-berkut', label: 'Voskhod Spacewalk Suit' },
+        { id: 'lot-p30-astrovan', label: 'NASA Astrovan' }
+      ]
+    },
+    specs: [
+      { label: 'Mercury', value: 'Mark IV' },
+      { label: 'Vostok', value: 'SK-1' },
+      { label: 'Gemini', value: 'G3C' },
+      { label: 'Apollo', value: 'A7L' },
+      { label: 'Shuttle', value: 'S1030A, the suit before ACES' },
+      { label: 'People', value: 'Fictional, two builds' },
+      { label: 'Review', value: '8.2 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'mercury',
+        category: 'exterior',
+        title: 'Mercury Mark IV',
+        caption: 'This suit grew out of one made for Navy pilots at high altitude. A long zipper crosses the chest so the astronaut can climb in.',
+        ...photo('crew-study245-suits', 'mercury')
+      },
+      {
+        id: 'vostok',
+        category: 'exterior',
+        title: 'Vostok SK-1',
+        caption: 'The bright orange layer helped rescuers find a cosmonaut after landing. The pressure suit is underneath.',
+        ...photo('crew-study245-suits', 'vostok')
+      },
+      {
+        id: 'gemini',
+        category: 'exterior',
+        title: 'Gemini G3C',
+        caption: 'White nylon covers the pressure suit. A parachute harness goes over the top, because Gemini crews had ejection seats.',
+        ...photo('crew-study245-suits', 'gemini')
+      },
+      {
+        id: 'apollo',
+        category: 'exterior',
+        title: 'Apollo A7L',
+        caption: 'The clear bubble helmet let the astronaut look around without turning it. A soft cap underneath holds the headphones and microphones.',
+        ...photo('crew-study245-suits', 'apollo')
+      },
+      {
+        id: 'shuttle',
+        category: 'exterior',
+        title: 'Shuttle S1030A',
+        caption: 'Crews wore this suit on the first four shuttle flights. It came from the one worn by SR-71 pilots, and the orange ACES suit followed in the 1990s.',
+        ...photo('crew-study245-suits', 'shuttle')
+      },
+      {
+        id: 'helmets-early',
+        category: 'macro',
+        title: 'Mercury, Vostok & Gemini Helmets',
+        caption: 'All three have a visor that opens at the front. Thin arms hold the microphones close to the mouth.',
+        ...photo('crew-study245-suits', 'helmets-early')
+      },
+      {
+        id: 'helmets-late',
+        category: 'macro',
+        title: 'Apollo & Shuttle Helmets',
+        caption: 'The Apollo helmet is one clear shell with no moving visor. The shuttle helmet has a visor again, plus a dark sunshade above it.',
+        ...photo('crew-study245-suits', 'helmets-late')
+      },
+      {
+        id: 'fittings',
+        category: 'macro',
+        title: 'Hose Connectors & Wrist Dials',
+        caption: 'Blue connectors bring oxygen in, and red ones carry it out. The round dial at the wrist shows the pressure inside the suit.',
+        ...photo('crew-study245-suits', 'fittings')
+      }
+    ]
+  },
+
+  'crew-study245-duty': {
+    subtitle: 'Study 245 · Six Duty Uniforms',
+    score: '8.7 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 7.1. Pad and fire crews had their own review and scored 8.2 to 9.1.',
+    tabs: {
+      exterior: { label: 'Uniforms', short: 'Uniforms', icon: 'collection/objects.svg#crew' },
+      macro: { label: 'Kit Details', short: 'Kit', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'Study 245 figures',
+      links: [
+        { id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' },
+        { id: 'lot-f550-rescue', label: 'F-550 Squad 1' },
+        { id: 'mercury-control', label: 'Mission Control' }
+      ]
+    },
+    specs: [
+      { label: 'Security', value: 'Beret, camouflage, plate carrier' },
+      { label: 'Control room', value: 'Shirt, tie, headset, badge' },
+      { label: 'Pad crew', value: 'White coveralls, radio, tool pouch' },
+      { label: 'Fire crew', value: 'Helmet, hood, turnout coat' },
+      { label: 'Drivers', value: 'Utility and water tender' },
+      { label: 'People', value: 'Fictional, two builds' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'security',
+        category: 'exterior',
+        title: 'Security Forces',
+        caption: 'Air Force Security Forces wear a dark blue beret on duty. The camouflage is our own pattern.',
+        ...photo('crew-study245-duty', 'security')
+      },
+      {
+        id: 'controller',
+        category: 'exterior',
+        title: 'Mission Controller',
+        caption: 'A white shirt, dark tie and headset were the usual look in 1960s control rooms. Three pens sit in the pocket.',
+        ...photo('crew-study245-duty', 'controller')
+      },
+      {
+        id: 'technician',
+        category: 'exterior',
+        title: 'Pad Technician',
+        caption: 'Shuttle closeout crews wore white coveralls like these while they strapped astronauts in. A radio and a tool pouch hang from the belt.',
+        ...photo('crew-study245-duty', 'technician')
+      },
+      {
+        id: 'firefighter',
+        category: 'exterior',
+        title: 'Crash & Rescue Firefighter',
+        caption: 'Bright reflective bands help firefighters see each other in smoke and darkness. The back of the coat reads KSC FIRE RESCUE.',
+        ...photo('crew-study245-duty', 'firefighter')
+      },
+      {
+        id: 'utility-driver',
+        category: 'exterior',
+        title: 'Utility Driver',
+        caption: 'Gray coveralls, light gloves and a plain hard hat suit almost any job on base. The strip on the chest reads UTILITY.',
+        ...photo('crew-study245-duty', 'utility-driver')
+      },
+      {
+        id: 'water-driver',
+        category: 'exterior',
+        title: 'Water Tender Driver',
+        caption: 'The tan shirt and olive trousers are plain work clothes. Tender drivers bring extra water to the fire trucks.',
+        ...photo('crew-study245-duty', 'water-driver')
+      },
+      {
+        id: 'security-kit',
+        category: 'macro',
+        title: 'Beret, Badge & Plate Carrier',
+        caption: 'The badge reads DEFENSOR FORTIS, the Security Forces motto. Rows of webbing on the Cordura vest hold three pouches.',
+        ...photo('crew-study245-duty', 'security-kit')
+      },
+      {
+        id: 'controller-kit',
+        category: 'macro',
+        title: 'Headset, Tie Clip & LC-39 Badge',
+        caption: 'The badge gives access to Launch Complex 39 at Kennedy Space Center. Its design is made up.',
+        ...photo('crew-study245-duty', 'controller-kit')
+      }
+    ]
+  },
+
+  'crew-study245-flight': {
+    subtitle: 'Study 245 · Jet, Tomcat, Helicopter & Airlift Crews',
+    score: '8.2 / 10',
+    scoreNote: 'Blind review of the space suit and jet helmets, 31 December 2026. The Navy and airlift outfits scored 7.7 to 7.8.',
+    tabs: {
+      exterior: { label: 'Flight Suits', short: 'Suits', icon: 'collection/objects.svg#suit' },
+      macro: { label: 'Helmets', short: 'Helmets', icon: 'collection/objects.svg#visor' }
+    },
+    lineage: {
+      badge: 'Study 245 figures',
+      links: [
+        { id: 'f14a', label: 'F-14A Tomcat' },
+        { id: 'sh3d', label: 'SH-3D Helicopter' },
+        { id: 'c5m', label: 'C-5M Galaxy' }
+      ]
+    },
+    specs: [
+      { label: 'Jet pilot', value: 'K-2B suit, P-4B helmet, about 1960' },
+      { label: 'Navy pilot', value: 'F-14A kit, about 1980' },
+      { label: 'Helicopter', value: 'APH-5 style helmet, orange life vest' },
+      { label: 'Airlift', value: 'Flight suit and headset' },
+      { label: 'People', value: 'Fictional, two builds' },
+      { label: 'Review', value: '8.2 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'pilot',
+        category: 'exterior',
+        title: 'Air Force Jet Pilot',
+        caption: 'A parachute harness straps over the K-2B flight suit. Knee and sleeve pockets stay within reach when the pilot is strapped in.',
+        ...photo('crew-study245-flight', 'pilot')
+      },
+      {
+        id: 'naval',
+        category: 'exterior',
+        title: 'Navy Tomcat Pilot',
+        caption: 'A survival vest and harness go over the flight suit. The skull and crossbones follow VF-84, a squadron that flew the F-14A.',
+        ...photo('crew-study245-flight', 'naval')
+      },
+      {
+        id: 'rotor',
+        category: 'exterior',
+        title: 'Navy Helicopter Crew',
+        caption: 'Recovery crews worked over open water, so they wore bright life vests. Small pouches on the front hold survival gear.',
+        ...photo('crew-study245-flight', 'rotor')
+      },
+      {
+        id: 'airlift',
+        category: 'exterior',
+        title: 'C-5M Airlift Crew',
+        caption: 'The cabin of a big transport is pressurized, so the crew can work without helmets and masks. A headset handles the radio.',
+        ...photo('crew-study245-flight', 'airlift')
+      },
+      {
+        id: 'pilot-helmet',
+        category: 'macro',
+        title: 'P-4B Helmet & Oxygen Mask',
+        caption: 'Straps on both sides pull the mask tight against the face. The hose brings oxygen from the aircraft.',
+        ...photo('crew-study245-flight', 'pilot-helmet')
+      },
+      {
+        id: 'naval-helmet',
+        category: 'macro',
+        title: 'Tomcat Helmet & Dark Visor',
+        caption: 'The 84 on the yellow helmet is the squadron’s number. With the dark visor down and the mask on, the face is covered.',
+        ...photo('crew-study245-flight', 'naval-helmet')
+      }
+    ]
+  },
+
+  'crew-study245-wardrobe': {
+    subtitle: 'Study 245 · Mix-and-Match Hair & Clothes',
+    score: '8.4 / 10',
+    scoreNote: 'Second blind review of the clothes, 1 January 2027. The hairstyles scored 7.8.',
+    tabs: {
+      exterior: { label: 'Clothes', short: 'Clothes', icon: 'collection/objects.svg#crew' },
+      macro: { label: 'Hairstyles', short: 'Hair', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'Study 245 figures',
+      links: [
+        { id: 'edwards-town', label: 'Edwards Town' },
+        { id: 'lot-malibu-sedan', label: 'Chevelle Malibu' },
+        { id: 'lot-c10-fleetside', label: 'C10 Fleetside' }
+      ]
+    },
+    specs: [
+      { label: 'Hair', value: 'Side part, long, bob, buzz cut, ponytail, bun' },
+      { label: 'Tops', value: 'Shirts, polo, T-shirt, windbreaker' },
+      { label: 'Bottoms', value: 'Slacks, jeans, pleated skirt' },
+      { label: 'Shoes', value: 'Flats, loafers, lace-ups, sneakers' },
+      { label: 'Status', value: 'Finished models, not in the live game yet' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'tops',
+        category: 'exterior',
+        title: 'Six Tops',
+        caption: 'From the left are long, rolled and short sleeves, then a T-shirt, a polo and a windbreaker. Each one fits both builds.',
+        ...photo('crew-study245-wardrobe', 'tops')
+      },
+      {
+        id: 'dyes',
+        category: 'exterior',
+        title: 'One Polo, Six Colors',
+        caption: 'The same polo is shown in six colors. Every other piece of clothing can be dyed the same way.',
+        ...photo('crew-study245-wardrobe', 'dyes')
+      },
+      {
+        id: 'bottoms',
+        category: 'exterior',
+        title: 'Skirts, Slacks, Jeans & Shoes',
+        caption: 'Pleated skirts, slacks and jeans go with flats, loafers, lace-ups or sneakers. The shoes take color too.',
+        ...photo('crew-study245-wardrobe', 'bottoms')
+      },
+      {
+        id: 'movement',
+        category: 'exterior',
+        title: 'Clothes in Motion',
+        caption: 'The cloth follows the body as people walk, crouch and reach. The pleated skirt opens with each step.',
+        ...photo('crew-study245-wardrobe', 'movement')
+      },
+      {
+        id: 'hair-women',
+        category: 'macro',
+        title: 'Six Hairstyles, Female Build',
+        caption: 'The front row shows a side part, long hair and a layered bob. Behind them are a buzz cut, a ponytail and a low bun.',
+        ...photo('crew-study245-wardrobe', 'hair-women')
+      },
+      {
+        id: 'hair-men',
+        category: 'macro',
+        title: 'Six Hairstyles, Male Build',
+        caption: 'The same six styles fit the male build. Hair color is chosen separately from the cut.',
+        ...photo('crew-study245-wardrobe', 'hair-men')
+      },
+      {
+        id: 'hair-back',
+        category: 'macro',
+        title: 'The Six Styles From Behind',
+        caption: 'The ponytail and low bun only show from the back. The long hair falls past the shoulders.',
+        ...photo('crew-study245-wardrobe', 'hair-back')
+      }
+    ]
   }
 };
 
 // Related models for cards that have no dossier of their own.
 window.DOWNRANGE_RELATED = {
   'dodge-d100-utiline-1967-cape-study': [{ id: 'lot-d100-chassis', label: 'D100 Chassis Cab' }],
-  'm275-tractor-6-6-olive-finish': [{ id: 'lot-m35a2-chassis', label: 'M35A2 Chassis Cab' }],
-  'clark-cortez-apollo-7-crew-transfer': [{ id: 'lot-p30-chassis', label: 'P30 Astrovan Base' }],
-  'sh3d': [{ id: 'uss-hornet-cvs-12', label: 'USS Hornet' }],
+  'm275-tractor-6-6-olive-finish': [{ id: 'lot-m35a2-chassis', label: 'M35A2 Chassis Cab' }, { id: 'lot-m35a2-cargo', label: 'M35A2 Cargo Truck' }],
+  'clark-cortez-apollo-7-crew-transfer': [{ id: 'lot-p30-astrovan', label: 'NASA Astrovan' }, { id: 'lot-p30-chassis', label: 'P30 Chassis' }],
+  'sh3d': [{ id: 'uss-hornet-cvs-12', label: 'USS Hornet' }, { id: 'crew-study245-flight', label: 'Flight Crew' }],
   'f4j': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }],
-  'f14a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }],
-  'a6a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }]
+  'f14a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }, { id: 'crew-study245-flight', label: 'Flight Crew' }],
+  'a6a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }],
+  'gemini-transfer-van-gemini-iii-crew-transfer': [{ id: 'lot-p30-astrovan', label: 'NASA Astrovan' }],
+  'edwards-follow-me': [{ id: 'lot-c10-followme', label: 'C10 Follow Me' }],
+  'edwards-police': [{ id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' }, { id: 'crew-study245-duty', label: 'Base Operations' }],
+  'edwards-crash-truck': [{ id: 'lot-f550-rescue', label: 'F-550 Squad 1' }],
+  'r5-refueler': [{ id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' }],
+  'c5m': [{ id: 'crew-study245-flight', label: 'Flight Crew' }]
 };
