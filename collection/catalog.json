@@ -291,7 +291,7 @@
     "detail": "NASA / 008",
     "group": "aircraft",
     "year": "",
-    "revision": "643cbe82f4a8c54d",
+    "revision": "dba56f9515d823fa",
     "blurb": "Four twin-wheel trucks support NASA 008. A small outrigger steadies each wing. The launch pylon sits between the fuselage and the inner engine pod on the right.",
     "specs": [
       "Eight jets",
@@ -305,7 +305,7 @@
     "detail": "NASA 003 / 82-0003",
     "group": "aircraft",
     "year": "1984",
-    "revision": "93519fcfe6dada20",
+    "revision": "aff51b7e26a81ad8",
     "blurb": "Grumman married an F-5A forward fuselage and F-16 main landing gear to a 33.7-degree forward-swept carbon-epoxy wing. Triple-redundant digital flight control kept Ship #1 flying 242 research sorties at Dryden.",
     "specs": [
       "Ship #1 · 82-0003",
@@ -781,7 +781,7 @@
     "detail": "GT-3 / MOLLY BROWN",
     "group": "spacecraft",
     "year": "1965",
-    "revision": "17e670dd50cb8a7c",
+    "revision": "fcd6f1b0012a3976",
     "blurb": "Gus Grissom and John Young fired Molly Brown’s thrusters to change its orbit. It was the first time a crew had maneuvered a spacecraft into a different orbit.",
     "specs": [
       "23 March 1965",
@@ -3618,7 +3618,7 @@
     "detail": "Edwards / 036",
     "group": "aircraft",
     "year": "",
-    "revision": "3860afa0b97c664e",
+    "revision": "a093a192f7f9c87f",
     "blurb": "Eight TF33 engines hang in pairs under the swept wings. Four twin-wheel trucks support the fuselage, with a small outrigger under each wing. The Edwards lineup is a sandbox arrangement.",
     "specs": [
       "Eight TF33 engines",
@@ -3996,7 +3996,7 @@
     "detail": "Orbital Test Vehicle / Vandenberg",
     "group": "aircraft",
     "year": "2012",
-    "revision": "b0479f8c29343833",
+    "revision": "8986e43ec8ac3efd",
     "blurb": "The uncrewed spaceplane rests on twin nose wheels and two single main wheels. Its closed bay conceals a speculative payload installation. The exterior follows OTV-1 through OTV-3.",
     "specs": [
       "Uncrewed",
@@ -4052,7 +4052,7 @@
     "detail": "1957 / Short wheelbase",
     "group": "ground",
     "year": "1957",
-    "revision": "f4e0324b981e21c2",
+    "revision": "f228e058ec5cb8e7",
     "blurb": "With the bed off, you can follow the driveshaft from the cab to the rear axle. The spare rides between the frame rails behind it.",
     "specs": [
       "110 in wheelbase",
