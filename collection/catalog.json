@@ -1886,20 +1886,6 @@
     ]
   },
   {
-    "id": "dodge-d100-utiline-1967-cape-study",
-    "title": "Dodge D100 Utiline",
-    "detail": "1967 / CAPE STUDY",
-    "group": "ground",
-    "year": "",
-    "revision": "d0ef66809097e220",
-    "blurb": "Four grille openings identify the front of this Cape pickup study. Chains support the lowered tailgate at the other end of the short box.",
-    "specs": [
-      "114 in wheelbase assumed",
-      "6½ ft box assumed",
-      "225 cu in Slant Six assumed"
-    ]
-  },
-  {
     "id": "lunar-roving-vehicle-apollo-lunar-surface",
     "title": "Lunar Roving Vehicle",
     "detail": "APOLLO / LUNAR SURFACE",
@@ -2480,12 +2466,12 @@
     "group": "facilities",
     "site": "edwards",
     "year": "",
-    "revision": "979e17ffe5b99cc7",
-    "blurb": "A pickup passes the two entrances to the Base Exchange. The food court opens onto the same covered walk as the main store.",
+    "revision": "3ff9567ef5d3834f",
+    "blurb": "The Exchange is the base department store. Behind the glass entrance are clothes, housewares, six checkouts, a food court and a full stock room.",
     "specs": [
       "Building 6001",
-      "Fitzgerald Boulevard",
-      "Sandbox traffic"
+      "Store and food court",
+      "Interior layout estimated"
     ]
   },
   {
@@ -2495,11 +2481,11 @@
     "group": "facilities",
     "site": "edwards",
     "year": "",
-    "revision": "f077fa3e9a056216",
-    "blurb": "Through the front windows you can see the checkouts and the long grocery aisles. The Commissary shares a parking lot with the Exchange.",
+    "revision": "e0e73e17051ea36d",
+    "blurb": "The base grocery store has been rebuilt inside and out. Walk in past the carts to stocked aisles, glass-door freezers, a deli and eight checkouts.",
     "specs": [
       "Building 6000",
-      "West side of the lot",
+      "Eight checkouts",
       "Interior layout estimated"
     ]
   },
@@ -4205,6 +4191,34 @@
     ]
   },
   {
+    "id": "lot-d100-utiline",
+    "title": "Dodge D100 Utiline",
+    "detail": "1967 / Stepside pickup",
+    "group": "ground",
+    "year": "1967",
+    "revision": "cba5b7b0858d2a6b",
+    "blurb": "Dodge called its narrow-box pickup the Utiline. The rear fenders sit outside the box, with a step ahead of each one.",
+    "specs": [
+      "114 in wheelbase",
+      "225 cu in Slant Six",
+      "78⅛ in wood-floor bed"
+    ]
+  },
+  {
+    "id": "lot-d100-sweptline",
+    "title": "Dodge D100 Sweptline",
+    "detail": "1967 / Wide-box pickup",
+    "group": "ground",
+    "year": "1967",
+    "revision": "06b09919cb0108cd",
+    "blurb": "The Sweptline box is as wide as the cab, so the wheels tuck in under smooth sides. A crease runs back from the cab and dips just before the tail lamps.",
+    "specs": [
+      "114 in wheelbase",
+      "225 cu in Slant Six",
+      "70 in wide bed"
+    ]
+  },
+  {
     "id": "lot-m35a2-chassis",
     "title": "M35A2 Chassis Cab",
     "detail": "2½-ton 6 × 6 / Multifuel turbo six",
@@ -4370,6 +4384,34 @@
       "116 in wheelbase",
       "307 cu in V8",
       "Rear-wheel drive"
+    ]
+  },
+  {
+    "id": "lot-chevelle-sp14",
+    "title": "Chevelle Security Police SP-14",
+    "detail": "1969 / USAF patrol sedan",
+    "group": "ground",
+    "year": "1969",
+    "revision": "5691611967761296",
+    "blurb": "This Malibu is fitted out as an Air Force patrol car, with two roof beacons, a siren and a pillar spotlight. The unit and its markings are our own.",
+    "specs": [
+      "116 in wheelbase",
+      "307 cu in V8",
+      "Roof beacons and siren"
+    ]
+  },
+  {
+    "id": "lot-chevelle-wagon",
+    "title": "Chevelle Wagon, NASA Flight Research Center",
+    "detail": "1969 / Station wagon",
+    "group": "ground",
+    "year": "1969",
+    "revision": "023e8c270ba21c04",
+    "blurb": "A white Chevelle wagon dressed for NASA’s Flight Research Center at Edwards. Its tailgate opens two ways: it folds down like a pickup’s or swings out like a door.",
+    "specs": [
+      "116 in wheelbase",
+      "307 cu in V8",
+      "Two-way tailgate"
     ]
   },
   {

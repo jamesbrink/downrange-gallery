@@ -374,7 +374,8 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
-        { id: 'dodge-d100-utiline-1967-cape-study', label: 'D100 Utiline Pickup' },
+        { id: 'lot-d100-utiline', label: 'D100 Utiline' },
+        { id: 'lot-d100-sweptline', label: 'D100 Sweptline' },
         { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' },
         { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' }
       ]
@@ -384,7 +385,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '225 cu in Slant Six' },
       { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
       { label: 'Suspension', value: 'Leaf springs · I-beam front axle' },
-      { label: 'Family', value: 'Base for six planned bodies' },
+      { label: 'Family', value: 'Two bodies built, four planned' },
       { label: 'Review', value: '8.7 / 10 blind score' }
     ],
     views: [
@@ -704,6 +705,8 @@ window.DOWNRANGE_DOSSIERS = {
     lineage: {
       badge: 'fly-family · Base Chassis',
       links: [
+        { id: 'lot-chevelle-sp14', label: 'Security Police SP-14' },
+        { id: 'lot-chevelle-wagon', label: 'NASA Chevelle Wagon' },
         { id: 'lot-c10-chassis', label: 'Chevrolet C10 Chassis' },
         { id: 'lot-p30-chassis', label: 'GMC P30 Chassis' }
       ]
@@ -714,7 +717,7 @@ window.DOWNRANGE_DOSSIERS = {
       { label: 'Powerplant', value: '307 cu in Turbo-Fire V8 · 200 hp gross' },
       { label: 'Drivetrain', value: '3-speed automatic · rear-wheel drive' },
       { label: 'Suspension', value: 'Coil springs front and rear' },
-      { label: 'Family', value: 'Base for four planned variants' },
+      { label: 'Family', value: 'Two variants built, three planned' },
       { label: 'Review', value: '8.9 / 10 blind score' }
     ],
     views: [
@@ -1332,6 +1335,308 @@ window.DOWNRANGE_DOSSIERS = {
         title: 'Air Bottles, Cones & Cases',
         caption: 'The front locker holds air bottles for breathing in smoke. Traffic cones and equipment cases fill the others.',
         ...photo('lot-f550-rescue', 'lockers')
+      }
+    ]
+  },
+
+  'lot-d100-utiline': {
+    subtitle: '1967 Stepside Pickup · Turquoise & White',
+    score: '8.4 / 10',
+    scoreNote: 'First blind review, 1 January 2027.',
+    lineage: {
+      badge: 'fly-family · D100 Bodies',
+      links: [
+        { id: 'lot-d100-chassis', label: '1967 Dodge D100 Chassis' },
+        { id: 'lot-d100-sweptline', label: 'D100 Sweptline' },
+        { id: 'ford-f-100-flareside-1957-60-tow-pickup-1', label: 'Ford F-100 Flareside' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '114 in' },
+      { label: 'Powerplant', value: '225 cu in Slant Six' },
+      { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
+      { label: 'Bed', value: '78⅛ × 54 in, hardwood planks and steel strips' },
+      { label: 'Payload', value: '905 lb' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Turquoise & White',
+        caption: 'The cab and front end come straight from the D100 chassis cab. Everything behind the cab is new.',
+        ...photo('lot-d100-utiline', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Narrow Box & Round Fenders',
+        caption: 'DODGE is pressed into the tailgate without paint. The black step bumper was an accessory.',
+        ...photo('lot-d100-utiline', 'rear-quarter')
+      },
+      {
+        id: 'bed-open',
+        category: 'exterior',
+        title: 'Plank Floor With the Gate Down',
+        caption: 'Steel strips hold down the hardwood planks. We left the wood bare, though Dodge’s 1967 brochure shows it painted.',
+        ...photo('lot-d100-utiline', 'bed-open')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '225 Slant Six',
+        caption: 'The engine leans to one side, which keeps the hood low and leaves room for the intake pipes. Dodge used it in cars and trucks.',
+        ...photo('lot-d100-utiline', 'hood-open')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'White Wheel & Column Shift',
+        caption: 'The shift lever is on the column and the clutch is on the left. Heat, air, defrost and fan each have their own knob.',
+        ...photo('lot-d100-utiline', 'driver-station')
+      },
+      {
+        id: 'stepside',
+        category: 'macro',
+        title: 'Flared Fender & Side Step',
+        caption: 'The step between the cab and the fender helps you reach into the box. Its diamond tread gives your boot some grip.',
+        ...photo('lot-d100-utiline', 'stepside')
+      },
+      {
+        id: 'chains',
+        category: 'macro',
+        title: 'Tailgate Chains',
+        caption: 'A chain on each side holds the gate level. Each link is a separate part, so the chains fold up as the gate closes.',
+        ...photo('lot-d100-utiline', 'chains')
+      }
+    ]
+  },
+
+  'lot-d100-sweptline': {
+    subtitle: '1967 Wide-Box Pickup · Turquoise & White',
+    score: '8.9 / 10',
+    scoreNote: 'First blind review, 1 January 2027. The bed and tailgate scored 9.2.',
+    lineage: {
+      badge: 'fly-family · D100 Bodies',
+      links: [
+        { id: 'lot-d100-chassis', label: '1967 Dodge D100 Chassis' },
+        { id: 'lot-d100-utiline', label: 'D100 Utiline' },
+        { id: 'lot-c10-fleetside', label: 'Chevrolet C10 Fleetside' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '114 in' },
+      { label: 'Powerplant', value: '225 cu in Slant Six' },
+      { label: 'Drivetrain', value: '3-speed column manual · rear-wheel drive' },
+      { label: 'Bed', value: '78⅛ × 70 in, ribbed steel floor' },
+      { label: 'Payload', value: '855 lb' },
+      { label: 'Review', value: '8.9 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Turquoise & White',
+        caption: 'The Sweptline uses the same cab, grille and engine as the Utiline. Only the box behind the cab changes.',
+        ...photo('lot-d100-sweptline', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'White DODGE Tailgate',
+        caption: 'The letters are pressed into the gate and painted white. A handle in the recess above them opens it.',
+        ...photo('lot-d100-sweptline', 'rear-quarter')
+      },
+      {
+        id: 'beltline',
+        category: 'exterior',
+        title: 'Side Crease & Beltline',
+        caption: 'One straight line runs from the door to the back of the box. The crease below it drops into a shallow V ahead of the tail lamp.',
+        ...photo('lot-d100-sweptline', 'beltline')
+      },
+      {
+        id: 'bed-open',
+        category: 'exterior',
+        title: 'Ribbed Steel Floor',
+        caption: 'The floor is steel, with ribs that help cargo slide. There are 49 inches between the wheel housings.',
+        ...photo('lot-d100-sweptline', 'bed-open')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '225 Slant Six',
+        caption: 'The red valve cover shows how far the engine leans. The battery is up front on the passenger side.',
+        ...photo('lot-d100-sweptline', 'hood-open')
+      },
+      {
+        id: 'gate-letters',
+        category: 'macro',
+        title: 'Letters From the Inside',
+        caption: 'Open the gate and you can see the back of the stamping, so DODGE reads in reverse. Steel straps hold the gate level.',
+        ...photo('lot-d100-sweptline', 'gate-letters')
+      },
+      {
+        id: 'taillight',
+        category: 'macro',
+        title: 'Fluted Tail Lamp',
+        caption: 'The tall red lens narrows at both ends like a teardrop. The round white lamp below it is for reversing.',
+        ...photo('lot-d100-sweptline', 'taillight')
+      }
+    ]
+  },
+
+  'lot-chevelle-sp14': {
+    subtitle: '1969 USAF Security Police Sedan · Blue & Ivory',
+    score: '9.1 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 8.2.',
+    lineage: {
+      badge: 'fly-family · Chevelle Bodies',
+      links: [
+        { id: 'lot-malibu-sedan', label: '1969 Chevelle Malibu' },
+        { id: 'lot-chevelle-wagon', label: 'NASA Chevelle Wagon' },
+        { id: 'crew-study245-duty', label: 'Security Forces' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '116 in' },
+      { label: 'Powerplant', value: '307 cu in Turbo-Fire V8 · 200 hp gross' },
+      { label: 'Drivetrain', value: '3-speed automatic · rear-wheel drive' },
+      { label: 'Police gear', value: 'Two beacons, siren, spotlight, UHF radio' },
+      { label: 'Design', value: 'Fictional USAF fit on a real 1969 sedan' },
+      { label: 'Review', value: '9.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Blue & Ivory',
+        caption: 'Plain hubcaps and blackwall tires replace the Malibu’s dressier set. The chrome lamp at the edge of the windshield is the spotlight.',
+        ...photo('lot-chevelle-sp14', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Twin Whip Aerials',
+        caption: 'Two tall aerials on the rear fenders serve the radio. The plate reads USAF 69-1428, a number we made up.',
+        ...photo('lot-chevelle-sp14', 'rear-quarter')
+      },
+      {
+        id: 'patrol',
+        category: 'exterior',
+        title: 'Patrol Lights, Day & Night',
+        caption: 'Drag the slider to switch on the beacons, the spotlight and all four headlamps. Red sits over the driver, blue over the passenger.',
+        day: 'dossiers/lot-chevelle-sp14/patrol-day.jpg',
+        night: 'dossiers/lot-chevelle-sp14/patrol-night.jpg',
+        src: 'dossiers/lot-chevelle-sp14/patrol-day.jpg',
+        thumb: 'dossiers/lot-chevelle-sp14/thumb-patrol-day.jpg'
+      },
+      {
+        id: 'door-open',
+        category: 'exterior',
+        title: 'Security Police Shield',
+        caption: 'The shield and the unit number are painted on both front doors. The badge design is fictional.',
+        ...photo('lot-chevelle-sp14', 'door-open')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '307 Turbo-Fire V8',
+        caption: 'Under the hood it is a stock Malibu. The orange small-block is the same engine as in the yellow sedan.',
+        ...photo('lot-chevelle-sp14', 'hood-open')
+      },
+      {
+        id: 'dash',
+        category: 'cockpit',
+        title: 'Dash & Radio, Day & Night',
+        caption: 'Drag the slider to see the gauges glow teal. The radio and the siren switches share a bracket under the dash, with the microphone clipped beside them.',
+        day: 'dossiers/lot-chevelle-sp14/dash-day.jpg',
+        night: 'dossiers/lot-chevelle-sp14/dash-night.jpg',
+        src: 'dossiers/lot-chevelle-sp14/dash-day.jpg',
+        thumb: 'dossiers/lot-chevelle-sp14/thumb-dash-day.jpg'
+      },
+      {
+        id: 'roof-lights',
+        category: 'macro',
+        title: 'Beacons & Siren',
+        caption: 'Each dome holds a lamp that spins. The chrome drum between them is the siren speaker.',
+        ...photo('lot-chevelle-sp14', 'roof-lights')
+      }
+    ]
+  },
+
+  'lot-chevelle-wagon': {
+    subtitle: '1969 Station Wagon · NASA White',
+    score: '9.2 / 10',
+    scoreNote: 'Second blind review, 1 January 2027. The first scored 6.3.',
+    tabs: {
+      cockpit: { label: 'Cargo Bay', short: 'Cargo', icon: 'collection/objects.svg#cargo' }
+    },
+    lineage: {
+      badge: 'fly-family · Chevelle Bodies',
+      links: [
+        { id: 'lot-malibu-sedan', label: '1969 Chevelle Malibu' },
+        { id: 'lot-chevelle-sp14', label: 'Security Police SP-14' },
+        { id: 'edwards-dryden-front', label: 'NASA Building 4800' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '116 in' },
+      { label: 'Powerplant', value: '307 cu in Turbo-Fire V8 · 200 hp gross' },
+      { label: 'Drivetrain', value: '3-speed automatic · rear-wheel drive' },
+      { label: 'Length', value: '207.9 in, 7 in longer than the sedan' },
+      { label: 'Tailgate', value: 'Drops down or swings left, glass retracts' },
+      { label: 'Design', value: 'Fictional NASA fit on a real 1969 wagon' },
+      { label: 'Review', value: '9.2 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in NASA White',
+        caption: 'From the nose to the front doors this is the Malibu sedan. The roof then carries on, level and smooth, to the tailgate.',
+        ...photo('lot-chevelle-wagon', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Long Roof & Upright Tail Lamps',
+        caption: 'The tail lamps stand on either side of the tailgate. The plate reads NASA FRC-69.',
+        ...photo('lot-chevelle-wagon', 'rear-quarter')
+      },
+      {
+        id: 'gate-drop',
+        category: 'exterior',
+        title: 'Tailgate Folded Down',
+        caption: 'With the gate level, long loads can rest on it. The rear window has to slide down inside the gate first.',
+        ...photo('lot-chevelle-wagon', 'gate-drop')
+      },
+      {
+        id: 'gate-swing',
+        category: 'exterior',
+        title: 'Tailgate Swung Open',
+        caption: 'The same gate also swings to the left on side hinges. That lets you step right up to the load.',
+        ...photo('lot-chevelle-wagon', 'gate-swing')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '307 Turbo-Fire V8',
+        caption: 'The wagon shares its 307 V8 with the sedan. Crossed links on each side hold the hood up.',
+        ...photo('lot-chevelle-wagon', 'hood-open')
+      },
+      {
+        id: 'cargo',
+        category: 'cockpit',
+        title: 'Ribbed Cargo Floor',
+        caption: 'The floor is flat from the gate to the back of the rear seat. The hump on the right covers a full-size spare wheel.',
+        ...photo('lot-chevelle-wagon', 'cargo')
+      },
+      {
+        id: 'emblem-rack',
+        category: 'macro',
+        title: 'NASA Emblem & Roof Rack',
+        caption: 'The blue NASA emblem sits over the words Flight Research Center. A chrome rack covers the back half of the roof.',
+        ...photo('lot-chevelle-wagon', 'emblem-rack')
       }
     ]
   },
@@ -2068,6 +2373,231 @@ window.DOWNRANGE_DOSSIERS = {
     ]
   },
 
+  'edwards-exchange': {
+    subtitle: 'Building 6001 · Edwards Department Store',
+    score: '7.76 / 10',
+    scoreNote: 'Blind review of the rebuilt interior, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside the Store', short: 'Inside', icon: 'collection/objects.svg#cart' },
+      macro: { label: 'Stock Room', short: 'Stock', icon: 'collection/objects.svg#cargo' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-commissary', label: 'Commissary' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' },
+        { id: 'lot-cts-v', label: 'Cadillac CTS-V' }
+      ]
+    },
+    specs: [
+      { label: 'Footprint', value: 'About 290 × 260 ft' },
+      { label: 'Entrances', value: 'Main store and food court' },
+      { label: 'Departments', value: 'Clothing, housewares, food court, shops' },
+      { label: 'Layout', value: 'Interior, brands and prices are invented' },
+      { label: 'Review', value: '7.76 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'storefront',
+        category: 'exterior',
+        title: 'Main Entrance, Day & Night',
+        caption: 'Drag the slider to see the entrance after dark. The glass front juts out under the red and blue Exchange sign.',
+        day: 'dossiers/edwards-exchange/storefront-day.jpg',
+        night: 'dossiers/edwards-exchange/storefront-night.jpg',
+        src: 'dossiers/edwards-exchange/storefront-day.jpg',
+        thumb: 'dossiers/edwards-exchange/thumb-storefront-day.jpg'
+      },
+      {
+        id: 'overview',
+        category: 'exterior',
+        title: 'Two Entrances on One Walk',
+        caption: 'The main store is on the right and the food court is at the far end. A covered walk joins them.',
+        ...photo('edwards-exchange', 'overview')
+      },
+      {
+        id: 'lobby',
+        category: 'cockpit',
+        title: 'Lobby & Directory',
+        caption: 'The blue board lists every department. Carts are on the right, with order pick-up on the left.',
+        ...photo('edwards-exchange', 'lobby')
+      },
+      {
+        id: 'main-aisle',
+        category: 'cockpit',
+        title: 'Main Aisle',
+        caption: 'A wide tiled aisle runs from the entrance to the stock room doors. Side aisles branch off to each department.',
+        ...photo('edwards-exchange', 'main-aisle')
+      },
+      {
+        id: 'clothing',
+        category: 'cockpit',
+        title: 'Clothing',
+        caption: 'Shirts and jackets hang on round racks over gray carpet. Folded clothes are stacked on the tables.',
+        ...photo('edwards-exchange', 'clothing')
+      },
+      {
+        id: 'housewares',
+        category: 'cockpit',
+        title: 'Housewares',
+        caption: 'Cookware, coffee makers and lamps fill both sides of this aisle. The brands are made up.',
+        ...photo('edwards-exchange', 'housewares')
+      },
+      {
+        id: 'checkouts',
+        category: 'cockpit',
+        title: 'Checkouts',
+        caption: 'The lanes are numbered overhead. Shelves between them hold the last-minute buys.',
+        ...photo('edwards-exchange', 'checkouts')
+      },
+      {
+        id: 'food-court',
+        category: 'cockpit',
+        title: 'Food Court',
+        caption: 'Wood slats hang over the tables. The Grill and Island counters share the back wall.',
+        ...photo('edwards-exchange', 'food-court')
+      },
+      {
+        id: 'shops',
+        category: 'cockpit',
+        title: 'Small Shops',
+        caption: 'A phone shop, an optician and a barber face the food court. The phones on the nearest table are on display stands.',
+        ...photo('edwards-exchange', 'shops')
+      },
+      {
+        id: 'stock-doors',
+        category: 'macro',
+        title: 'Stock Room Doors',
+        caption: 'Both pairs of doors swing into the stock room. Their small windows help people avoid a collision.',
+        ...photo('edwards-exchange', 'stock-doors')
+      },
+      {
+        id: 'stockroom',
+        category: 'macro',
+        title: 'Stock Room',
+        caption: 'Tall racks hold boxed goods behind the sales floor. A cart is loaded and ready to go out.',
+        ...photo('edwards-exchange', 'stockroom')
+      }
+    ]
+  },
+
+  'edwards-commissary': {
+    subtitle: 'Building 6000 · Edwards Grocery Store',
+    score: '8.4 / 10',
+    scoreNote: 'Blind review of the rebuilt store, 1 January 2027.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside the Store', short: 'Inside', icon: 'collection/objects.svg#cart' },
+      macro: { label: 'Receiving & Stock Room', short: 'Receiving', icon: 'collection/objects.svg#cargo' }
+    },
+    lineage: {
+      badge: 'Edwards AFB · Town',
+      links: [
+        { id: 'edwards-exchange', label: 'Base Exchange' },
+        { id: 'edwards-town', label: 'Fitzgerald Boulevard' }
+      ]
+    },
+    specs: [
+      { label: 'Checkouts', value: 'Eight staffed, six self-service' },
+      { label: 'Departments', value: 'Grocery, frozen, produce, deli, bakery, meat' },
+      { label: 'Doors', value: '15 leaves in five sets, all working' },
+      { label: 'Layout', value: 'Interior, brands and prices are invented' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'storefront',
+        category: 'exterior',
+        title: 'Storefront, Day & Night',
+        caption: 'Drag the slider to light the COMMISSARY letters. After dark the checkouts show clearly through the front windows.',
+        day: 'dossiers/edwards-commissary/storefront-day.jpg',
+        night: 'dossiers/edwards-commissary/storefront-night.jpg',
+        src: 'dossiers/edwards-commissary/storefront-day.jpg',
+        thumb: 'dossiers/edwards-commissary/thumb-storefront-day.jpg'
+      },
+      {
+        id: 'window',
+        category: 'exterior',
+        title: 'Through the Front Windows',
+        caption: 'The glass is clear from both sides. Rows of carts wait in the lobby, with the checkouts behind them.',
+        ...photo('edwards-commissary', 'window')
+      },
+      {
+        id: 'lobby',
+        category: 'cockpit',
+        title: 'Entrance Lobby',
+        caption: 'From inside you can see out to the parking lot. The sliding doors open as you walk up.',
+        ...photo('edwards-commissary', 'lobby')
+      },
+      {
+        id: 'hall',
+        category: 'cockpit',
+        title: 'Sales Floor',
+        caption: 'Tile leads to the checkouts and wood flooring to the produce. Steel joists and air ducts are left open overhead.',
+        ...photo('edwards-commissary', 'hall')
+      },
+      {
+        id: 'aisle',
+        category: 'cockpit',
+        title: 'Grocery Aisle',
+        caption: 'Shelves of canned and boxed food run toward the back of the store. Every brand on them is made up.',
+        ...photo('edwards-commissary', 'aisle')
+      },
+      {
+        id: 'frozen',
+        category: 'cockpit',
+        title: 'Frozen Food Aisle',
+        caption: 'LED strips light the freezers from inside. You can see the packages through each glass door.',
+        ...photo('edwards-commissary', 'frozen')
+      },
+      {
+        id: 'produce',
+        category: 'cockpit',
+        title: 'Produce',
+        caption: 'Apples and tomatoes are piled on wooden tables. Chilled greens and drinks line the wall.',
+        ...photo('edwards-commissary', 'produce')
+      },
+      {
+        id: 'deli',
+        category: 'cockpit',
+        title: 'Deli & Bakery',
+        caption: 'Salads sit behind curved glass at the deli. The ovens are on the back wall, next to the bakery counter.',
+        ...photo('edwards-commissary', 'deli')
+      },
+      {
+        id: 'meat',
+        category: 'cockpit',
+        title: 'Meat Cases',
+        caption: 'Open coolers along the wall hold wrapped cuts of meat. Low freezer chests stand in the aisle.',
+        ...photo('edwards-commissary', 'meat')
+      },
+      {
+        id: 'checkouts',
+        category: 'cockpit',
+        title: 'Checkouts',
+        caption: 'Numbered signs mark the eight lanes. The self-service tills are on the right.',
+        ...photo('edwards-commissary', 'checkouts')
+      },
+      {
+        id: 'receiving',
+        category: 'macro',
+        title: 'Receiving Side, Day & Night',
+        caption: 'Drag the slider to switch on the wall lamps and the lot light. Deliveries come in through the roll-up door.',
+        day: 'dossiers/edwards-commissary/receiving-day.jpg',
+        night: 'dossiers/edwards-commissary/receiving-night.jpg',
+        src: 'dossiers/edwards-commissary/receiving-day.jpg',
+        thumb: 'dossiers/edwards-commissary/thumb-receiving-day.jpg'
+      },
+      {
+        id: 'stockroom',
+        category: 'macro',
+        title: 'Stock Room',
+        caption: 'Pallets come off the truck and wait here. The white box at the back is the walk-in cooler.',
+        ...photo('edwards-commissary', 'stockroom')
+      }
+    ]
+  },
+
   'crew-study245-suits': {
     subtitle: 'Study 245 · Mercury, Vostok, Gemini, Apollo & Shuttle',
     score: '8.2 / 10',
@@ -2388,7 +2918,6 @@ window.DOWNRANGE_DOSSIERS = {
 
 // Related models for cards that have no dossier of their own.
 window.DOWNRANGE_RELATED = {
-  'dodge-d100-utiline-1967-cape-study': [{ id: 'lot-d100-chassis', label: 'D100 Chassis Cab' }],
   'm275-tractor-6-6-olive-finish': [{ id: 'lot-m35a2-chassis', label: 'M35A2 Chassis Cab' }, { id: 'lot-m35a2-cargo', label: 'M35A2 Cargo Truck' }],
   'clark-cortez-apollo-7-crew-transfer': [{ id: 'lot-p30-astrovan', label: 'NASA Astrovan' }, { id: 'lot-p30-chassis', label: 'P30 Chassis' }],
   'sh3d': [{ id: 'uss-hornet-cvs-12', label: 'USS Hornet' }, { id: 'crew-study245-flight', label: 'Flight Crew' }],
@@ -2397,8 +2926,10 @@ window.DOWNRANGE_RELATED = {
   'a6a': [{ id: 'aircraft-ordnance', label: 'Aircraft Ordnance' }],
   'gemini-transfer-van-gemini-iii-crew-transfer': [{ id: 'lot-p30-astrovan', label: 'NASA Astrovan' }],
   'edwards-follow-me': [{ id: 'lot-c10-followme', label: 'C10 Follow Me' }],
-  'edwards-police': [{ id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' }, { id: 'crew-study245-duty', label: 'Base Operations' }],
+  'edwards-police': [{ id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' }, { id: 'lot-chevelle-sp14', label: 'Chevelle SP-14' }, { id: 'crew-study245-duty', label: 'Base Operations' }],
   'edwards-crash-truck': [{ id: 'lot-f550-rescue', label: 'F-550 Squad 1' }],
   'r5-refueler': [{ id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' }],
-  'c5m': [{ id: 'crew-study245-flight', label: 'Flight Crew' }]
+  'c5m': [{ id: 'crew-study245-flight', label: 'Flight Crew' }],
+  'edwards-town': [{ id: 'edwards-exchange', label: 'Base Exchange' }, { id: 'edwards-commissary', label: 'Commissary' }],
+  'edwards-dryden-front': [{ id: 'lot-chevelle-wagon', label: 'NASA Chevelle Wagon' }]
 };
