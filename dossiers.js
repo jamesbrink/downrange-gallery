@@ -4453,7 +4453,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'hood-up',
         category: 'engine',
         title: 'Tilted Nose & Cummins 8.3 L Six',
-        caption: 'The nose tips forward 78° on hinges at the bumper, and the cab stays put. Behind it sits the 250 hp Cummins six, modeled as a 6CTA8.3, with its turbocharger on this side.',
+        caption: 'The nose tips forward 78° on hinges at the bumper, and the cab stays put. Unhooked from its keeper, the rubber hold-down strap hangs from its pin on the nose. Behind it sits the 250 hp Cummins six, modeled as a 6CTA8.3, with its turbocharger on this side.',
         ...photo('lot-r11-refueler', 'hood-up')
       },
       {
@@ -4633,7 +4633,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'rear-quarter',
         category: 'exterior',
         title: 'Rear Quarter & Roof Beacon',
-        caption: 'Rubber-set glass replaces the base van’s solid quarter panels and the rear door panels. The rear plate carries an invented NASA registration.',
+        caption: 'Rubber-set glass replaces the base van’s solid side quarter panels and the upper panels of its curbside cargo doors. The rear door glass is standard on the base van too. The rear plate carries an invented NASA registration.',
         ...photo('lot-econoline-nasa', 'rear-quarter')
       },
       {
@@ -4647,7 +4647,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'seating',
         category: 'cockpit',
         title: 'Bench Rows Through the Side Doors',
-        caption: 'Bench rows seat ten passengers behind the cab. The two curbside doors open the full height of the body.',
+        caption: 'All three bench rows face forward behind the cab and seat ten passengers. The rear leaf of the twin curbside doors stands open at left.',
         ...photo('lot-econoline-nasa', 'seating')
       },
       {
@@ -4943,7 +4943,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'cluster-night',
         category: 'macro',
         title: 'Instruments After Dark',
-        caption: 'The instrument lamps light every dial face and pointer from behind, so all seven stay readable in a dark cab.',
+        caption: 'The instrument lamps light the printed scales and pointers of all seven dials. The speedometer’s ivory centre, the knobs and their switch plates stay dark.',
         ...photo('lot-f600-chassis', 'cluster-night')
       },
       {
@@ -5048,7 +5048,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'front-quarter',
         category: 'exterior',
         title: 'Stowed for the Road',
-        caption: 'The platform rides over the cab roof and the amber beacon. No period photograph of such a truck was found, so the stair follows later Phoenix and Wollard designs.',
+        caption: 'The platform rides over the cab roof and the amber beacon. All four jacks are up: the front shoes clear the ground by 9.5 in and the rear pads by 7.6 in. No period photograph of such a truck was found, so the stair follows later Phoenix and Wollard designs.',
         ...photo('lot-f600-stairs', 'front-quarter')
       },
       {
