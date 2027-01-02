@@ -4871,106 +4871,6 @@ window.DOWNRANGE_DOSSIERS = {
     ]
   },
 
-  'hangar-af': {
-    subtitle: 'Shuttle-Era Booster Recovery · Cape Canaveral Sandbox',
-    score: '8.5 / 10',
-    scoreNote: 'Third blind review (R3) of Hangar AF and the recovery slip, 22 plates, 2 January 2027. R1 was held at 7.9 and R2 at 7.3.',
-    tabs: {
-      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
-      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
-    },
-    lineage: {
-      badge: 'Cape Canaveral',
-      links: [
-        { id: 'hangar-ae', label: 'Hangar AE' },
-        { id: 'hangar-s', label: 'Hangar S' },
-        { id: 'skid-hangar', label: 'Skid Strip Hangar' },
-        { id: 'integration-hangar', label: 'Integration Hangar' }
-      ]
-    },
-    specs: [
-      { label: 'Survey', value: 'HAER FL-8-11-S-1 and S-2' },
-      { label: 'Hall', value: '250 ft × 185 ft 8 in, 75 ft 8 in high' },
-      { label: 'Bay doors', value: 'Four leaves an end, 101 ft 8 in × 45 ft' },
-      { label: 'Crane', value: '40 ton, 10 ton auxiliary' },
-      { label: 'Slip', value: '96 × 25 ft, 12 ft deep' },
-      { label: 'Lift', value: 'Fixed portal for the mobile 200-ton gantry' },
-      { label: 'Review', value: '8.5 / 10 blind score' }
-    ],
-    views: [
-      {
-        id: 'front',
-        category: 'exterior',
-        title: 'Hangar Road & the AF Gable',
-        caption: 'The letters A and F on the gable and the closed door leaves follow the 2013 survey photographs. The navy fascia, staff lot and palms are sandbox additions.',
-        ...photo('hangar-af', 'front')
-      },
-      {
-        id: 'aerial',
-        category: 'exterior',
-        title: 'Hangar & Slip From the River',
-        caption: 'A concrete lane runs 258 m from the river doors to the booster slip and its finger pier. The river, scrub and far shore are set dressing for this render, not the game’s terrain.',
-        ...photo('hangar-af', 'aerial')
-      },
-      {
-        id: 'river-doors',
-        category: 'exterior',
-        title: 'River Doors Half Open',
-        caption: 'Four leaves close each end, two sliding into stepped pockets on each side of a 101 ft 8 in × 45 ft opening. Inside, the 40-ton bridge crane spans the bay. The lettered fascia is invented.',
-        ...photo('hangar-af', 'river-doors')
-      },
-      {
-        id: 'slip',
-        category: 'engine',
-        title: 'Recovery Slip & Portal Lift',
-        caption: 'The slip is 96 ft long, 25 ft wide and 12 ft deep inside a yellow-curbed quay. The real site used a mobile 200-ton gantry; this fixed portal with a travelling carriage stands in for it.',
-        ...photo('hangar-af', 'slip')
-      },
-      {
-        id: 'washdown',
-        category: 'engine',
-        title: 'First Washdown Pad',
-        caption: 'A safed booster rests on rail dollies beside a stair stand and hose posts, with supply lines along a grated drain. The washdown layout is invented for the sandbox.',
-        ...photo('hangar-af', 'washdown')
-      },
-      {
-        id: 'high-bay',
-        category: 'cockpit',
-        title: 'High Bay Toward the River',
-        caption: 'Riveted lattice columns carry the crane runway down both sides. A safed booster lies on rail dollies at left. On the right are two separated case segments, an aft skirt and the nose frustum.',
-        ...photo('hangar-af', 'high-bay')
-      },
-      {
-        id: 'lobby',
-        category: 'cockpit',
-        title: 'Lobby & Gallery Stair',
-        caption: 'The glazed lobby, reception desk and stair to the observation gallery are invented for the sandbox. The survey records offices in the lean-tos but no plan of them.',
-        ...photo('hangar-af', 'lobby')
-      },
-      {
-        id: 'operations',
-        category: 'cockpit',
-        title: 'Retrieval Operations Room',
-        caption: 'An invented control room looks out through a wall of windows beside the upper corridor. Its flat-screen consoles are a sandbox choice, not period equipment.',
-        ...photo('hangar-af', 'operations')
-      },
-      {
-        id: 'dusk-slip',
-        category: 'night',
-        title: 'Slip & Apron at Dusk',
-        caption: 'Wooden pole lamps light the quay and the portal. At the far end of the lane the open river doors glow.',
-        ...photo('hangar-af', 'dusk-slip')
-      },
-      {
-        id: 'night-bay',
-        category: 'night',
-        title: 'High Bay at Night',
-        caption: 'With the doors shut, 72 ceiling floods light the bay, the count given in the survey. Their brightness is an estimate.',
-        ...photo('hangar-af', 'night-bay')
-      }
-    ]
-  },
-
   'lot-f600-chassis': {
     subtitle: '1968 Heavy-Duty Conventional · 156 in Wheelbase · 330 V8',
     score: '9.5 / 10',
@@ -5234,10 +5134,9 @@ window.DOWNRANGE_RELATED = {
   'ksc-vab': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-lcc', label: 'Launch Control Center' }],
   'ksc-lcc': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-vab', label: 'Vehicle Assembly Building' }],
   'vandenberg-airfield': [{ id: 'vandenberg-tower', label: 'Control Tower' }, { id: 'vandenberg-ops', label: 'Base Operations' }, { id: 'vandenberg-fire-station', label: 'Fire Station 1' }, { id: 'vandenberg-exchange', label: 'Exchange' }],
-  'hangar-s': [{ id: 'integration-hangar', label: 'Integration Hangar' }, { id: 'hangar-af', label: 'Hangar AF' }],
+  'hangar-s': [{ id: 'integration-hangar', label: 'Integration Hangar' }],
   'f15a': [{ id: 'engine-f100-pw', label: 'F100-PW-100 Engine' }],
   'edwards-stair-truck': [{ id: 'lot-f600-stairs', label: 'F-600 Boarding Stairs' }],
   'edwards-support-van': [{ id: 'lot-econoline-base', label: 'Econoline E-350' }],
-  'edwards-crew-van': [{ id: 'lot-econoline-nasa', label: 'Econoline NASA Crew Van' }],
-  'hangar-ae': [{ id: 'hangar-af', label: 'Hangar AF' }]
+  'edwards-crew-van': [{ id: 'lot-econoline-nasa', label: 'Econoline NASA Crew Van' }]
 };

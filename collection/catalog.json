@@ -4361,20 +4361,5 @@
     "revision": "4fa4816b036ff6e2",
     "blurb": "Visit Patrick, Hangars A and B in the Downrange sandbox. The modern airfield layout also appears on earlier sandbox dates.",
     "specs": []
-  },
-  {
-    "id": "hangar-af",
-    "title": "Hangar AF",
-    "detail": "SRB DISASSEMBLY / CAPE CANAVERAL",
-    "group": "facilities",
-    "site": "cape",
-    "year": "",
-    "revision": "818cda64ee6db1a0",
-    "blurb": "Recovered Shuttle boosters came up the river to this slip and were taken apart in the hangar. The hall, doors and slip follow the Historic American Engineering Record survey. The lobby and offices are sandbox inventions.",
-    "specs": [
-      "HAER-surveyed hall",
-      "40-ton bridge crane",
-      "SRB recovery slip"
-    ]
   }
 ]
