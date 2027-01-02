@@ -4103,7 +4103,6 @@ window.DOWNRANGE_DOSSIERS = {
       badge: 'Study 245 figures',
       links: [
         { id: 'crew-apollo-eva', label: 'Apollo Moonwalk Suit' },
-        { id: 'crew-voskhod-berkut', label: 'Voskhod Spacewalk Suit' },
         { id: 'lot-p30-astrovan', label: 'NASA Astrovan' }
       ]
     },

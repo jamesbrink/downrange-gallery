@@ -90,7 +90,7 @@ const spotlightPicks = {
   all: ['sts-1', 'lot-chevelle-sp14', 'edwards-museum', 'gemini-iii-gt-3-molly-brown', 'lot-f100-chassis', 'x29a'],
   aircraft: ['x29a', 'nb52b', 'uh1n', 'kc135q', 'sca905', 'x15a2'],
   spacecraft: ['gemini-iii-gt-3-molly-brown', 'voskhod-2', 'vostok-1', 'apollo-13-aquarius', 'sts-135', 'sts-1'],
-  crew: ['crew-study245-suits', 'crew-study245-duty', 'crew-study245-flight', 'crew-study245-wardrobe', 'crew-apollo-eva', 'crew-voskhod-berkut'],
+  crew: ['crew-study245-suits', 'crew-study245-duty', 'crew-study245-flight', 'crew-study245-wardrobe', 'crew-apollo-eva'],
   ground: ['lot-chevelle-sp14', 'lot-chevelle-wagon', 'lot-d100-sweptline', 'lot-p30-astrovan', 'lot-f550-rescue', 'ksc-crawler'],
   carrier: ['uss-hornet-cvs-12', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'ksc-tug', 'pegasus-barge'],
   facilities: ['edwards-museum', 'ksc-press-site', 'edwards-dining', 'integration-hangar', 'ksc-hq', 'baikonur-site1'],
@@ -158,9 +158,27 @@ const retiredViews = {
   'lot-hmmwv-ambulance': ['hmmwv-ambulance', 'm997', 'maxi-ambulance'],
   'lot-f550-utility': ['f550-utility', 'superduty-utility'],
   'lot-f550-rescue': ['f550-rescue', 'superduty-rescue', 'squad1', 'squad-1'],
-  'crew-study245-suits': ['space-suits', 'astronauts'],
-  'crew-study245-duty': ['base-operations', 'security-forces'],
-  'crew-study245-flight': ['flight-crew', 'pilots'],
+  'crew-study245-suits': [
+    'space-suits', 'astronauts',
+    // Retired 19-joint crew cards
+    'crew-mercury-astronaut', 'crew-mercury-mr-4', 'crew-mercury-ma-6', 'crew-mercury-ma-7',
+    'crew-mercury-ma-8', 'crew-mercury-ma-9', 'crew-mercury-astronaut-f', 'crew-gemini-astronaut',
+    'crew-gemini-astronaut-f', 'crew-apollo-astronaut', 'crew-apollo-astronaut-f', 'crew-cosmonaut-sk1',
+    'crew-cosmonaut-sk2', 'crew-voskhod-berkut', 'crew-shuttle-s1030a'
+  ],
+  'crew-study245-duty': [
+    'base-operations', 'security-forces',
+    // Retired 19-joint crew cards
+    'crew-flight-controller', 'crew-control-engineer', 'crew-pad-technician', 'crew-pad-firefighter',
+    'crew-pad-firefighter-f', 'crew-utility-driver', 'crew-utility-driver-f', 'crew-water-driver',
+    'crew-water-driver-f', 'crew-security-forces', 'crew-security-forces-f', 'crew-pad-technician-f'
+  ],
+  'crew-study245-flight': [
+    'flight-crew', 'pilots',
+    // Retired 19-joint crew cards
+    'crew-jet-pilot', 'crew-jet-pilot-f', 'crew-helicopter-pilot', 'crew-helicopter-pilot-f', 'crew-airlift',
+    'crew-airlift-f', 'crew-naval-aviator', 'crew-naval-aviator-f'
+  ],
   'crew-study245-wardrobe': ['wardrobe', 'hairstyles'],
   'lot-malibu-sedan': ['malibu', 'chevelle', 'gm-abody-sedan', 'lot-gm-abody-sedan'],
   'lot-chevelle-sp14': ['chevelle-sp14', 'sp14', 'sp-14', 'chevelle-police', 'gm-abody-police'],
