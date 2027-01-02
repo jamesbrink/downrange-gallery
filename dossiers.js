@@ -38,7 +38,8 @@ window.DOWNRANGE_DOSSIERS = {
         { id: 'sts-6', label: 'Challenger' },
         { id: 'sts-26', label: 'Discovery' },
         { id: 'sts-135', label: 'Atlantis' },
-        { id: 'sts-134', label: 'Endeavour' }
+        { id: 'sts-134', label: 'Endeavour' },
+        { id: 'engine-rs25', label: 'RS-25 Main Engine' }
       ]
     },
     specs: [
@@ -4796,7 +4797,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'f15a-fit',
         category: 'engine',
         title: 'Two F100 Nozzles in the F-15A',
-        caption: 'The Eagle carries the same tailpipes, linked to this engine. Its outer flaps stay on, as on early F-15As. The engine axis position is estimated.',
+        caption: 'The Eagle carries the same tailpipes, linked to this engine. Early F-15As carried outer flaps over them; the model leaves those off. The engine axis position is estimated.',
         ...photo('engine-f100-pw', 'f15a-fit')
       }
     ]
@@ -5094,6 +5095,701 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('lot-f600-stairs', 'night')
       }
     ]
+  },
+
+  'b1b': {
+    subtitle: '86-0099 · 419th Flight Test Squadron · Edwards',
+    score: '8.5 / 10',
+    scoreNote: 'Two-pass review, 2 January 2027: 8.5 blind and 7.8 against photographs, with no severe faults. Round 1 scored 7.4.',
+    tabs: {
+      macro: { label: 'Panels Up Close', short: 'Panels', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'fly-family · Base Airframe',
+      links: [
+        { id: 'b52h', label: 'B-52H Stratofortress' },
+        { id: 'nb52b', label: 'NB-52B' },
+        { id: 'kc135q', label: 'KC-135Q Stratotanker' }
+      ]
+    },
+    specs: [
+      { label: 'Length', value: '44.5 m (146 ft)' },
+      { label: 'Span', value: '41.8 m at 15°, 24.1 m at 67.5°' },
+      { label: 'Engines', value: 'Four GE F101-GE-102 turbofans with afterburners' },
+      { label: 'Crew', value: 'Two pilots and two systems officers' },
+      { label: 'Bays', value: 'Three, each with an empty rotary launcher' },
+      { label: 'Markings', value: '419th FLTS with the ED tail code, a sandbox pairing for this serial' },
+      { label: 'Review', value: '8.5 / 10 blind, 7.8 against photographs' }
+    ],
+    views: [
+      {
+        id: 'wings-forward',
+        category: 'exterior',
+        title: 'Wings Forward at 15°',
+        caption: 'Fully forward, the wings span 41.8 m, the setting for take-off and landing. Each wing pivots inside the broad fixed glove that blends into the body.',
+        ...photo('b1b', 'wings-forward')
+      },
+      {
+        id: 'wings-swept',
+        category: 'exterior',
+        title: 'Wings Swept Back to 67.5°',
+        caption: 'Swept fully back, the span closes to 24.1 m. Each wing slides in under the glove, and its leading edge runs on in line with the glove’s.',
+        ...photo('b1b', 'wings-swept')
+      },
+      {
+        id: 'wing-glove',
+        category: 'exterior',
+        title: 'Wing Root & Glove Cuff',
+        caption: 'Seen from above the left wing, the fixed glove blends into the body and ends in a contoured lip. The wing root slides in under it, aft of the red glove position lamp, with the left engine pair, the fin and the tailplane beyond.',
+        ...photo('b1b', 'wing-glove')
+      },
+      {
+        id: 'f101-nozzles',
+        category: 'engine',
+        title: 'F101 Nozzles, Engines 3 and 4',
+        caption: 'The right-hand pair of GE F101s ends in nozzles ringed by outer flaps, each with a pressed rib, rivet lines and a lug for its actuator links. Inside each lip, the ribbed afterburner liner catches the light. Service aircraft often fly with these outer flaps removed.',
+        ...photo('b1b', 'f101-nozzles')
+      },
+      {
+        id: 'systems-stations',
+        category: 'cockpit',
+        title: 'Defensive & Offensive Systems Stations',
+        caption: 'Behind the pilots, the defensive systems officer sits on the left and the offensive systems officer on the right. Each faces green systems displays over a keyboard and key panel, with a writing table below. On the aircraft one wide display spans the aisle. The model splits it to leave the aisle open.',
+        ...photo('b1b', 'systems-stations')
+      },
+      {
+        id: 'panel-day',
+        category: 'macro',
+        title: 'Instrument Panel by Day',
+        caption: 'Each pilot has two color displays: a flight display with the horizon over a compass card, and a navigation display. Between them sit the standby horizon, airspeed and altimeter and the vertical engine tapes, under the fire warning panel. The landing gear handle is just below center, and the rudder pedal shafts run beneath.',
+        ...photo('b1b', 'panel-day')
+      },
+      {
+        id: 'panel-night',
+        category: 'macro',
+        title: 'Instrument Panel at Night',
+        caption: 'The same panel with the backlighting on and the cabin floods off. Only the printed scales, legends and display faces glow. The knobs, switches and handles stay dark.',
+        ...photo('b1b', 'panel-night')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Lamps at Night',
+        caption: 'The taxi lamp on the nose leg lights the pavement ahead of the nose wheel. A red beacon glows on top of the body, and the belly beacon tints the pavement red beneath it. Red position lamps burn on the left wingtip and glove, and a small green one on the right wingtip. The formation strips and the slipway lamps on the nose glow pale. Lamp strengths and the night sky light are estimated.',
+        ...photo('b1b', 'night')
+      }
+    ]
+  },
+
+  'f15a': {
+    subtitle: '76-0071 · 71st TFS, 1st TFW, Langley, April 1980 · Compass Ghost Gray',
+    score: '8.4 / 10',
+    scoreNote: 'Two-pass review of all four finishes, R1, 2 January 2027: 8.4 blind and 8.4 against photographs, no severe blockers.',
+    tabs: {
+      engine: { label: 'Twin F100 Nozzles', short: 'Mechanical', icon: 'collection/objects.svg#engine' }
+    },
+    lineage: {
+      badge: 'fly-family · Base Airframe',
+      links: [
+        { id: 'f15a-nasa-dryden', label: 'NASA 835' },
+        { id: 'f15a-edwards-412tw', label: '412th Test Wing' },
+        { id: 'f15a-air-superiority-blue', label: 'Air Superiority Blue' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' }
+      ]
+    },
+    specs: [
+      { label: 'Length', value: '63.75 ft (19.43 m)' },
+      { label: 'Span', value: '42.81 ft (13.05 m)' },
+      { label: 'Height', value: '18.45 ft (5.62 m) to the top of the fins' },
+      { label: 'Engines', value: 'Two F100-PW-100 afterburning turbofans' },
+      { label: 'Seat', value: 'ACES II, assumed refitted by 1980' },
+      { label: 'Family', value: 'Four finishes on one airframe' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Compass Ghost Gray',
+        caption: '76-0071 of the 71st Tactical Fighter Squadron at Langley, in Compass Ghost Gray with the FF code on its fins. Paint and stencil placement are estimates from other Eagles.',
+        ...photo('f15a', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Twin Fins & Stabilators',
+        caption: 'The two upright fins and the all-moving stabilators sit on booms either side of the engines. The narrow red fin band, the Tactical Air Command shield and the black FF follow a 1982 photograph of other 71st squadron Eagles.',
+        ...photo('f15a', 'rear-quarter')
+      },
+      {
+        id: 'planform',
+        category: 'exterior',
+        title: 'Planform From Above',
+        caption: 'The wing spans 13.05 m between its clipped tips, as on the 1974 general arrangement drawing. The speed brake lies closed on the spine behind the cockpit.',
+        ...photo('f15a', 'planform')
+      },
+      {
+        id: 'nozzles',
+        category: 'engine',
+        title: 'Twin F100 Nozzles',
+        caption: 'Both nozzles rest at their closed stop. Early Eagles carried outer flaps over them. The model leaves those off, so each nozzle’s 15 flaps, the seals between them and the rods that work them are in view.',
+        ...photo('f15a', 'nozzles')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Position & Anti-Collision Lamps',
+        caption: 'The red and green wing-tip lamps and the red anti-collision lenses in both wing-root leading edges are lit. The lamp strengths are estimated.',
+        ...photo('f15a', 'night')
+      }
+    ]
+  },
+
+  'f15a-nasa-dryden': {
+    subtitle: '71-0287 as NASA 835 · Dryden Flight Research · Gloss White',
+    score: '8.4 / 10',
+    scoreNote: 'Two-pass review of all four finishes, R1, 2 January 2027: 8.4 blind and 8.4 against photographs, no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Eagle Airframe',
+      links: [
+        { id: 'f15a', label: 'F-15A 76-0071' },
+        { id: 'f15a-edwards-412tw', label: '412th Test Wing' },
+        { id: 'f15a-air-superiority-blue', label: 'Air Superiority Blue' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' }
+      ]
+    },
+    specs: [
+      { label: 'Aircraft', value: 'F-15A 71-0287, NASA 835' },
+      { label: 'Finish', value: 'Gloss white, black anti-glare panel' },
+      { label: 'Nose', value: 'F-15 HIDEC between arrowheads' },
+      { label: 'Cheatline', value: 'Blue and red, not seen in photographs' },
+      { label: 'Not modeled', value: 'Nose boom' },
+      { label: 'Shared', value: 'Airframe, cockpit, seat and gear' },
+      { label: 'Engines', value: 'Two F100-PW-100 afterburning turbofans' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'NASA 835 in Gloss White',
+        caption: 'The white finish, black anti-glare panel, NASA worm and 835 follow NASA photographs of 71-0287. No photograph found shows the blue and red cheatline, and the nose boom is not modeled. The airframe, cockpit, seat, gear and F100 nozzles are the base Eagle’s.',
+        ...photo('f15a-nasa-dryden', 'front-quarter')
+      },
+      {
+        id: 'planform',
+        category: 'exterior',
+        title: 'NASA 835 From Above',
+        caption: 'The black anti-glare panel runs from the radome to the windscreen. The paired black wedges on each wing are invented photo targets, with faint rows of invented pressure-port dots.',
+        ...photo('f15a-nasa-dryden', 'planform')
+      },
+      {
+        id: 'nose',
+        category: 'exterior',
+        title: 'F-15 HIDEC on the Nose',
+        caption: 'The nose legend sits between two arrowheads, as in a 1991 NASA photograph of the aircraft. The cheatline below it is a sandbox addition.',
+        ...photo('f15a-nasa-dryden', 'nose')
+      }
+    ]
+  },
+
+  'f15a-edwards-412tw': {
+    subtitle: '76-0116 · 412th Test Wing, Edwards · Compass Ghost Gray · Sandbox Scheme',
+    score: '8.4 / 10',
+    scoreNote: 'Two-pass review of all four finishes, R1, 2 January 2027: 8.4 blind and 8.4 against photographs, no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Eagle Airframe',
+      links: [
+        { id: 'f15a', label: 'F-15A 76-0071' },
+        { id: 'f15a-nasa-dryden', label: 'NASA 835' },
+        { id: 'f15a-air-superiority-blue', label: 'Air Superiority Blue' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' }
+      ]
+    },
+    specs: [
+      { label: 'Aircraft', value: 'F-15A 76-0116' },
+      { label: 'Code', value: 'ED, 412 TW on the fin band' },
+      { label: 'Finish', value: 'Compass Ghost grays' },
+      { label: 'Orange', value: 'Fin, wing-tip and stabilator bands, unverified' },
+      { label: 'Shared', value: 'Airframe, cockpit, seat and gear' },
+      { label: 'Engines', value: 'Two F100-PW-100 afterburning turbofans' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: '412th Test Wing Eagle',
+        caption: 'The Compass Ghost grays carry the ED code of Edwards and AIR FORCE FLIGHT TEST CENTER on the nose. The orange bands follow the first YF-15A’s test panels. No photograph found shows them on a gray Eagle. The airframe, cockpit, seat, gear and F100 nozzles are the base Eagle’s.',
+        ...photo('f15a-edwards-412tw', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Orange Bands on the Tips',
+        caption: 'Orange bands cross the fin tops, wing tips and stabilator tips. The fin reads ED and AF 76 116.',
+        ...photo('f15a-edwards-412tw', 'rear-quarter')
+      },
+      {
+        id: 'fin',
+        category: 'exterior',
+        title: 'ED Code & Orange Tips',
+        caption: '412 TW is lettered in white on the orange fin band, over the black ED code and the serial. The stabilator tip is orange too.',
+        ...photo('f15a-edwards-412tw', 'fin')
+      }
+    ]
+  },
+
+  'f15a-air-superiority-blue': {
+    subtitle: 'YF-15A 71-0280 Finish · Edwards, 1972 · Air Superiority Blue',
+    score: '8.4 / 10',
+    scoreNote: 'Two-pass review of all four finishes, R1, 2 January 2027: 8.4 blind and 8.4 against photographs, no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Eagle Airframe',
+      links: [
+        { id: 'f15a', label: 'F-15A 76-0071' },
+        { id: 'f15a-nasa-dryden', label: 'NASA 835' },
+        { id: 'f15a-edwards-412tw', label: '412th Test Wing' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' }
+      ]
+    },
+    specs: [
+      { label: 'Aircraft', value: 'YF-15A 71-0280' },
+      { label: 'Finish', value: 'Air Superiority Blue, FS 35450' },
+      { label: 'Titles', value: 'USAF, F-15 and McDonnell Douglas' },
+      { label: 'Left off', value: 'Orange test panels' },
+      { label: 'Not modeled', value: 'Nose boom and square wing tips' },
+      { label: 'Shared', value: 'Airframe, cockpit, seat and gear' },
+      { label: 'Engines', value: 'Two F100-PW-100 afterburning turbofans' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: '71-0280 in Air Superiority Blue',
+        caption: 'The first YF-15A flew from Edwards in this blue. Its orange test panels are left off, and its nose boom and square early wing tips are not modeled. The airframe, cockpit, seat, gear and F100 nozzles are the base Eagle’s.',
+        ...photo('f15a-air-superiority-blue', 'front-quarter')
+      },
+      {
+        id: 'planform',
+        category: 'exterior',
+        title: '71-0280 From Above',
+        caption: 'USAF is lettered across the right wing and the national insignia sits on the left one. The orange test panels are left off.',
+        ...photo('f15a-air-superiority-blue', 'planform')
+      },
+      {
+        id: 'nose',
+        category: 'exterior',
+        title: 'USAF & F-15 on the Nose',
+        caption: 'The F-15 and McDonnell Douglas titles and a large USAF run ahead of the national insignia.',
+        ...photo('f15a-air-superiority-blue', 'nose')
+      }
+    ]
+  },
+
+  'engine-f1': {
+    subtitle: 'F-1 Kerosene & Liquid-Oxygen Engine · Saturn V S-IC · Bare Museum Finish',
+    score: '8.7 / 10',
+    scoreNote: 'Two-pass review, 2 January 2027: 8.7 blind and 8.6 against photographs. The first round scored 4.5.',
+    tabs: {
+      engine: { label: 'Close-Ups & Saturn V Center', short: 'Mechanical', icon: 'collection/objects.svg#engine' }
+    },
+    lineage: {
+      badge: 'fly-family · Shared Engine',
+      links: [
+        { id: 'engine-j2', label: 'J-2 Engine' },
+        { id: 'apollo-11', label: 'Saturn V AS-506' },
+        { id: 'apollo-13', label: 'Saturn V AS-508' },
+        { id: 'engine-rs25', label: 'RS-25 Engine' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' },
+        { id: 'engine-j58-p4', label: 'J58 Turbojet' }
+      ]
+    },
+    specs: [
+      { label: 'Type', value: 'Kerosene and liquid-oxygen booster engine' },
+      { label: 'Length', value: '230 in (5.84 m) overall' },
+      { label: 'Exit', value: '140 in inside, 147 in over the aft hatband' },
+      { label: 'Expansion', value: '10:1 at the chamber joint, 16:1 at the exit' },
+      { label: 'Dry weight', value: 'About 18,500 lb' },
+      { label: 'Installed', value: 'Five in each Saturn V S-IC' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Bare F-1, Turbopump Side',
+        caption: 'The turbopump stands beside the chamber, with the heat exchanger below it. Brazed tubes form the chamber down to the bolted-on nozzle extension. The actuator tops pin to the stage, not shown here.',
+        ...photo('engine-f1', 'front-quarter')
+      },
+      {
+        id: 'actuator-side',
+        category: 'exterior',
+        title: 'Gimbal Actuator Side',
+        caption: 'Two gimbal actuators reach down this side to lugs on welded struts. They belong to the stage, and the fixed centre engine had none.',
+        ...photo('engine-f1', 'actuator-side')
+      },
+      {
+        id: 'turbopump',
+        category: 'engine',
+        title: 'Turbopump & Interface Panel',
+        caption: 'The turbopump carries its oxygen pump on top, the kerosene pump below it and the turbine at the bottom, above the heat exchanger. The riveted panel on top closed the gap to the stage’s heat shield.',
+        ...photo('engine-f1', 'turbopump')
+      },
+      {
+        id: 'exhaust',
+        category: 'engine',
+        title: 'Inverted Y & Exhaust Manifold',
+        caption: 'Below the heat exchanger, its bellows lead into an inverted Y that splits the turbine exhaust into the manifold ring. The ring feeds the gas into the nozzle extension to cool its inner wall.',
+        ...photo('engine-f1', 'exhaust')
+      },
+      {
+        id: 'ksc-sic',
+        category: 'engine',
+        title: 'Five F-1s Under S-IC-T',
+        caption: 'At the Apollo/Saturn V Center, the S-IC-T test stage lies on its side with five bare F-1s at its tail. The display piers are simplified.',
+        ...photo('engine-f1', 'ksc-sic')
+      }
+    ]
+  },
+
+  'engine-j2': {
+    subtitle: 'J-2 Liquid-Hydrogen & Liquid-Oxygen Engine · Saturn V Upper Stages',
+    score: '8.7 / 10',
+    scoreNote: 'Two-pass review, 2 January 2027: 8.7 blind and 8.6 against photographs. The first round scored 4.5.',
+    tabs: {
+      engine: { label: 'Close-Ups & Saturn V Center', short: 'Mechanical', icon: 'collection/objects.svg#engine' }
+    },
+    lineage: {
+      badge: 'fly-family · Shared Engine',
+      links: [
+        { id: 'engine-f1', label: 'F-1 Engine' },
+        { id: 'apollo-11', label: 'Saturn V AS-506' },
+        { id: 'apollo-13', label: 'Saturn V AS-508' },
+        { id: 'engine-rs25', label: 'RS-25 Engine' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' },
+        { id: 'engine-j58-p4', label: 'J58 Turbojet' }
+      ]
+    },
+    specs: [
+      { label: 'Type', value: 'Liquid-hydrogen and liquid-oxygen engine' },
+      { label: 'Length', value: '133 in (3.38 m) overall' },
+      { label: 'Exit', value: '77 in inside, 80.75 in over the exit ring' },
+      { label: 'Expansion', value: '27.5:1' },
+      { label: 'Thrust', value: '230,000 lbf rating' },
+      { label: 'Installed', value: 'Five in the S-II, one in the S-IVB' },
+      { label: 'Review', value: '8.7 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Fuel Pump & Control Side',
+        caption: 'The hydrogen pump stands beside the chamber with its foam-covered discharge duct. The electrical control and instrument packages hang on the chamber beside it.',
+        ...photo('engine-j2', 'front-quarter')
+      },
+      {
+        id: 'start-tank-side',
+        category: 'exterior',
+        title: 'Start Tank Side',
+        caption: 'The pale sphere on this side is the start tank. On the right, the oxygen pump’s flat scroll sits under its inlet bellows.',
+        ...photo('engine-j2', 'start-tank-side')
+      },
+      {
+        id: 'turbopumps',
+        category: 'engine',
+        title: 'Inlet Bellows, Hydrogen Pump & Foam Duct',
+        caption: 'Both propellants enter through ducts with flexible bellows, linked by clevis struts. Below the nearer one, the hydrogen pump sends its fuel down a foam-covered duct to the main fuel valve.',
+        ...photo('engine-j2', 'turbopumps')
+      },
+      {
+        id: 'nozzle',
+        category: 'engine',
+        title: 'Tube-Wall Nozzle',
+        caption: 'Brazed stainless-steel tubes form the bell, held by hat bands. Hydrogen enters at the lower ring and cools the wall on its way to the injector.',
+        ...photo('engine-j2', 'nozzle')
+      },
+      {
+        id: 'ksc-sii',
+        category: 'engine',
+        title: 'Five J-2s Under S-II-14',
+        caption: 'At the Apollo/Saturn V Center, the S-II-14 stage lies on its side with five J-2s at its tail. The display piers are simplified, and the engines’ hat-band insulation is not modelled.',
+        ...photo('engine-j2', 'ksc-sii')
+      }
+    ]
+  },
+
+  'engine-rs25': {
+    subtitle: 'RS-25 Space Shuttle Main Engine · STS-1 Configuration',
+    score: '8.4 / 10',
+    scoreNote: 'Two-pass review, 2 January 2027: 8.4 blind and 8.2 against photographs. These are the engine\'s own scores within a 59-plate review of the Shuttle hardware and fleet.',
+    tabs: {
+      engine: { label: 'Close-Ups', short: 'Mechanical', icon: 'collection/objects.svg#engine' }
+    },
+    lineage: {
+      badge: 'fly-family · Shared Engine',
+      links: [
+        { id: 'sts-1', label: 'Columbia' },
+        { id: 'sts-6', label: 'Challenger' },
+        { id: 'sts-26', label: 'Discovery' },
+        { id: 'sts-134', label: 'Endeavour' },
+        { id: 'sts-135', label: 'Atlantis' },
+        { id: 'engine-f1', label: 'F-1 Engine' },
+        { id: 'engine-j2', label: 'J-2 Engine' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' }
+      ]
+    },
+    specs: [
+      { label: 'Type', value: 'Hydrogen and oxygen, two preburners' },
+      { label: 'Thrust', value: '470,000 lb vacuum, 375,000 lb sea level' },
+      { label: 'Throttle', value: '65 to 109 % of rated power' },
+      { label: 'Injector', value: '600 elements, ring and five radial baffles' },
+      { label: 'Installed', value: 'Three in each orbiter’s tail' },
+      { label: 'Powerhead', value: 'Layout estimated from photographs' },
+      { label: 'Review', value: '8.4 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'three-quarter',
+        category: 'exterior',
+        title: 'Fuel Side on the Nozzle Lip',
+        caption: 'The engine stands on the lip of its nozzle. On this fuel side, the fuel inlet duct curves down beside the finned controller. Dark insulation and bright bands wrap the bell.',
+        ...photo('engine-rs25', 'three-quarter')
+      },
+      {
+        id: 'upper-side',
+        category: 'exterior',
+        title: 'Upper Side & Transfer Duct',
+        caption: 'This side faces up when the engine is installed. The two propellant inlet ducts cross the powerhead, and a transfer duct, slimmer than the inlet ducts, bends down the bell to its steerhorn near the lip.',
+        ...photo('engine-rs25', 'upper-side')
+      },
+      {
+        id: 'powerhead',
+        category: 'engine',
+        title: 'Powerhead: Preburners & Turbopumps',
+        caption: 'Two preburners stand on the hot-gas manifold, each above its high-pressure turbopump. The inlet ducts run down either side to the low-pressure pumps, and a sleeve of insulation covers the oxygen duct. The layout is estimated from photographs.',
+        ...photo('engine-rs25', 'powerhead')
+      },
+      {
+        id: 'throat',
+        category: 'engine',
+        title: 'Throat Rings & Main Fuel Valve',
+        caption: 'The nozzle’s coolant lines end in the lower ring, each in a bolted boss. The high-pressure fuel duct runs through the main fuel valve into the upper ring, and a branch from the valve feeds the lower one. The coolant control valve sits on the upper ring at left.',
+        ...photo('engine-rs25', 'throat')
+      },
+      {
+        id: 'steerhorn',
+        category: 'engine',
+        title: 'Transfer Duct & Steerhorn',
+        caption: 'Bolted saddles hold this transfer duct to the bands, and an S-bend in it spans three of them. Near the lip it splits at a steerhorn into two legs that turn down into the inlet ring. Drain lines run beside it.',
+        ...photo('engine-rs25', 'steerhorn')
+      },
+      {
+        id: 'injector',
+        category: 'engine',
+        title: 'Main Injector Through the Throat',
+        caption: 'With the engine laid on its side, the view runs up the nozzle to the copper throat, which frames the injector face. A ring baffle and five radial baffles divide it. Its 600 elements are documented; their layout is estimated.',
+        ...photo('engine-rs25', 'injector')
+      }
+    ]
+  },
+
+  'northrop-t-38a-talon-nasa-915': {
+    subtitle: 'NASA 915 · 65-10357 · Patrick AFB Scheme, 1969',
+    score: '8.5 / 10',
+    scoreNote: 'Two-pass review of the T-38 family, 2 January 2027: 8.5 blind and 8.0 against photographs, with no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Base Airframe',
+      links: [
+        { id: 't38n-nasa-901', label: 'T-38N NASA 901' },
+        { id: 't38a-edwards-tps', label: 'T-38A Test Pilot School' },
+        { id: 'at38b-aggressor', label: 'AT-38B 65-10450' },
+        { id: 'f5f', label: 'F-5F Tiger II' }
+      ]
+    },
+    specs: [
+      { label: 'Length', value: '46 ft 4 in, probe to exhaust' },
+      { label: 'Span', value: '25 ft 3 in' },
+      { label: 'Height', value: '12 ft 11 in to the fin' },
+      { label: 'Engines', value: 'Two J85-GE-5, 2,900 lbf each at maximum' },
+      { label: 'Fuel', value: '583 US gal usable' },
+      { label: 'Family', value: 'Four schemes on one airframe' },
+      { label: 'Review', value: '8.5 / 10 blind, 8.0 against photographs' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter',
+        caption: 'NASA 915 in the scheme photographed at Patrick Air Force Base in 1969: white overall, with a dark nose crown, a striped probe and NASA emblems on the nose and fin. The travel pod hangs on the centreline pylon.',
+        ...photo('northrop-t-38a-talon-nasa-915', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Three-Quarter',
+        caption: 'NASA and 915 sit under the fin emblem. Two orange-red lines mark the engine bay joint ahead of the twin tailpipes, and the fuselage narrows at the wing and swells again over the engines.',
+        ...photo('northrop-t-38a-talon-nasa-915', 'rear-quarter')
+      },
+      {
+        id: 'above',
+        category: 'exterior',
+        title: 'From Above',
+        caption: 'Seen from above, the thin wing spans 25 ft 3 in on an aircraft 46 ft 4 in long. The two hoods close over the cockpits one behind the other.',
+        ...photo('northrop-t-38a-talon-nasa-915', 'above')
+      },
+      {
+        id: 'cockpits',
+        category: 'cockpit',
+        title: 'Tandem Cockpits Through the Hoods',
+        caption: 'The student sits ahead and the instructor behind, each on an ejection seat with a red headrest under a hood of its own. A fixed arch separates the two cockpits.',
+        ...photo('northrop-t-38a-talon-nasa-915', 'cockpits')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Position Lights & Beacons at Night',
+        caption: 'The red position lights beside the nose and on the port wingtip face the camera, with the small green one on the far wingtip. The red beacon tops the fin, above the white tail light on its trailing edge. The second beacon, out of sight under the fuselage, lights the nose of the travel pod red, and the white belly light glints on top of the pod. The lamp strengths are estimated.',
+        ...photo('northrop-t-38a-talon-nasa-915', 'night')
+      }
+    ]
+  },
+
+  't38n-nasa-901': {
+    subtitle: 'N901NA · NASA Band Scheme · 1969 Analogue Cockpit',
+    score: '8.5 / 10',
+    scoreNote: 'Two-pass review of the T-38 family, 2 January 2027: 8.5 blind and 8.0 against photographs, with no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Talon Airframe',
+      links: [
+        { id: 'northrop-t-38a-talon-nasa-915', label: 'T-38A NASA 915' },
+        { id: 't38a-edwards-tps', label: 'T-38A Test Pilot School' },
+        { id: 'at38b-aggressor', label: 'AT-38B 65-10450' },
+        { id: 'f5f', label: 'F-5F Tiger II' }
+      ]
+    },
+    specs: [
+      { label: 'Tail', value: 'NASA 901 · N901NA' },
+      { label: 'Scheme', value: 'White, dark blue band, light blue pinstripes' },
+      { label: 'Cockpit', value: '1969 analogue panels, T-38N avionics not modelled' },
+      { label: 'Length', value: '46 ft 4 in, probe to exhaust' },
+      { label: 'Span', value: '25 ft 3 in' },
+      { label: 'Height', value: '12 ft 11 in to the fin' },
+      { label: 'Engines', value: 'Two J85-GE-5, 2,900 lbf each at maximum' },
+      { label: 'Review', value: '8.5 / 10 blind, 8.0 against photographs' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'NASA 901, Front Three-Quarter',
+        caption: 'White with the dark blue band and light blue pinstripes of NASA’s later fleet, a NASA emblem on the nose and N901NA aft. Airframe, cockpits and landing gear are shared with NASA 915.',
+        ...photo('t38n-nasa-901', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'NASA 901, Rear Three-Quarter',
+        caption: 'The band runs the length of the fuselage, under the fin with its emblem, NASA and 901.',
+        ...photo('t38n-nasa-901', 'rear-quarter')
+      },
+      {
+        id: 'markings',
+        category: 'exterior',
+        title: 'NASA 901, Aft Fuselage & Fin',
+        caption: 'The flag above the fin emblem is a sandbox addition. No photograph of N901NA has been found, so the band, the registration and the fin lettering follow other NASA jets.',
+        ...photo('t38n-nasa-901', 'markings')
+      }
+    ]
+  },
+
+  't38a-edwards-tps': {
+    subtitle: '64-13197 · USAF Test Pilot School · Interpreted Scheme',
+    score: '8.5 / 10',
+    scoreNote: 'Two-pass review of the T-38 family, 2 January 2027: 8.5 blind and 8.0 against photographs, with no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Talon Airframe',
+      links: [
+        { id: 'northrop-t-38a-talon-nasa-915', label: 'T-38A NASA 915' },
+        { id: 't38n-nasa-901', label: 'T-38N NASA 901' },
+        { id: 'at38b-aggressor', label: 'AT-38B 65-10450' },
+        { id: 'f5f', label: 'F-5F Tiger II' }
+      ]
+    },
+    specs: [
+      { label: 'Tail', value: 'ED · AF 64 · 197' },
+      { label: 'Scheme', value: 'White and fluorescent orange, interpreted' },
+      { label: 'Length', value: '46 ft 4 in, probe to exhaust' },
+      { label: 'Span', value: '25 ft 3 in' },
+      { label: 'Height', value: '12 ft 11 in to the fin' },
+      { label: 'Engines', value: 'Two J85-GE-5, 2,900 lbf each at maximum' },
+      { label: 'Review', value: '8.5 / 10 blind, 8.0 against photographs' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Test Pilot School, Front Three-Quarter',
+        caption: 'Fluorescent orange on the nose, wingtips and fin cap, with a blue and orange lightning stripe. Airframe, cockpits and landing gear are shared with NASA 915.',
+        ...photo('t38a-edwards-tps', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Test Pilot School, Rear Three-Quarter',
+        caption: 'U.S. AIR FORCE is lettered behind the hoods, with USAF on the starboard wing. The layout is an interpretation: no photograph of 64-13197 in this scheme has been found.',
+        ...photo('t38a-edwards-tps', 'rear-quarter')
+      },
+      {
+        id: 'markings',
+        category: 'exterior',
+        title: 'Test Pilot School, Aft Fuselage & Fin',
+        caption: 'The fin carries the ED tail code over AF 64 and 197, under the orange cap. USAF TEST PILOT SCHOOL runs above the stripe, ahead of the fuselage insignia.',
+        ...photo('t38a-edwards-tps', 'markings')
+      }
+    ]
+  },
+
+  'at38b-aggressor': {
+    subtitle: '65-10450 · HM Two-Tone Grey · Estimated Pattern',
+    score: '8.5 / 10',
+    scoreNote: 'Two-pass review of the T-38 family, 2 January 2027: 8.5 blind and 8.0 against photographs, with no severe blockers.',
+    lineage: {
+      badge: 'fly-family · Talon Airframe',
+      links: [
+        { id: 'northrop-t-38a-talon-nasa-915', label: 'T-38A NASA 915' },
+        { id: 't38n-nasa-901', label: 'T-38N NASA 901' },
+        { id: 't38a-edwards-tps', label: 'T-38A Test Pilot School' },
+        { id: 'f5f', label: 'F-5F Tiger II' }
+      ]
+    },
+    specs: [
+      { label: 'Tail', value: 'HM · AF 65 · 450' },
+      { label: 'Scheme', value: 'Two greys, estimated edge and tones' },
+      { label: 'Not modelled', value: 'Gunsight, gun camera, practice dispenser' },
+      { label: 'Length', value: '46 ft 4 in, probe to exhaust' },
+      { label: 'Span', value: '25 ft 3 in' },
+      { label: 'Height', value: '12 ft 11 in to the fin' },
+      { label: 'Engines', value: 'Two J85-GE-5, 2,900 lbf each at maximum' },
+      { label: 'Review', value: '8.5 / 10 blind, 8.0 against photographs' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'AT-38B, Front Three-Quarter',
+        caption: 'Two greys with a soft wavy edge, toned-down insignia and nose number 50. The tones, edge and number are estimates. Airframe, cockpits and landing gear are shared with NASA 915.',
+        ...photo('at38b-aggressor', 'front-quarter')
+      },
+      {
+        id: 'markings',
+        category: 'exterior',
+        title: 'AT-38B, Aft Fuselage & Fin',
+        caption: 'The fin carries the HM tail code over AF 65 and 450 in near-black, with a toned-down insignia on the fuselage below.',
+        ...photo('at38b-aggressor', 'markings')
+      }
+    ]
   }
 };
 
@@ -5109,7 +5805,9 @@ window.DOWNRANGE_FAMILIES = [
   ['lot-malibu-sedan', 'lot-chevelle-sp14', 'lot-chevelle-wagon'],
   ['lot-f550-chassis', 'lot-f550-utility', 'lot-f550-rescue'],
   ['lot-econoline-base', 'lot-econoline-nasa', 'lot-econoline-usaf'],
-  ['lot-f600-chassis', 'lot-f600-stake', 'lot-f600-stairs']
+  ['lot-f600-chassis', 'lot-f600-stake', 'lot-f600-stairs'],
+  ['f15a', 'f15a-nasa-dryden', 'f15a-edwards-412tw', 'f15a-air-superiority-blue'],
+  ['northrop-t-38a-talon-nasa-915', 't38n-nasa-901', 't38a-edwards-tps', 'at38b-aggressor']
 ];
 
 // Related models for cards that have no dossier of their own.
@@ -5135,7 +5833,12 @@ window.DOWNRANGE_RELATED = {
   'ksc-lcc': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-vab', label: 'Vehicle Assembly Building' }],
   'vandenberg-airfield': [{ id: 'vandenberg-tower', label: 'Control Tower' }, { id: 'vandenberg-ops', label: 'Base Operations' }, { id: 'vandenberg-fire-station', label: 'Fire Station 1' }, { id: 'vandenberg-exchange', label: 'Exchange' }],
   'hangar-s': [{ id: 'integration-hangar', label: 'Integration Hangar' }],
-  'f15a': [{ id: 'engine-f100-pw', label: 'F100-PW-100 Engine' }],
+  'sts-6': [{ id: 'engine-rs25', label: 'RS-25 Main Engine' }],
+  'sts-26': [{ id: 'engine-rs25', label: 'RS-25 Main Engine' }],
+  'sts-134': [{ id: 'engine-rs25', label: 'RS-25 Main Engine' }],
+  'sts-135': [{ id: 'engine-rs25', label: 'RS-25 Main Engine' }],
+  'apollo-11': [{ id: 'engine-f1', label: 'F-1 Engine' }, { id: 'engine-j2', label: 'J-2 Engine' }],
+  'apollo-13': [{ id: 'engine-f1', label: 'F-1 Engine' }, { id: 'engine-j2', label: 'J-2 Engine' }],
   'edwards-stair-truck': [{ id: 'lot-f600-stairs', label: 'F-600 Boarding Stairs' }],
   'edwards-support-van': [{ id: 'lot-econoline-base', label: 'Econoline E-350' }],
   'edwards-crew-van': [{ id: 'lot-econoline-nasa', label: 'Econoline NASA Crew Van' }]

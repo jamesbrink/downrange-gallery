@@ -119,15 +119,15 @@
   },
   {
     "id": "northrop-t-38a-talon-nasa-915",
-    "title": "Northrop T-38A",
-    "detail": "TALON / NASA 915",
+    "title": "Northrop T-38A Talon",
+    "detail": "NASA 915 / PATRICK AFB 1969",
     "group": "aircraft",
     "year": "",
-    "revision": "e118072c8c2e0ae1",
-    "blurb": "Photographs taken at Patrick Air Force Base in 1969 guided the paint scheme on this astronaut trainer. The two pilots sit in line under separate canopies.",
+    "revision": "c133cc96aac52a0a",
+    "blurb": "Photographs taken at Patrick Air Force Base in 1969 guided the white scheme, dark nose crown and NASA emblems of this astronaut trainer. Student and instructor sit in line under separate hoods.",
     "specs": [
       "NASA 915",
-      "Twin jets",
+      "Twin J85 engines",
       "Tandem seats"
     ]
   },
@@ -221,7 +221,7 @@
     "detail": "71ST TFS / LANGLEY",
     "group": "aircraft",
     "year": "",
-    "revision": "71949687d6d782ff",
+    "revision": "cc2a64e3e9c41036",
     "blurb": "A reinforcing bow crosses the canopy behind the single pilot. The space aft of the seat houses equipment. The 71st Tactical Fighter Squadron markings are a reconstruction.",
     "specs": [
       "FF 76-0071, estimated markings",
@@ -1365,6 +1365,48 @@
       "17 ft 10 in long",
       "Six bypass ducts",
       "24-leaf nozzle"
+    ]
+  },
+  {
+    "id": "engine-f1",
+    "title": "Rocketdyne F-1",
+    "detail": "Saturn V S-IC engine / Museum finish",
+    "group": "misc",
+    "year": "",
+    "revision": "854fba5c3903bc17",
+    "blurb": "Five F-1 engines lifted every Saturn V off the pad. This one has no flight insulation, as museums show it, so the turbopump, heat exchanger and brazed tube-wall chamber are in view. The tops of its two gimbal actuators pin to the stage, which is not shown.",
+    "specs": [
+      "Saturn V S-IC",
+      "230 in tall",
+      "Bare museum finish"
+    ]
+  },
+  {
+    "id": "engine-j2",
+    "title": "Rocketdyne J-2",
+    "detail": "Saturn V upper-stage engine",
+    "group": "misc",
+    "year": "",
+    "revision": "a2d0dec0ff5506a2",
+    "blurb": "The J-2 burned liquid hydrogen and oxygen in the upper stages of the Saturn V and Saturn IB. Bellows ducts, the hydrogen pump, a foam-covered duct and the start tank sit above its tube-wall nozzle. The tops of its gimbal actuators pin to the stage, which is not shown.",
+    "specs": [
+      "Saturn V S-II and S-IVB",
+      "Liquid hydrogen and oxygen",
+      "133 in tall"
+    ]
+  },
+  {
+    "id": "engine-rs25",
+    "title": "Rocketdyne RS-25",
+    "detail": "Space Shuttle Main Engine / STS-1",
+    "group": "misc",
+    "year": "1981",
+    "revision": "23669270b67c8130",
+    "blurb": "Three of these engines sit in the tail of every Space Shuttle orbiter. This one stands on the lip of its nozzle. The nozzle, chamber and injector follow Columbia’s engines for STS-1, and the pumps and ducts above them are placed from photographs.",
+    "specs": [
+      "Space Shuttle Main Engine",
+      "Three per orbiter",
+      "470,000 lb vacuum thrust"
     ]
   },
   {
@@ -3852,6 +3894,104 @@
       "Four JT9D engines",
       "59.64 m span",
       "18 wheels"
+    ]
+  },
+  {
+    "id": "b1b",
+    "title": "Rockwell B-1B Lancer",
+    "detail": "419TH FLTS / 86-0099",
+    "group": "aircraft",
+    "year": "",
+    "revision": "ecfdb20d8b542bc7",
+    "blurb": "The 419th Flight Test Squadron’s 86-0099 stands on its gear with the wings forward at 15°, the setting for take-off and landing. Its fin carries the ED tail code.",
+    "specs": [
+      "86-0099, Edwards markings",
+      "Four F101 engines",
+      "Wings sweep 15° to 67.5°"
+    ]
+  },
+  {
+    "id": "f15a-nasa-dryden",
+    "title": "McDonnell Douglas F-15A Eagle",
+    "detail": "NASA 835 / HIDEC",
+    "group": "aircraft",
+    "year": "",
+    "revision": "ff45d5ab400c9543",
+    "blurb": "NASA Dryden flew 71-0287 as NASA 835, with F-15 HIDEC on its nose. This gloss white finish adds a blue and red cheatline that no photograph shows and leaves off the nose boom. The airframe, cockpit, seat and gear are the base Eagle’s.",
+    "specs": [
+      "NASA 835, 71-0287",
+      "Two F100 engines",
+      "Gloss white"
+    ]
+  },
+  {
+    "id": "f15a-edwards-412tw",
+    "title": "McDonnell Douglas F-15A Eagle",
+    "detail": "412TH TW / ED 76-116",
+    "group": "aircraft",
+    "year": "",
+    "revision": "740fa254229c6c3b",
+    "blurb": "A sandbox scheme for 76-0116 of the 412th Test Wing at Edwards, with the ED code. Its orange bands follow the first YF-15A’s test panels and are unverified on a gray Eagle. The airframe, cockpit, seat and gear are the base Eagle’s.",
+    "specs": [
+      "ED 76-0116",
+      "Two F100 engines",
+      "Orange bands, unverified"
+    ]
+  },
+  {
+    "id": "f15a-air-superiority-blue",
+    "title": "McDonnell Douglas YF-15A Eagle",
+    "detail": "AIR SUPERIORITY BLUE / 71-0280",
+    "group": "aircraft",
+    "year": "",
+    "revision": "856af6a4501a7a68",
+    "blurb": "The first YF-15A, 71-0280, flew from Edwards in 1972 in Air Superiority Blue with McDonnell Douglas titles. Its orange test panels are left off, and its nose boom and square wing tips are not modeled. The airframe, cockpit, seat and gear are the base Eagle’s.",
+    "specs": [
+      "YF-15A 71-0280",
+      "Two F100 engines",
+      "Air Superiority Blue"
+    ]
+  },
+  {
+    "id": "t38n-nasa-901",
+    "title": "Northrop T-38N Talon",
+    "detail": "NASA 901 / N901NA",
+    "group": "aircraft",
+    "year": "",
+    "revision": "0048b2fbde12fcb9",
+    "blurb": "N901NA wears the dark blue band and light blue pinstripes of NASA’s later astronaut trainers. It shares the NASA 915 model’s airframe, gear and analogue cockpits, without the T-38N avionics.",
+    "specs": [
+      "NASA 901, N901NA",
+      "Twin J85 engines",
+      "Dark blue band"
+    ]
+  },
+  {
+    "id": "t38a-edwards-tps",
+    "title": "Northrop T-38A Talon",
+    "detail": "USAF TPS / ED 64-197",
+    "group": "aircraft",
+    "year": "",
+    "revision": "a33bb2892c6303c5",
+    "blurb": "An interpretation of a USAF Test Pilot School scheme at Edwards, in white and fluorescent orange with the ED tail code. It shares the airframe, tandem cockpits and gear of the NASA 915 model.",
+    "specs": [
+      "64-13197",
+      "ED tail code",
+      "Tandem seats"
+    ]
+  },
+  {
+    "id": "at38b-aggressor",
+    "title": "Northrop AT-38B Talon",
+    "detail": "479TH TTW / HM 65-10450",
+    "group": "aircraft",
+    "year": "",
+    "revision": "8120932fee4bcfe8",
+    "blurb": "Holloman’s 479th Tactical Training Wing flew AT-38Bs to give new fighter pilots lead-in training. This grey scheme is estimated. It carries the travel pod on the centreline; the gunsight and practice dispenser are not modelled.",
+    "specs": [
+      "65-10450",
+      "HM tail code",
+      "Two-tone grey"
     ]
   },
   {
