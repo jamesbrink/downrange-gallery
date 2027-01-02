@@ -4797,7 +4797,7 @@ window.DOWNRANGE_DOSSIERS = {
         id: 'f15a-fit',
         category: 'engine',
         title: 'Two F100 Nozzles in the F-15A',
-        caption: 'The Eagle carries the same tailpipes, linked to this engine. Early F-15As carried outer flaps over them; the model leaves those off. The engine axis position is estimated.',
+        caption: 'Twin F100-PW nozzles installed in the F-15A, with the port nozzle open and the starboard nozzle closed. Early Eagles fitted removable outer fairing flaps over the actuators; with those omitted, the 15 divergent flaps, seals, and linkage rods remain visible. Engine centerline placement is estimated.',
         ...photo('engine-f100-pw', 'f15a-fit')
       }
     ]
