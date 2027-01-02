@@ -94,7 +94,7 @@ const spotlightPicks = {
   ground: ['lot-chevelle-sp14', 'lot-chevelle-wagon', 'lot-d100-sweptline', 'lot-p30-astrovan', 'lot-f550-rescue', 'ksc-crawler'],
   carrier: ['uss-hornet-cvs-12', 'uss-lake-champlain-cvs-39-starboard-bow', 'uss-randolph-cvs-15-starboard-bow', 'uss-noa-dd-841', 'ksc-tug', 'pegasus-barge'],
   facilities: ['edwards-museum', 'ksc-press-site', 'edwards-dining', 'integration-hangar', 'ksc-hq', 'baikonur-site1'],
-  misc: ['aircraft-ordnance', 'lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall', 'tank-cart-lc-5-single-axle']
+  misc: ['aircraft-ordnance', 'engine-f100-pw', 'engine-j58-p4', 'lox-topping-trailer-lc-5-liquid-oxygen', 'mobile-searchlight-lc-5-60-inch-carbon-arc', 'emergency-shower-lc-5-mobile-stall']
 };
 
 // The crew shelf is filed by job. Each section opens with its group portrait.

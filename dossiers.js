@@ -2085,9 +2085,12 @@ window.DOWNRANGE_DOSSIERS = {
   },
 
   'gemini-iii-gt-3-molly-brown': {
-    subtitle: 'GT-3 "Molly Brown" & Titan II GLV-3 · Revision 31 Cycles Archive',
+    subtitle: 'GT-3 "Molly Brown" & Titan II GLV-3 · Revision 31',
     score: '9.0 / 10',
-    scoreNote: 'Blind photorealism review across exterior, engines & cockpit',
+    scoreNote: 'Blind review of revision 31, 31 December 2026, across exterior, engines and cockpit. Revision 30 scored 8.4.',
+    tabs: {
+      macro: { label: 'Panels Up Close', short: 'Panels', icon: 'collection/objects.svg#inspect' }
+    },
     lineage: {
       badge: 'Gemini Program Lineage',
       links: [
@@ -2099,80 +2102,80 @@ window.DOWNRANGE_DOSSIERS = {
     specs: [
       { label: 'Mission', value: 'GT-3 · 23 March 1965' },
       { label: 'Crew', value: 'V. I. Grissom & J. W. Young' },
-      { label: 'Launch Vehicle', value: 'Titan II GLV-3 (2× LR87-AJ-7)' },
-      { label: 'Hull Skin', value: 'Corrugated René 41 shingles' },
+      { label: 'Launch Vehicle', value: 'Titan II GLV-3 · LR87-7 & LR91-7' },
+      { label: 'Hull Skin', value: 'Beaded René 41 shingles' },
       { label: 'Review', value: '9.0 / 10 blind score' }
     ],
     views: [
       {
         id: 'spacecraft-quarter',
         category: 'exterior',
-        title: 'Spacecraft Reentry & Adapter Module',
-        caption: 'Full Gemini III orbital configuration pairing the blackened René 41 reentry cabin with the white-painted radiator and retrograde equipment adapter.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'spacecraft-quarter')
+        title: 'Reentry Module & White Adapter',
+        caption: 'The black reentry module stands on its white adapter, as it rode on top of the launch vehicle. UNITED STATES and the flag run down the commander’s side of the cone.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'spacecraft-quarter')
       },
       {
         id: 'glv3-stack',
         category: 'exterior',
-        title: 'Full Titan II GLV-3 Launch Stack',
-        caption: 'Complete 109-foot orbital launch stack showing both hypergolic booster stages, interstage truss bands, and Molly Brown perched atop Stage II.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'glv3-stack')
+        title: 'Gemini III on Titan II GLV-3',
+        caption: 'The whole stack, from the first-stage engines to the spacecraft’s nose. UNITED STATES runs down the first stage, and the white adapter joins the spacecraft to the second.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'glv3-stack')
       },
       {
         id: 'open-hatches',
         category: 'exterior',
-        title: 'Open Twin Clamshell Crew Hatches',
-        caption: 'Both hinged crew hatches raised open to expose the dual ejection seat headrests, cockpit sills, and mechanical latch linkages.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'open-hatches')
+        title: 'Both Crew Hatches Open',
+        caption: 'Each hatch swings out on hinges along its outer edge and carries its own window. The two ejection seats sit empty below the open sills.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'open-hatches')
       },
       {
         id: 'aft-gold-foil',
         category: 'engine',
-        title: '16-Gore Sewn Gold Aft Foil Curtain',
-        caption: 'Tail-on mechanical view of the stitched 16-gore gold thermal radiation shield, retro-adapter ring, and OAMS maneuvering thruster ports.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'aft-gold-foil')
+        title: 'Gold Foil Over the Adapter’s Aft End',
+        caption: 'Seen from below, sixteen sewn gores of gold film close the back of the white adapter. On the launch vehicle this end sat on top of the second stage.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'aft-gold-foil')
       },
       {
         id: 'lr87-engines',
         category: 'engine',
-        title: 'Twin LR87-AJ-7 Engines & Braided Plumbing',
-        caption: 'Stage I Aerojet LR87-AJ-7 twin chamber bells with heat-tinted regenerative cooling bands, turbopump exhaust ducts, gimbal struts, and flex lines.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'lr87-engines')
+        title: 'LR87 Engine Under the First Stage',
+        caption: 'The first stage’s LR87 has two thrust chambers, hung on a frame below the stage’s aft end. Pumps, exhaust ducts and braided lines wrap round them.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'lr87-engines')
       },
       {
         id: 'left-hatch-data-plate',
         category: 'cockpit',
-        title: 'Left Hatch Sill, Data Plate & Sea Urchin',
-        caption: 'Looking down into the commander’s station past the riveted MAC ST. LOUIS builder data plate, side console switchgear, and Sea Urchin experiment handle.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'left-hatch-data-plate')
+        title: 'Inside the Commander’s Hatch',
+        caption: 'Grissom’s hatch stands open above his empty seat, hinged along its outer edge. The banded cylinder by its window is the sea urchin egg experiment, and a small data plate near the free edge identifies the left hatch of spacecraft 3.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'left-hatch-data-plate')
       },
       {
         id: 'commander-panel',
         category: 'cockpit',
-        title: 'Commander’s Instrument Panel & Console',
-        caption: 'Grissom’s left-seat panel featuring the attitude director ball, abort handle, event and mission clocks, OAMS gauges, and center console.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'commander-panel')
+        title: 'Commander’s Instrument Panel',
+        caption: 'Grissom’s panel from his seat. The attitude ball sits above the rate-of-descent and altitude dials and the red DROGUE switch, and Young’s panel lies beyond the center panel and pedestal.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'commander-panel')
       },
       {
         id: 'pilot-mdi-panel',
         category: 'cockpit',
-        title: 'Pilot’s IBM MDI Computer Panel',
-        caption: 'John Young’s right-hand panel carrying the IBM Manual Data Insertion unit, digital readout windows, environmental controls, and breaker array.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'pilot-mdi-panel')
+        title: 'Pilot’s Panel & Data Keypad',
+        caption: 'John Young’s side has the second attitude ball and a GMT clock. The keypad and the ADDRESS and MESSAGE windows load numbers into the spacecraft’s computer, beside the wire-guarded breaker panel.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'pilot-mdi-panel')
       },
       {
         id: 'vycor-window',
         category: 'macro',
-        title: 'Multi-Pane Vycor Window & Crew Nameplate',
-        caption: 'Macro close-up through the tinted Vycor optical panes revealing V.I. GRISSOM and the NASA meatball patch inside the cabin, framed by riveted shingles.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'vycor-window')
+        title: 'Commander’s Window & Stamped Ribs',
+        caption: 'Stamped ribs press into the black shingles beside the commander’s window. Through the glass, the nameplate on Grissom’s suit reads V.I. GRISSOM, next to his NASA patch.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'vycor-window')
       },
       {
         id: 'center-pedestal',
         category: 'macro',
-        title: 'Center Pedestal Switches & Knurled Toggles',
-        caption: 'Extreme close-up of guarded toggle switches, knurled selector caps, white-engraved legends, and recessed indicator bezels on the center pedestal.',
-        ...plate('gemini-iii-gt-3-molly-brown', 'center-pedestal')
+        title: 'Retro Switches & Center Pedestal',
+        caption: 'The retro switches head the center panel, with a guard ring round MAN FIRE RETRO. Below them the pedestal groups the platform, computer, attitude-control, rate-gyro and RCS switches.',
+        ...photo('gemini-iii-gt-3-molly-brown', 'center-pedestal')
       }
     ]
   },
@@ -4405,6 +4408,792 @@ window.DOWNRANGE_DOSSIERS = {
         ...photo('crew-study245-wardrobe', 'hair-back')
       }
     ]
+  },
+
+  'lot-r11-refueler': {
+    subtitle: 'A/S32R-11 · 6,000 US gal Aircraft Refueler · USAF Forest Green',
+    score: '8.6 / 10',
+    scoreNote: 'Second blind review (R2), 2 January 2027. The reference-matched pass scored 8.5. The first review scored 5.0.',
+    tabs: {
+      macro: { label: 'Panels Up Close', short: 'Panels', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'r5-refueler', label: 'R-5 Refueler' },
+        { id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' },
+        { id: 'edwards-crash-truck', label: 'Oshkosh P-4 Crash Truck' }
+      ]
+    },
+    specs: [
+      { label: 'Built by', value: 'Oshkosh Truck Corp., 1,250 bought 1987–1991' },
+      { label: 'Tank', value: '6,000 US gal aluminum' },
+      { label: 'Powerplant', value: 'Cummins 8.3 L six, 250 hp' },
+      { label: 'Drivetrain', value: 'Allison automatic · 6×4' },
+      { label: 'Tires', value: 'Six, 315/80R22.5' },
+      { label: 'Size', value: '456 × 106 × 102 in' },
+      { label: 'Review', value: '8.6 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Forest Green',
+        caption: 'The nose box, pump bay and 6,000-gallon tank ride on three axles of single tires. The roll-up shutter on the driver’s side closes over the pump panel.',
+        ...photo('lot-r11-refueler', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Head, Ladder & Tandem',
+        caption: 'The ladder climbs the rear head to the catwalk, beside the floodlight mast. One fender covers both tires of the spring tandem on each side.',
+        ...photo('lot-r11-refueler', 'rear-quarter')
+      },
+      {
+        id: 'hood-up',
+        category: 'engine',
+        title: 'Tilted Nose & Cummins 8.3 L Six',
+        caption: 'The nose tips forward 78° on hinges at the bumper, and the cab stays put. Behind it sits the 250 hp Cummins six, modeled as a 6CTA8.3, with its turbocharger on this side.',
+        ...photo('lot-r11-refueler', 'hood-up')
+      },
+      {
+        id: 'pump-bay',
+        category: 'engine',
+        title: 'Pump Bay With the Shutter Rolled Up',
+        caption: 'The pump panel carries the nozzle and system pressure gauges beside the pumping diagram. Red handwheels below work the discharge, filter-separator and tank outlet valves. The yellow bonding reel is at left.',
+        ...photo('lot-r11-refueler', 'pump-bay')
+      },
+      {
+        id: 'reel-bay',
+        category: 'engine',
+        title: 'Reel Bay Doors Open',
+        caption: 'Both doors hang from the center post. Behind them are the 2.5 in single-point hose reel below and the 1.5 in overwing reel above, with the filter separator at the forward end.',
+        ...photo('lot-r11-refueler', 'reel-bay')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Door & Seat',
+        caption: 'The front-hinged door opens on a pedestal seat, the three-spoke Oshkosh wheel and the range selector on the engine tunnel.',
+        ...photo('lot-r11-refueler', 'driver-station')
+      },
+      {
+        id: 'dash-day',
+        category: 'macro',
+        title: 'Driver’s Panel by Day',
+        caption: 'The Dixson speedometer and the tachometer sit either side of the column, with the oil, volts, fuel, temperature and air gauges around them. The PTO and differential-lock plates are to the right.',
+        ...photo('lot-r11-refueler', 'dash-day')
+      },
+      {
+        id: 'dash-night',
+        category: 'macro',
+        title: 'Driver’s Panel at Night',
+        caption: 'The same panel with the cluster lamps on. Only the printed scales and pointers pass light.',
+        ...photo('lot-r11-refueler', 'dash-night')
+      },
+      {
+        id: 'pump-night',
+        category: 'night',
+        title: 'Pump Bay Under Its Lamps',
+        caption: 'Two lamps under the shutter housing light the Brooks gallons register, the pump panel and the valves for night fueling.',
+        ...photo('lot-r11-refueler', 'pump-night')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Headlamps, Beacon & Bay Lights',
+        caption: 'Sealed-beam headlamps light the apron ahead. The amber beacon is lit on the cab roof, and the open pump bay glows behind the cab.',
+        ...photo('lot-r11-refueler', 'night')
+      }
+    ]
+  },
+
+  'lot-econoline-base': {
+    subtitle: '1976 E-350 Regular Body · 138 in Wheelbase · Cargo Van',
+    score: '8.8 / 10',
+    scoreNote: 'Two-pass blind and reference review of all three vans, round 4, 2 January 2027. Reference pass 8.7. Earlier rounds 8.5, 7.4 and 9.1.',
+    tabs: {
+      macro: { label: 'Panels Up Close', short: 'Panels', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'fly-family · Base Van',
+      links: [
+        { id: 'lot-econoline-nasa', label: 'E-350 NASA Crew Van' },
+        { id: 'lot-econoline-usaf', label: 'E-350 USAF Telemetry Van' },
+        { id: 'edwards-support-van', label: 'Convoy Support Van' },
+        { id: 'lot-p30-astrovan', label: 'NASA Astrovan' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '138 in' },
+      { label: 'Powerplant', value: '351 cu in Windsor V8' },
+      { label: 'Drivetrain', value: 'C6 automatic · Dana 60 rear axle' },
+      { label: 'Tires', value: 'Four, 9.50 × 16.5D on eight-hole wheels' },
+      { label: 'Length', value: '205 in over the bumpers, estimated' },
+      { label: 'Family', value: 'Three packages on one body' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter, Driver’s Side',
+        caption: 'The driver’s side has only the cab door. The engine sits far forward, under a short hood and a cover between the seats.',
+        ...photo('lot-econoline-base', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Curbside Doors & Rear Cargo Doors',
+        caption: 'Two hinged doors open on the curb side, and two more at the back. This is the regular body on the 138 in wheelbase.',
+        ...photo('lot-econoline-base', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: 'Short Hood Raised',
+        caption: 'The short hood opens on the radiator, the battery and the brake master cylinder, with the front of the V8 just behind. The rest of the engine is reached from inside the cab.',
+        ...photo('lot-econoline-base', 'hood-open')
+      },
+      {
+        id: 'engine-cover',
+        category: 'engine',
+        title: '351 Windsor Under the Engine Cover',
+        caption: 'With the padded cover lifted away between the seats, the V8 sits just below the dash. The round air cleaner rides on top, and the cast bellhousing is nearest the camera.',
+        ...photo('lot-econoline-base', 'engine-cover')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Driveline From Below',
+        caption: 'The front wheels ride on two beams with radius arms and coil springs. A single propeller shaft runs back from the automatic to the live rear axle on its leaf springs.',
+        ...photo('lot-econoline-base', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The driver sits beside the engine cover, just behind the front wheels. The lever on the steering column selects the automatic’s gears.',
+        ...photo('lot-econoline-base', 'driver-station')
+      },
+      {
+        id: 'cluster',
+        category: 'macro',
+        title: 'Speedometer & Four Gauges',
+        caption: 'The speedometer reads to 100 mph between the oil and fuel gauges on the left and the charging and temperature gauges on the right. PRND21 shows below.',
+        ...photo('lot-econoline-base', 'cluster')
+      },
+      {
+        id: 'cluster-night',
+        category: 'macro',
+        title: 'Panel Lamps at Night',
+        caption: 'The printed faces glow green, as they do in the game, and the orange needles stay easy to read. The lamp colour is estimated.',
+        ...photo('lot-econoline-base', 'cluster-night')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Sealed-Beam Headlamps at Night',
+        caption: 'Both round sealed beams are on, with the parking lamps and side markers. The lamp strengths are estimated.',
+        ...photo('lot-econoline-base', 'night')
+      }
+    ]
+  },
+
+  'lot-econoline-nasa': {
+    subtitle: '1976 E-350 · NASA Crew Passenger Package · Sandbox',
+    score: '8.8 / 10',
+    scoreNote: 'Two-pass blind and reference review of all three vans, round 4, 2 January 2027. Reference pass 8.7. Earlier rounds 8.5, 7.4 and 9.1.',
+    lineage: {
+      badge: 'fly-family · Econoline Body',
+      links: [
+        { id: 'lot-econoline-base', label: 'E-350 Cargo Van' },
+        { id: 'lot-econoline-usaf', label: 'E-350 USAF Telemetry Van' },
+        { id: 'edwards-crew-van', label: 'NASA Crew Van' },
+        { id: 'lot-p30-astrovan', label: 'NASA Astrovan' }
+      ]
+    },
+    specs: [
+      { label: 'Seating', value: 'Driver, passenger and three bench rows' },
+      { label: 'Passengers', value: 'Ten behind the cab' },
+      { label: 'Glazing', value: 'Side panels and curbside uppers' },
+      { label: 'Roof', value: 'Amber beacon' },
+      { label: 'Markings', value: 'Sandbox livery and registration' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'NASA Crew Van, Curbside',
+        caption: 'Three bench rows fill the back. The blue band, NASA legends, roof rack and amber beacon are a sandbox package.',
+        ...photo('lot-econoline-nasa', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Rear Quarter & Roof Beacon',
+        caption: 'Rubber-set glass replaces the base van’s solid quarter panels and the rear door panels. The rear plate carries an invented NASA registration.',
+        ...photo('lot-econoline-nasa', 'rear-quarter')
+      },
+      {
+        id: 'rear-doors',
+        category: 'exterior',
+        title: 'Rear Doors Open',
+        caption: 'Both rear leaves swing wide on their strap hinges. The last bench row sits just inside.',
+        ...photo('lot-econoline-nasa', 'rear-doors')
+      },
+      {
+        id: 'seating',
+        category: 'cockpit',
+        title: 'Bench Rows Through the Side Doors',
+        caption: 'Bench rows seat ten passengers behind the cab. The two curbside doors open the full height of the body.',
+        ...photo('lot-econoline-nasa', 'seating')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Cab From the Aisle',
+        caption: 'The cab is the base van’s: two bucket seats with the engine cover between them, a column shifter and the cluster behind the wheel.',
+        ...photo('lot-econoline-nasa', 'driver-station')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Beacon & Headlamps at Night',
+        caption: 'The amber beacon is lit over the cab, with the headlamps and markers on. The lamp strengths are estimated.',
+        ...photo('lot-econoline-nasa', 'night')
+      }
+    ]
+  },
+
+  'lot-econoline-usaf': {
+    subtitle: '1976 E-350 · USAF Telemetry Package · Sandbox',
+    score: '8.8 / 10',
+    scoreNote: 'Two-pass blind and reference review of all three vans, round 4, 2 January 2027. Reference pass 8.7. Earlier rounds 8.5, 7.4 and 9.1.',
+    lineage: {
+      badge: 'fly-family · Econoline Body',
+      links: [
+        { id: 'lot-econoline-base', label: 'E-350 Cargo Van' },
+        { id: 'lot-econoline-nasa', label: 'E-350 NASA Crew Van' },
+        { id: 'edwards-support-van', label: 'Convoy Support Van' }
+      ]
+    },
+    specs: [
+      { label: 'Equipment', value: 'Two bolted 19-inch racks' },
+      { label: 'Displays', value: 'Two screens, meters and a tape transport' },
+      { label: 'Mast', value: 'Swings 91° to vertical' },
+      { label: 'Roof', value: 'Red and amber lightbar' },
+      { label: 'Markings', value: 'Sandbox livery and registration' },
+      { label: 'Review', value: '8.8 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'USAF Telemetry Van, Driver’s Side',
+        caption: 'The dark blue finish, white lettering and red and amber lightbar are sandbox markings. The mast lies stowed on the roof.',
+        ...photo('lot-econoline-usaf', 'front-quarter')
+      },
+      {
+        id: 'mast-raised',
+        category: 'exterior',
+        title: 'Antenna Mast Raised',
+        caption: 'The mast swings up 91° from its roof saddle until it stands vertical. The pedestal is estimated hardware.',
+        ...photo('lot-econoline-usaf', 'mast-raised')
+      },
+      {
+        id: 'mast-foot',
+        category: 'engine',
+        title: 'Mast Pedestal & Roof Saddle',
+        caption: 'The mast pivots on a pedestal at the back of the roof. Stowed, it lies 1° nose-down on a rubber saddle, well clear of the lightbar.',
+        ...photo('lot-econoline-usaf', 'mast-foot')
+      },
+      {
+        id: 'telemetry-bay',
+        category: 'cockpit',
+        title: 'Telemetry Bay Through the Side Doors',
+        caption: 'Two bolted 19-inch racks carry a spectrum analyzer, a dual-trace oscilloscope, an instrumentation tape recorder and patch panels. The equipment is a sandbox setup.',
+        ...photo('lot-econoline-usaf', 'telemetry-bay')
+      },
+      {
+        id: 'bay-night',
+        category: 'night',
+        title: 'Telemetry Bay at Night',
+        caption: 'The two screens, the meters and the power lamps glow in the dark bay. The traces are a sandbox setup.',
+        ...photo('lot-econoline-usaf', 'bay-night')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Lightbar at Night',
+        caption: 'The red and amber lightbar is lit above the windshield, with the headlamps and markers on. The lamp strengths are estimated.',
+        ...photo('lot-econoline-usaf', 'night')
+      }
+    ]
+  },
+
+  'engine-f100-pw': {
+    subtitle: 'F100-PW-100/200 Augmented Turbofan · Maintenance Trailer',
+    score: '9.1 / 10',
+    scoreNote: 'Two-pass review of both engines, 2 January 2027: 9.1 blind and 9.0 against photographs. The first round scored 8.4.',
+    tabs: {
+      engine: { label: 'Close-Ups & F-15A Fit', short: 'Mechanical', icon: 'collection/objects.svg#engine' }
+    },
+    lineage: {
+      badge: 'fly-family · Shared Engine',
+      links: [
+        { id: 'f15a', label: 'F-15A Eagle' },
+        { id: 'engine-j58-p4', label: 'J58 Turbojet' }
+      ]
+    },
+    specs: [
+      { label: 'Type', value: 'Augmented turbofan, three fan stages' },
+      { label: 'Length', value: '191 in (4.85 m)' },
+      { label: 'Diameter', value: '46.5 in over the case' },
+      { label: 'Nozzle', value: '15 flaps, at the closed stop' },
+      { label: 'Installed', value: 'Two in the F-15A Eagle' },
+      { label: 'Trailer', value: 'Outer flaps off, linkage exposed' },
+      { label: 'Review', value: '9.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter on the Trailer',
+        caption: 'The engine rides in two hoops on a four-wheel shop trailer, with its tow bar lowered to the floor. The serial and trailer markings are invented.',
+        ...photo('engine-f100-pw', 'front-quarter')
+      },
+      {
+        id: 'aft-quarter',
+        category: 'exterior',
+        title: 'Aft Quarter With the Outer Flaps Off',
+        caption: 'Without its outer flaps, the nozzle shows the rods and actuators that open it. The ribbed duct ahead of it surrounds the afterburner.',
+        ...photo('engine-f100-pw', 'aft-quarter')
+      },
+      {
+        id: 'inlet',
+        category: 'engine',
+        title: 'Inlet Vanes & Nose Cone',
+        caption: 'Twenty-one guide vanes ring the nose cone and steer air onto the first fan stage. The vane count comes from museum photographs.',
+        ...photo('engine-f100-pw', 'inlet')
+      },
+      {
+        id: 'gearbox',
+        category: 'engine',
+        title: 'Oil Tank & Gearbox',
+        caption: 'The gearbox hangs under the fan case and drives the pumps bolted to it. The oil tank above it has six pressed wells and a sight gauge, as in a museum photograph.',
+        ...photo('engine-f100-pw', 'gearbox')
+      },
+      {
+        id: 'nozzle-linkage',
+        category: 'engine',
+        title: 'Nozzle Rods & Actuators',
+        caption: 'Each long rod links a flap in the throat to a flap at the exit, so the two move together. Actuators mounted on the duct drive the whole set.',
+        ...photo('engine-f100-pw', 'nozzle-linkage')
+      },
+      {
+        id: 'f15a-fit',
+        category: 'engine',
+        title: 'Two F100 Nozzles in the F-15A',
+        caption: 'The Eagle carries the same tailpipes, linked to this engine. Its outer flaps stay on, as on early F-15As. The engine axis position is estimated.',
+        ...photo('engine-f100-pw', 'f15a-fit')
+      }
+    ]
+  },
+
+  'engine-j58-p4': {
+    subtitle: 'J58-P4 (JT11D-20) Bleed-Bypass Turbojet · Hangar Stand',
+    score: '9.1 / 10',
+    scoreNote: 'Two-pass review of both engines, 2 January 2027: 9.1 blind and 9.0 against photographs. The first round scored 8.4.',
+    tabs: {
+      engine: { label: 'Close-Ups', short: 'Mechanical', icon: 'collection/objects.svg#engine' }
+    },
+    lineage: {
+      badge: 'fly-family · Shared Engine',
+      links: [
+        { id: 'sr71', label: 'SR-71A Blackbird' },
+        { id: 'engine-f100-pw', label: 'F100 Turbofan' }
+      ]
+    },
+    specs: [
+      { label: 'Type', value: 'Continuous-bleed afterburning turbojet' },
+      { label: 'Length', value: '17 ft 10 in, secondary source' },
+      { label: 'Diameter', value: '4 ft 9 in over the ducts' },
+      { label: 'Bypass', value: 'Six ducts around the case' },
+      { label: 'Nozzle', value: '24 leaves under a sliding shroud' },
+      { label: 'Stand', value: 'A-frame on six casters' },
+      { label: 'Review', value: '9.1 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter on the Stand',
+        caption: 'Six bypass ducts wrap the compressor and run back to the afterburner. The engine sits in a low A-frame stand on casters, over a drip tray.',
+        ...photo('engine-j58-p4', 'front-quarter')
+      },
+      {
+        id: 'aft-quarter',
+        category: 'exterior',
+        title: 'Afterburner & Nozzle',
+        caption: 'The long afterburner takes up the back half of the engine. The stand’s yellow and grey paint is our choice. Real stands were olive, blue or black.',
+        ...photo('engine-j58-p4', 'aft-quarter')
+      },
+      {
+        id: 'inlet',
+        category: 'engine',
+        title: 'Inlet Vanes & Hub',
+        caption: 'Twenty guide vanes stand in front of the compressor, counted in museum photographs. The number on the hub is invented.',
+        ...photo('engine-j58-p4', 'inlet')
+      },
+      {
+        id: 'bypass-ducts',
+        category: 'engine',
+        title: 'Bypass Ducts & Bellows',
+        caption: 'Six ducts run from the compressor case back to the afterburner. At high speed they carry air bled from the compressor around the core.',
+        ...photo('engine-j58-p4', 'bypass-ducts')
+      },
+      {
+        id: 'accessories',
+        category: 'engine',
+        title: 'Front Case Plumbing & Controls',
+        caption: 'Fuel, oil and air lines crowd the front case ahead of the bypass ducts. NO STEP – NO HOLD is printed on the ducts, as on the real engine. The data plate wording is our own.',
+        ...photo('engine-j58-p4', 'accessories')
+      },
+      {
+        id: 'nozzle',
+        category: 'engine',
+        title: 'Nozzle Leaves & Shroud',
+        caption: 'Twenty-four leaves form the exit, closed here. The outer shroud slides forward as they open. Both travels are estimates.',
+        ...photo('engine-j58-p4', 'nozzle')
+      }
+    ]
+  },
+
+  'hangar-af': {
+    subtitle: 'Shuttle-Era Booster Recovery · Cape Canaveral Sandbox',
+    score: '8.5 / 10',
+    scoreNote: 'Third blind review (R3) of Hangar AF and the recovery slip, 22 plates, 2 January 2027. R1 was held at 7.9 and R2 at 7.3.',
+    tabs: {
+      exterior: { label: 'Outside', short: 'Outside', icon: 'collection/objects.svg#camera' },
+      cockpit: { label: 'Inside', short: 'Inside', icon: 'collection/objects.svg#door' }
+    },
+    lineage: {
+      badge: 'Cape Canaveral',
+      links: [
+        { id: 'hangar-ae', label: 'Hangar AE' },
+        { id: 'hangar-s', label: 'Hangar S' },
+        { id: 'skid-hangar', label: 'Skid Strip Hangar' },
+        { id: 'integration-hangar', label: 'Integration Hangar' }
+      ]
+    },
+    specs: [
+      { label: 'Survey', value: 'HAER FL-8-11-S-1 and S-2' },
+      { label: 'Hall', value: '250 ft × 185 ft 8 in, 75 ft 8 in high' },
+      { label: 'Bay doors', value: 'Four leaves an end, 101 ft 8 in × 45 ft' },
+      { label: 'Crane', value: '40 ton, 10 ton auxiliary' },
+      { label: 'Slip', value: '96 × 25 ft, 12 ft deep' },
+      { label: 'Lift', value: 'Fixed portal for the mobile 200-ton gantry' },
+      { label: 'Review', value: '8.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front',
+        category: 'exterior',
+        title: 'Hangar Road & the AF Gable',
+        caption: 'The letters A and F on the gable and the closed door leaves follow the 2013 survey photographs. The navy fascia, staff lot and palms are sandbox additions.',
+        ...photo('hangar-af', 'front')
+      },
+      {
+        id: 'aerial',
+        category: 'exterior',
+        title: 'Hangar & Slip From the River',
+        caption: 'A concrete lane runs 258 m from the river doors to the booster slip and its finger pier. The river, scrub and far shore are set dressing for this render, not the game’s terrain.',
+        ...photo('hangar-af', 'aerial')
+      },
+      {
+        id: 'river-doors',
+        category: 'exterior',
+        title: 'River Doors Half Open',
+        caption: 'Four leaves close each end, two sliding into stepped pockets on each side of a 101 ft 8 in × 45 ft opening. Inside, the 40-ton bridge crane spans the bay. The lettered fascia is invented.',
+        ...photo('hangar-af', 'river-doors')
+      },
+      {
+        id: 'slip',
+        category: 'engine',
+        title: 'Recovery Slip & Portal Lift',
+        caption: 'The slip is 96 ft long, 25 ft wide and 12 ft deep inside a yellow-curbed quay. The real site used a mobile 200-ton gantry; this fixed portal with a travelling carriage stands in for it.',
+        ...photo('hangar-af', 'slip')
+      },
+      {
+        id: 'washdown',
+        category: 'engine',
+        title: 'First Washdown Pad',
+        caption: 'A safed booster rests on rail dollies beside a stair stand and hose posts, with supply lines along a grated drain. The washdown layout is invented for the sandbox.',
+        ...photo('hangar-af', 'washdown')
+      },
+      {
+        id: 'high-bay',
+        category: 'cockpit',
+        title: 'High Bay Toward the River',
+        caption: 'Riveted lattice columns carry the crane runway down both sides. A safed booster lies on rail dollies at left. On the right are two separated case segments, an aft skirt and the nose frustum.',
+        ...photo('hangar-af', 'high-bay')
+      },
+      {
+        id: 'lobby',
+        category: 'cockpit',
+        title: 'Lobby & Gallery Stair',
+        caption: 'The glazed lobby, reception desk and stair to the observation gallery are invented for the sandbox. The survey records offices in the lean-tos but no plan of them.',
+        ...photo('hangar-af', 'lobby')
+      },
+      {
+        id: 'operations',
+        category: 'cockpit',
+        title: 'Retrieval Operations Room',
+        caption: 'An invented control room looks out through a wall of windows beside the upper corridor. Its flat-screen consoles are a sandbox choice, not period equipment.',
+        ...photo('hangar-af', 'operations')
+      },
+      {
+        id: 'dusk-slip',
+        category: 'night',
+        title: 'Slip & Apron at Dusk',
+        caption: 'Wooden pole lamps light the quay and the portal. At the far end of the lane the open river doors glow.',
+        ...photo('hangar-af', 'dusk-slip')
+      },
+      {
+        id: 'night-bay',
+        category: 'night',
+        title: 'High Bay at Night',
+        caption: 'With the doors shut, 72 ceiling floods light the bay, the count given in the survey. Their brightness is an estimate.',
+        ...photo('hangar-af', 'night-bay')
+      }
+    ]
+  },
+
+  'lot-f600-chassis': {
+    subtitle: '1968 Heavy-Duty Conventional · 156 in Wheelbase · 330 V8',
+    score: '9.5 / 10',
+    scoreNote: 'Family blind review R1, 2 January 2027: 14 extreme-macro plates of the chassis cab, stake bed and stairs, no blockers.',
+    tabs: {
+      macro: { label: 'Panels Up Close', short: 'Panels', icon: 'collection/objects.svg#inspect' }
+    },
+    lineage: {
+      badge: 'fly-family · Base Chassis',
+      links: [
+        { id: 'lot-f600-stake', label: 'F-600 Stake Bed' },
+        { id: 'lot-f600-stairs', label: 'F-600 Boarding Stairs' },
+        { id: 'lot-f100-chassis', label: 'Ford F-100 Chassis' },
+        { id: 'lot-f550-chassis', label: 'Ford F-550 Chassis' }
+      ]
+    },
+    specs: [
+      { label: 'Wheelbase', value: '156 in, bumper to back of cab 105.5 in' },
+      { label: 'Powerplant', value: '330 cu in FT V8, 164 hp net (optional on the 600)' },
+      { label: 'Drivetrain', value: '4-speed · two-speed rear axle' },
+      { label: 'Brakes', value: 'Vacuum-hydraulic, booster on the frame' },
+      { label: 'Tires', value: 'Six, 8.25-20 (listed option)' },
+      { label: 'Family', value: 'Stake bed and boarding stairs built' },
+      { label: 'Review', value: '9.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Red',
+        caption: 'The five amber roof lamps were an option on the 600. The turn lamps sit in the FORD 600 castings on the hood sides, not in the grille.',
+        ...photo('lot-f600-chassis', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Bare Rails & Dual Rear Wheels',
+        caption: 'The straight-top frame waits for a body from the back of the cab to the tail. The fuel tank hangs outside the left rail behind the step.',
+        ...photo('lot-f600-chassis', 'rear-quarter')
+      },
+      {
+        id: 'hood-open',
+        category: 'engine',
+        title: '330 cu in FT V8 Under the Hood',
+        caption: 'The optional V8 sits under its round air cleaner. The hood swings up on linkages at the cowl, and the battery sits beside the radiator.',
+        ...photo('lot-f600-chassis', 'hood-open')
+      },
+      {
+        id: 'underside',
+        category: 'engine',
+        title: 'Frame & Driveline From Below',
+        caption: 'A two-piece propshaft with a center bearing runs back to the two-speed rear axle. The round brake booster hangs on the frame beside the cab floor.',
+        ...photo('lot-f600-chassis', 'underside')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'A black vinyl bench and the 20 in wheel. On the floor stand the four-speed lever in its rubber boot, the parking brake on its ratchet and the orange-knobbed power take-off lever.',
+        ...photo('lot-f600-chassis', 'driver-station')
+      },
+      {
+        id: 'cluster-day',
+        category: 'macro',
+        title: 'Speedometer, Tachometer & Vacuum Gauge',
+        caption: 'The speedometer reads to 100 mph, as on surviving trucks. The brake vacuum gauge is on the left and the tachometer on the right, with fuel, temperature, ammeter and oil dials between.',
+        ...photo('lot-f600-chassis', 'cluster-day')
+      },
+      {
+        id: 'cluster-night',
+        category: 'macro',
+        title: 'Instruments After Dark',
+        caption: 'The instrument lamps light every dial face and pointer from behind, so all seven stay readable in a dark cab.',
+        ...photo('lot-f600-chassis', 'cluster-night')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Headlamps & Roof Lamps at Night',
+        caption: 'The dipped headlamps throw their light down onto the floor ahead, and the five amber roof lamps mark the top of the cab.',
+        ...photo('lot-f600-chassis', 'night')
+      }
+    ]
+  },
+
+  'lot-f600-stake': {
+    subtitle: '1968 F-600 · Hardwood Stake Body · USAF Range Support (Sandbox)',
+    score: '9.5 / 10',
+    scoreNote: 'Family blind review R1, 2 January 2027: 14 extreme-macro plates of the chassis cab, stake bed and stairs, no blockers.',
+    lineage: {
+      badge: 'fly-family · F-600 Body',
+      links: [
+        { id: 'lot-f600-chassis', label: 'F-600 Chassis Cab' },
+        { id: 'lot-f600-stairs', label: 'F-600 Boarding Stairs' },
+        { id: 'lot-m35a2-cargo', label: 'M35A2 Cargo Truck' }
+      ]
+    },
+    specs: [
+      { label: 'Body', value: 'About 12 ft hardwood platform, estimated' },
+      { label: 'Deck height', value: '43.6 in, as modeled' },
+      { label: 'Racks', value: 'Slatted stakes, two swinging rear leaves' },
+      { label: 'Markings', value: 'U.S. Air Force 68B 1432, invented' },
+      { label: 'Chassis', value: 'Links 365 meshes from the F-600 chassis cab' },
+      { label: 'Review', value: '9.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Front Three-Quarter in Strata Blue',
+        caption: 'A wire guard stands on the headboard behind the cab. The Air Force markings and registration are invented for the sandbox.',
+        ...photo('lot-f600-stake', 'front-quarter')
+      },
+      {
+        id: 'rear-quarter',
+        category: 'exterior',
+        title: 'Plank Deck & Stake Racks',
+        caption: 'Hardwood slats ride on steel stakes round a plank deck. The rear rack is a pair of leaves that swing out.',
+        ...photo('lot-f600-stake', 'rear-quarter')
+      },
+      {
+        id: 'gates-open',
+        category: 'engine',
+        title: 'Rear Leaves Swung Open',
+        caption: 'Each leaf swings 110 degrees on its hinges so a load can go on from a dock. Skid strips run the length of the deck.',
+        ...photo('lot-f600-stake', 'gates-open')
+      },
+      {
+        id: 'tool-boxes',
+        category: 'engine',
+        title: 'Tool Boxes Under the Deck',
+        caption: 'Two steel boxes hang under the right sill and one under the left, ahead of the rear wheels. Their doors drop open on hinges along the bottom edge.',
+        ...photo('lot-f600-stake', 'tool-boxes')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The chassis cab’s bench, wheel and floor levers. The power take-off lever drives nothing on this truck.',
+        ...photo('lot-f600-stake', 'driver-station')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Clearance Lamps at Night',
+        caption: 'Red tail and clearance lamps line the rear sill, and amber markers run along the body. A small lamp lights the registration plate.',
+        ...photo('lot-f600-stake', 'night')
+      }
+    ]
+  },
+
+  'lot-f600-stairs': {
+    subtitle: '1968 F-600 · Hydraulic Aircraft Boarding Stairs · NASA Unit S-12 (Sandbox)',
+    score: '9.5 / 10',
+    scoreNote: 'Family blind review R1, 2 January 2027: 14 extreme-macro plates of the chassis cab, stake bed and stairs, no blockers.',
+    lineage: {
+      badge: 'fly-family · F-600 Body',
+      links: [
+        { id: 'lot-f600-chassis', label: 'F-600 Chassis Cab' },
+        { id: 'lot-f600-stake', label: 'F-600 Stake Bed' },
+        { id: 'edwards-stair-truck', label: 'F-350 Crew Access Stairs' },
+        { id: 'sca905', label: 'NASA 905' }
+      ]
+    },
+    specs: [
+      { label: 'Platform', value: '134 in stowed, 195 in raised' },
+      { label: 'Lift', value: 'One slide along the stair’s slope, 99 in' },
+      { label: 'Jacks', value: 'Four, lowered before the stair moves' },
+      { label: 'Steps', value: 'Eight fold level as the flight rises' },
+      { label: 'Markings', value: 'NASA unit S-12 and plate NA-6817, invented' },
+      { label: 'Review', value: '9.5 / 10 blind score' }
+    ],
+    views: [
+      {
+        id: 'front-quarter',
+        category: 'exterior',
+        title: 'Stowed for the Road',
+        caption: 'The platform rides over the cab roof and the amber beacon. No period photograph of such a truck was found, so the stair follows later Phoenix and Wollard designs.',
+        ...photo('lot-f600-stairs', 'front-quarter')
+      },
+      {
+        id: 'raised',
+        category: 'exterior',
+        title: 'Jacks Down, Stair Raised',
+        caption: 'The four jacks take the load before the stair moves. Raised, the platform stands 195 in above the ground.',
+        ...photo('lot-f600-stairs', 'raised')
+      },
+      {
+        id: 'lift-rams',
+        category: 'engine',
+        title: 'Lift Rams & Frame',
+        caption: 'The lift rams lie along the stair’s slope inside a steel frame, so one slide carries the whole flight. Below it, the filler steps have folded level. Later trucks set their rams steeper.',
+        ...photo('lot-f600-stairs', 'lift-rams')
+      },
+      {
+        id: 'rear-jacks',
+        category: 'engine',
+        title: 'Rear Jacks & Foot of the Stair',
+        caption: 'A red pad on each rear jack takes the load before the stair can move. KEEP CLEAR OF JACKS is lettered on the side body above it.',
+        ...photo('lot-f600-stairs', 'rear-jacks')
+      },
+      {
+        id: 'controls',
+        category: 'engine',
+        title: 'Stair Control Pedestal',
+        caption: 'Standing on the apron, the operator works three levers for the jacks, the stair and the platform extension. The panel and its placards are invented.',
+        ...photo('lot-f600-stairs', 'controls')
+      },
+      {
+        id: 'driver-station',
+        category: 'cockpit',
+        title: 'Driver’s Station',
+        caption: 'The chassis cab’s bench, wheel and floor levers. On this truck the power take-off lever drives the stair pump.',
+        ...photo('lot-f600-stairs', 'driver-station')
+      },
+      {
+        id: 'night',
+        category: 'night',
+        title: 'Work Lamps on the Raised Stair',
+        caption: 'Two lamps on the platform rail light the treads, and two on the side bodies light the foot of the stair. The amber beacon burns on the cab roof.',
+        ...photo('lot-f600-stairs', 'night')
+      }
+    ]
   }
 };
 
@@ -4418,7 +5207,9 @@ window.DOWNRANGE_FAMILIES = [
   ['lot-hmmwv-chassis', 'lot-hmmwv-patrol', 'lot-hmmwv-ambulance'],
   ['lot-m35a2-chassis', 'lot-m35a2-cargo', 'lot-m49a2c-fueler'],
   ['lot-malibu-sedan', 'lot-chevelle-sp14', 'lot-chevelle-wagon'],
-  ['lot-f550-chassis', 'lot-f550-utility', 'lot-f550-rescue']
+  ['lot-f550-chassis', 'lot-f550-utility', 'lot-f550-rescue'],
+  ['lot-econoline-base', 'lot-econoline-nasa', 'lot-econoline-usaf'],
+  ['lot-f600-chassis', 'lot-f600-stake', 'lot-f600-stairs']
 ];
 
 // Related models for cards that have no dossier of their own.
@@ -4433,15 +5224,20 @@ window.DOWNRANGE_RELATED = {
   'edwards-follow-me': [{ id: 'lot-c10-followme', label: 'C10 Follow Me' }],
   'edwards-police': [{ id: 'lot-hmmwv-patrol', label: 'HMMWV Patrol' }, { id: 'lot-chevelle-sp14', label: 'Chevelle SP-14' }, { id: 'crew-study245-duty', label: 'Base Operations' }],
   'edwards-crash-truck': [{ id: 'lot-f550-rescue', label: 'F-550 Squad 1' }],
-  'r5-refueler': [{ id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' }],
+  'r5-refueler': [{ id: 'lot-m49a2c-fueler', label: 'M49A2C Fuel Truck' }, { id: 'lot-r11-refueler', label: 'R-11 Refueler' }],
   'c5m': [{ id: 'crew-study245-flight', label: 'Flight Crew' }],
   'edwards-town': [{ id: 'edwards-exchange', label: 'Base Exchange' }, { id: 'edwards-commissary', label: 'Commissary' }, { id: 'edwards-lanes', label: 'High Desert Lanes' }, { id: 'edwards-burger', label: 'Burger King' }, { id: 'edwards-coffee', label: 'Starbucks' }, { id: 'edwards-dining', label: 'Joshua Tree Dining' }, { id: 'edwards-lodging', label: 'High Desert Inn' }],
   'edwards-dryden-front': [{ id: 'lot-chevelle-wagon', label: 'NASA Chevelle Wagon' }],
   'x15a2': [{ id: 'edwards-museum', label: 'Flight Test Museum' }, { id: 'nb52b', label: 'NB-52B' }],
-  'sr71': [{ id: 'edwards-museum', label: 'Flight Test Museum' }],
+  'sr71': [{ id: 'edwards-museum', label: 'Flight Test Museum' }, { id: 'engine-j58-p4', label: 'J58-P4 Engine' }],
   'edwards-main-gate': [{ id: 'edwards-museum', label: 'Flight Test Museum' }, { id: 'edwards-town', label: 'Fitzgerald Boulevard' }],
   'ksc-vab': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-lcc', label: 'Launch Control Center' }],
   'ksc-lcc': [{ id: 'ksc-press-site', label: 'Press Site' }, { id: 'ksc-vab', label: 'Vehicle Assembly Building' }],
   'vandenberg-airfield': [{ id: 'vandenberg-tower', label: 'Control Tower' }, { id: 'vandenberg-ops', label: 'Base Operations' }, { id: 'vandenberg-fire-station', label: 'Fire Station 1' }, { id: 'vandenberg-exchange', label: 'Exchange' }],
-  'hangar-s': [{ id: 'integration-hangar', label: 'Integration Hangar' }]
+  'hangar-s': [{ id: 'integration-hangar', label: 'Integration Hangar' }, { id: 'hangar-af', label: 'Hangar AF' }],
+  'f15a': [{ id: 'engine-f100-pw', label: 'F100-PW-100 Engine' }],
+  'edwards-stair-truck': [{ id: 'lot-f600-stairs', label: 'F-600 Boarding Stairs' }],
+  'edwards-support-van': [{ id: 'lot-econoline-base', label: 'Econoline E-350' }],
+  'edwards-crew-van': [{ id: 'lot-econoline-nasa', label: 'Econoline NASA Crew Van' }],
+  'hangar-ae': [{ id: 'hangar-af', label: 'Hangar AF' }]
 };
